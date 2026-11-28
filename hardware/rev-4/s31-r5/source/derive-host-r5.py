@@ -82,7 +82,7 @@ for size,panel in panels.items():
                 seg.SetStart(vec(*a));seg.SetEnd(vec(*b));seg.SetWidth(k.FromMM(.10));board.Add(seg)
         draw(k.User_1,plan['outline'])
         for x,y in plan['seats']:
-            draw(k.User_2,[(x+a,y+b) for a,b in ((-.60,-1.725),(.60,-1.725),(.60,1.725),(-.60,1.725),(-.60,-1.725))])
+            draw(k.User_2,[(x+a,y+b) for a,b in ((-.60,-.49),(.60,-.49),(.60,.49),(-.60,.49),(-.60,-.49))])
     output=dest/old.name.replace('-r4','-r5')
     with tempfile.TemporaryDirectory() as folder:
         tmp=Path(folder)/output.name;k.SaveBoard(str(tmp),board);output.write_bytes(tmp.read_bytes())

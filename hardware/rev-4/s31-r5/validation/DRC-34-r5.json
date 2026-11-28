@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-11-27T21:30:37",
+    "date": "2026-11-27T21:36:01",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -4429,12 +4429,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad A1 [GND] of J1 on B.Cu",
+                    "description": "Pad B12 [GND] of J1 on B.Cu",
                     "pos": {
                         "x": 104.2,
                         "y": 184.645
                     },
-                    "uuid": "c001cefd-562c-44ae-bb0b-a9529a5a27f9"
+                    "uuid": "792bb785-5f03-464c-af22-ff75ce2f33da"
                 },
                 {
                     "description": "Pad A12 [GND] of J1 on B.Cu",
@@ -4644,12 +4644,12 @@
                     "uuid": "deaa3db1-e9c8-4f71-87b8-61aa269195c0"
                 },
                 {
-                    "description": "Pad A1 [GND] of J1 on B.Cu",
+                    "description": "Pad B12 [GND] of J1 on B.Cu",
                     "pos": {
                         "x": 104.2,
                         "y": 184.645
                     },
-                    "uuid": "c001cefd-562c-44ae-bb0b-a9529a5a27f9"
+                    "uuid": "792bb785-5f03-464c-af22-ff75ce2f33da"
                 }
             ],
             "severity": "error",

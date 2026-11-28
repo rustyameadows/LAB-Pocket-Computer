@@ -29,8 +29,8 @@
         29.94
       ]
     ],
-    "triangle_count": 8916,
-    "volume_mm3": 3182.21
+    "triangle_count": 8938,
+    "volume_mm3": 3182.02
   },
   "40": {
     "window": 72.63000000000001,
@@ -62,7 +62,7 @@
         33.21500000000001
       ]
     ],
-    "triangle_count": 8494,
-    "volume_mm3": 2776.97
+    "triangle_count": 8498,
+    "volume_mm3": 2778.14
   }
 }

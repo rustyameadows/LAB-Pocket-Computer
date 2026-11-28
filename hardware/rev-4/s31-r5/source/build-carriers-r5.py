@@ -83,7 +83,7 @@ def build(root,s,p,datum):
                  (-.55,-.38),(-.55,-.16),(.21,-.16)]
             parts.append(across(pts,edge,sign,y,clip_width))
             # Three-dimensional seat sets PCB Z separately from the flexible jaw.
-            parts.append(across([(-.97,1.60),(.27,1.60),(.27,under+.22),(-.97,2.36)],edge,sign,y,.98))
+            parts.append(across([(-.97,1.60),(.27,1.60),(.27,under+.22),(-.97,2.36)],edge,sign,y-math.copysign(3.2,y),.98))
     # Sliding tracks capture the backlight chassis. All LCD loads fall at its inactive margins.
     tabs=[]
     for side,edge in ((-1,left),(1,right)):
@@ -112,6 +112,10 @@ def build(root,s,p,datum):
     # Entire insertion sweep from open top to lower stops; allow the installed LCD to actually reach the stops.
     swept=block(left,bottom-.10,base,right,top+p['height']+10,surface)
     assert abs((body^swept).volume())<1e-5
+    # The folded LCD ribbon passes between the lower stops through the same insertion stroke.
+    fx=left+p['tongue_center_x']
+    ribbon_sweep=block(fx-10.45,bottom-1.73,1.75,fx+10.45,top+p['height']+12,base+.45)
+    assert abs((body^ribbon_sweep).volume())<1e-5
     pcb=block(-W/2,-H+W/2,0,W/2,W/2,1.6) - m.Manifold.cylinder(1.8,1.15,1.15,80).translate((hx,hy,-.1))
     assert abs((body^pcb).volume())<1e-5
     fit=body.rotate((180,0,0)).translate((0,0,under+1.2))
@@ -120,7 +124,7 @@ def build(root,s,p,datum):
     mesh(body,root/'source'/f'LAB-S31-{s}-carrier-mounted-r5.stl')
     # Board-view envelope and contact pads use the same millimetre datums.
     drafting={'outline':[[cx+x,cy-y] for x,y in outline.simplify(.024).exterior.coords],
-              'seats':[[cx+sign*(W/2-.42),cy-y] for sign in (-1,1) for y in clip_y]}
+              'seats':[[cx+sign*(W/2-.42),cy-y+math.copysign(3.2,y)] for sign in (-1,1) for y in clip_y]}
     (root/'source'/f'carrier-plan-{s}-r5.json').write_text(json.dumps(drafting,separators=(',',':')))
     stats={'window':window,'outer':round(outline.bounds[2]*2,3),'pcb_width':W,
            'wave_band_min':round(outline.exterior.distance(box(-window/2,-window/2,window/2,window/2).boundary),3),
