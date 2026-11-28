@@ -1,0 +1,119 @@
+{
+  "units": "mm",
+  "locations": [
+    {
+      "strike": [
+        -38.75,
+        13.735,
+        1.77
+      ],
+      "magnet": [
+        -39.42,
+        13.735,
+        2.75
+      ],
+      "strike_kicad": [
+        62.25,
+        54.5
+      ]
+    },
+    {
+      "strike": [
+        -38.75,
+        -25.265,
+        1.77
+      ],
+      "magnet": [
+        -39.42,
+        -25.265,
+        2.75
+      ],
+      "strike_kicad": [
+        62.25,
+        93.5
+      ]
+    },
+    {
+      "strike": [
+        38.75,
+        13.735,
+        1.77
+      ],
+      "magnet": [
+        39.42,
+        13.735,
+        2.75
+      ],
+      "strike_kicad": [
+        139.75,
+        54.5
+      ]
+    },
+    {
+      "strike": [
+        38.75,
+        -25.265,
+        1.77
+      ],
+      "magnet": [
+        39.42,
+        -25.265,
+        2.75
+      ],
+      "strike_kicad": [
+        139.75,
+        93.5
+      ]
+    }
+  ],
+  "frames": {
+    "flat": {
+      "bounds": [
+        [
+          -43.5144,
+          -43.5144,
+          1.88
+        ],
+        [
+          43.5144,
+          43.5144,
+          8.06
+        ]
+      ],
+      "dimensions": [
+        87.029,
+        87.029,
+        6.18
+      ],
+      "volume_mm3": 3415.4,
+      "single_closed_solid": true,
+      "glass_vertical_removal_sweep_mm3": 0,
+      "glass_volume_collision_mm3": 0,
+      "active_square_occlusion_mm2": 0
+    },
+    "sculpted": {
+      "bounds": [
+        [
+          -44.2162,
+          -47.5881,
+          1.88
+        ],
+        [
+          44.0414,
+          45.6,
+          12.1006
+        ]
+      ],
+      "dimensions": [
+        88.258,
+        93.188,
+        10.221
+      ],
+      "volume_mm3": 11115.8,
+      "single_closed_solid": true,
+      "glass_vertical_removal_sweep_mm3": 0,
+      "glass_volume_collision_mm3": 0,
+      "active_square_occlusion_mm2": 0
+    }
+  }
+}
