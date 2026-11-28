@@ -1,0 +1,42 @@
+{
+  "flat": {
+    "sha256": "82247b0188421e75521e1124cf5ccb3b7e08bd7609fe73bb3e5d81ed1e21202b",
+    "printer": "Bambu Lab P1S",
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.12,
+    "filament": "PLA",
+    "support": false,
+    "seconds": 1259.8,
+    "filament_g": 4.02,
+    "warnings": "",
+    "bbox_mm": {
+      "depth": 87.02874755859375,
+      "height": 6.179999828338623,
+      "width": 87.02873992919922,
+      "x": 84.4856185913086,
+      "y": 84.48562622070312,
+      "z": -4.16931156266287e-09
+    },
+    "archive_and_gcode_verified": true
+  },
+  "sculpted": {
+    "sha256": "7db2c7008cb0e8654c69185403f8d9e99df6a4627c2c095286c0dfb5c91ec508",
+    "printer": "Bambu Lab P1S",
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.12,
+    "filament": "PLA",
+    "support": true,
+    "seconds": 2699.6,
+    "filament_g": 14.82,
+    "warnings": "",
+    "bbox_mm": {
+      "depth": 93.1881103515625,
+      "height": 10.50060749053955,
+      "width": 88.25762176513672,
+      "x": 83.87116241455078,
+      "y": 81.40596771240234,
+      "z": 4.730224212323719e-09
+    },
+    "archive_and_gcode_verified": true
+  }
+}
