@@ -1,0 +1,48 @@
+{
+  "units": "mm",
+  "bounds": [
+    [
+      -43.774,
+      -49.141,
+      1.6
+    ],
+    [
+      43.556,
+      44.868,
+      11.444
+    ]
+  ],
+  "size": [
+    87.33,
+    94.008,
+    9.844
+  ],
+  "exposed_roll_reference_height_above_pcb": [
+    0.065,
+    0.526
+  ],
+  "bearing_plane_z": 1.6,
+  "steel_bearing_area_mm2": [
+    10.4,
+    9.63,
+    10.4,
+    9.63
+  ],
+  "intersections_mm3": {
+    "glass_removal": 0.0,
+    "pcb": 0.0,
+    "pixels -0.22 -0.22": 0.0,
+    "pixels -0.22 0.22": 0.0,
+    "pixels 0.22 -0.22": 0.0,
+    "pixels 0.22 0.22": 0.0,
+    "strike 0": 0.0,
+    "magnet insertion 0": 0.0,
+    "strike 1": 0.0,
+    "magnet insertion 1": 0.0,
+    "strike 2": 0.0,
+    "magnet insertion 2": 0.0,
+    "strike 3": 0.0,
+    "magnet insertion 3": 0.0
+  },
+  "volume_mm3": 11948.9
+}
