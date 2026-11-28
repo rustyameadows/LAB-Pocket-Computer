@@ -59,6 +59,26 @@ def positions(rev):
     return pts,h['edges']
 
 
+def stepped_line(rows,xa,ya,xb,yb):
+    # Choose a monotone path. Independently snapping each row can make the leg
+    # of R double back when a four-site row follows an eight-site row.
+    if ya>yb:xa,ya,xb,yb=xb,yb,xa,ya
+    direction=(xb>xa)-(xb<xa)
+    slope=(xb-xa)/(yb-ya)
+    states={x:((x-xa)**2*3,[(x,ya)]) for x in rows[ya]}
+    for y in range(ya+1,yb+1):
+        target=xa+slope*(y-ya)
+        next_states={}
+        for x in rows[y]:
+            options=[(cost+.35*(x-prev-slope)**2,path) for prev,(cost,path) in states.items()
+                     if (x-prev)*direction>=0 and (direction or x==prev)]
+            if options:
+                cost,path=min(options,key=lambda pair:pair[0])
+                next_states[x]=(cost+(x-target)**2*(3 if y==yb else 1),path+[(x,y)])
+        states=next_states
+    return min(states.values(),key=lambda pair:pair[0])[1]
+
+
 def raster(stroke,sites,xmap,ymap):
     rows={}
     for x,y in sites: rows.setdefault(y,[]).append(x)
@@ -70,12 +90,7 @@ def raster(stroke,sites,xmap,ymap):
                 for x in rows[ya]:
                     if min(xa,xb)<=x<=max(xa,xb):dots.add((x,ya))
                 continue
-            for y in range(min(ya,yb),max(ya,yb)+1):
-                target=xa+(xb-xa)*(y-ya)/(yb-ya)
-                x=min(rows[y],key=lambda u:(abs(target-u),u))
-                dots.add((x,y))
-        for x,y in verts:
-            if (x,y) in sites:dots.add((x,y))
+            dots.update(stepped_line(rows,xa,ya,xb,yb))
     return dots
 
 

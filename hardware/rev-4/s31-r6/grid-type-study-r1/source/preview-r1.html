@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAB Pocket · Keypad type test</title>
+<style>
+:root{color-scheme:dark;--bg:#101615;--ink:#eef2e9;--dim:#b3c0b6;--edge:#39433d;--mint:#a9f1c8;font:15px/1.45 Inter,"DejaVu Sans",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}main{max-width:1050px;margin:auto;padding:clamp(16px,3vw,42px)}
+h1,h2,p{margin:0}h1{font-size:clamp(32px,4.5vw,56px);letter-spacing:-.055em;line-height:1.03}h2{font-size:20px;letter-spacing:-.033em}.project{font:600 12px ui-monospace,monospace;letter-spacing:.08em;color:var(--mint);margin-bottom:9px}
+.intro{color:var(--dim);margin-top:8px}.controls,.inline,.modes{display:flex;gap:8px 12px;align-items:center;flex-wrap:wrap}.modes{margin:20px 0 16px;border-block:1px solid var(--edge);padding:10px 0}
+button,input,select{border:1px solid #536259;color:var(--ink);background:#1d2723;border-radius:4px;font:inherit;padding:7px 10px}
+button{cursor:pointer}button:hover,select:hover{border-color:var(--mint)}button[aria-pressed=true]{background:#c3e5ce;color:#15251e;border-color:#c3e5ce}
+:focus-visible{outline:2px solid var(--mint);outline-offset:2px}input{font-family:ui-monospace,monospace}input#msg{width:15ch;text-transform:uppercase}label{display:inline-flex;align-items:center;gap:7px;font-size:13px}
+#level{margin-left:auto}#pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}
+.card canvas{width:100%;display:block;aspect-ratio:1;border:1px solid var(--edge);border-radius:5px;max-height:480px}.card h2{margin:0 0 7px}.status{font:13px/1.5 ui-monospace,monospace;color:var(--mint)}
+#testbox,#controls,#atlas{margin:12px 0}.controls button,.modes button{font-size:13px}.note{font-size:12px;color:var(--dim);margin-top:12px}
+#atlasgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}#atlasgrid canvas{display:block;width:100%;height:auto}#atlasgrid h2{margin-bottom:5px}
+#testbox input{width:5ch;text-transform:uppercase}#score{color:var(--mint);margin-top:8px}.testmode #pair{max-width:440px;grid-template-columns:1fr;margin-inline:auto}
+[hidden]{display:none!important}.capture .modes,.capture #controls,.capture #testbox,.capture .intro,.capture .note,.capture #atlas>p{display:none}.capture main{padding:22px 25px}.capture h1{font-size:32px}.capture .project{font-size:11px}.capture #pair{margin-top:18px}.capture h2{font-size:17px}
+@media(max-width:680px){#level{margin-left:0}#pair,#atlasgrid{gap:8px}.card h2,#atlasgrid h2{font-size:15px}.controls{gap:7px}.status{display:block}}
+</style></head><body><main>
+<header><div class="project">LAB POCKET / 4-INCH / 68 LEDs</div><h1>Keypad type test</h1><p class="intro">One character at a time on the same physical LEDs, with the board upright or docked.</p></header>
+<nav class="modes" aria-label="Test view"><button data-mode="preview" aria-pressed="true">Compare</button><button data-mode="atlas" aria-pressed="false">All characters</button><button data-mode="test" aria-pressed="false">Blind read</button>
+<label id="level">LED level <select id="brightness"><option value="1">Dim room</option><option value=".34">Lower output</option></select></label></nav>
+<div id="controls" class="controls"><label>Message <input id="msg" maxlength="80" value="R5 LAB" aria-label="Message using letters, digits and spaces"></label>
+<button id="prev" aria-label="Previous character">‹</button><button id="play">Play</button><button id="next" aria-label="Next character">›</button>
+<label>Pace <select id="pace"><option value="950">Slow</option><option value="680" selected>Medium</option><option value="420">Fast</option></select></label>
+<label>Try <select id="sample"><option value="">Choose text</option><option>LAB 012</option><option>O0Q</option><option>I1T</option><option>PR B8</option><option>S5 2Z 6G</option><option>ABCDEFGHIJKLMNOPQRSTUVWXYZ</option><option>0123456789</option></select></label><span class="status" id="pos"></span></div>
+<div id="testbox" hidden><p id="trial"></p><form class="inline" id="answerform"><label>What do you see? <input id="answer" aria-label="Your answer" autocomplete="off" maxlength="1"></label><button>Submit</button><button type="button" id="skip">Skip</button></form><p id="score"></p></div>
+<section id="pair"><article class="card" data-board="portrait"><h2>Upright</h2><canvas id="portrait" aria-label="Upright keypad preview"></canvas></article><article class="card" data-board="docked"><h2>Docked · screen to the left</h2><canvas id="docked" aria-label="Horizontal keypad preview"></canvas></article></section>
+<section id="atlas" hidden><p>Each cell shows the lit LED positions for one character. Both orientations use the same scale.</p><div id="atlasgrid">
+<div><h2>Upright</h2><canvas id="atlasportrait" aria-label="Portrait A to Z and 0 to 9"></canvas></div><div><h2>Docked · screen to the left</h2><canvas id="atlasdocked" aria-label="Docked A to Z and 0 to 9"></canvas></div></div></section>
+<p class="note">Dim-room lighting and glow are simulated. Brightness settings are visual comparisons. The board crop uses the original 4-inch mockup at the same scale in both views.</p>
+</main><script type="application/json" id="data">__DATA__</script><script>
+'use strict';
+const d=JSON.parse(document.querySelector('#data').textContent),$=s=>document.querySelector(s);
+const modes=['portrait','docked'],chars=d.alphabet, photo=new Image(),field=82;
+const px=Array.from(d.points,p=>[(p[0]-d.cx)/field+.5,(p[1]-d.cy)/field+.5]);
+let view='preview',cursor=0,playing=false,timer,blank=false,sequence=[],trial=0,answers=[];
+const msg=$('#msg'),answer=$('#answer');
+function text(){return msg.value.toUpperCase().replace(/[^A-Z0-9 ]/g,'')}
+function level(){return Number($('#brightness').value)}
+function active(){return view==='test'?(sequence[trial]?.char||' '):(blank?' ':(text()[cursor]||' '))}
+function lamp(ctx,x,y,on,brightness){
+ ctx.fillStyle='#272d29';ctx.fillRect(x-.55,y-.55,1.1,1.1);
+ if(!on){ctx.fillStyle='#353c35';ctx.fillRect(x-.41,y-.41,.82,.82);return}
+ const g=ctx.createRadialGradient(x,y,.16,x,y,3.3);
+ g.addColorStop(0,'rgba(147,255,197,'+(.91*brightness)+')');
+ g.addColorStop(.22,'rgba(107,255,166,'+(.63*brightness)+')');
+ g.addColorStop(.52,'rgba(64,224,144,'+(.15*brightness)+')');g.addColorStop(1,'rgba(50,200,140,0)');
+ ctx.fillStyle=g;ctx.fillRect(x-3.3,y-3.3,6.6,6.6);
+ const k=Math.sqrt(brightness);
+ ctx.fillStyle='rgb('+[182,255,212].map(ch=>Math.round(ch*k)).join(',')+')';ctx.fillRect(x-.47,y-.47,.94,.94);
+ ctx.fillStyle='rgb('+[234,255,237].map(ch=>Math.round(ch*k)).join(',')+')';ctx.fillRect(x-.29,y-.29,.58,.58);
+}
+function board(mode,ch){
+ const canvas=$('#'+mode),ctx=canvas.getContext('2d');
+ const side=Math.max(320,Math.round(canvas.clientWidth*Math.min(devicePixelRatio||1,2)));
+ if(canvas.width!==side||canvas.height!==side){canvas.width=side;canvas.height=side}
+ ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#101615';ctx.fillRect(0,0,side,side);
+ ctx.translate(side/2,side/2);if(mode==='docked')ctx.rotate(-Math.PI/2);ctx.translate(-side/2,-side/2);
+ ctx.drawImage(photo,0,0,side,side);ctx.scale(side/field,side/field);
+ const lit=new Set(d.glyphs[mode][ch]||[]);
+ px.forEach(([x,y],i)=>lamp(ctx,x*field,y*field,lit.has(i),level()));
+}
+function atlas(mode){
+ const c=$('#atlas'+mode),ctx=c.getContext('2d'),w=840,cell=w/6;
+ c.width=w;c.height=cell*6;
+ ctx.fillStyle='#0a100e';ctx.fillRect(0,0,c.width,c.height);
+ [...chars].forEach((ch,i)=>{
+   const x=i%6*cell,y=Math.floor(i/6)*cell;
+   ctx.fillStyle='#26322b';ctx.fillRect(x+3,y+cell-1,cell-6,1);
+   ctx.save();ctx.translate(x+cell/2,y+cell*.41);
+   ctx.scale(cell*.0106,cell*.0106);
+   if(mode==='docked')ctx.rotate(-Math.PI/2);
+   for(const j of d.glyphs[mode][ch]){
+      const [xx,yy]=px[j];const cx=(xx-.5)*field,cy=(yy-.5)*field;
+      ctx.beginPath();ctx.fillStyle=level()===1?'#a4f9c8':'#6fa384';ctx.arc(cx,cy,1.48,0,Math.PI*2);ctx.fill();
+   }
+   ctx.restore();ctx.font='bold 19px monospace';ctx.fillStyle='#c0d1c3';ctx.textAlign='center';ctx.fillText(ch,x+cell/2,y+cell-7);
+ });
+}
+function draw(){
+ if(!photo.complete||!photo.naturalWidth)return;
+ if(view==='atlas'){modes.forEach(atlas);return}
+ if(view==='test'&&trial>=sequence.length)return;
+ const ch=active();
+ modes.forEach(m=>{if(view!=='test'||m===sequence[trial].mode)board(m,ch)});
+ if(view==='preview')$('#pos').textContent=text().length?(cursor+1)+' / '+text().length+' · '+(text()[cursor]===' '?'space':text()[cursor]):'Enter a message';
+}
+function stop(){playing=false;blank=false;clearTimeout(timer);$('#play').textContent='Play'}
+function advance(step){const n=text().length;if(n)cursor=(cursor+step+n)%n;draw()}
+function tick(){if(!playing)return;timer=setTimeout(()=>{blank=true;draw();timer=setTimeout(()=>{blank=false;advance(1);tick()},115)},Number($('#pace').value)-115)}
+$('#play').onclick=()=>{if(playing)stop();else if(text().length){playing=true;$('#play').textContent='Pause';tick()}draw()};
+$('#prev').onclick=()=>{stop();advance(-1)};$('#next').onclick=()=>{stop();advance(1)};
+msg.oninput=()=>{stop();msg.value=text();cursor=0;$('#sample').value='';draw()};
+$('#sample').onchange=()=>{const t=$('#sample').value;if(t){stop();msg.value=t;cursor=0;draw()}};
+$('#brightness').onchange=draw;
+function shuffled(array){const a=[...array];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function setupTrial(){
+ const done=trial>=sequence.length;
+ $('#answerform').hidden=done;$('#pair').hidden=done;
+ modes.forEach(m=>$('[data-board="'+m+'"]').hidden=!done&&m!==sequence[trial]?.mode);
+ if(done){
+  $('#trial').textContent='Reading test complete';
+  $('#score').textContent=modes.map(m=>{const rows=answers.filter(a=>a.mode===m);
+   const misses=rows.filter(a=>a.char!==a.guess).map(a=>a.char+' read as '+(a.guess||'blank'));
+   return (m==='portrait'?'Upright':'Docked')+' '+(rows.length-misses.length)+' / '+rows.length+(misses.length?' ('+misses.join(', ')+')':'')
+  }).join('  ·  ');return
+ }
+ $('#trial').textContent='Trial '+(trial+1)+' of '+sequence.length;answer.value='';answer.focus();draw();
+}
+function submit(guess){answers.push({...sequence[trial],guess});trial++;setupTrial()}
+$('#answerform').onsubmit=e=>{e.preventDefault();const g=answer.value.toUpperCase();if(/^[A-Z0-9]$/.test(g))submit(g)};
+$('#skip').onclick=()=>submit('');
+function change(next){
+ stop();view=next;
+ document.querySelectorAll('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.mode===view)));
+ $('#controls').hidden=view!=='preview';$('#atlas').hidden=view!=='atlas';$('#testbox').hidden=view!=='test';
+ $('#pair').hidden=view==='atlas';document.body.classList.toggle('testmode',view==='test');
+ modes.forEach(m=>$('[data-board="'+m+'"]').hidden=false);
+ if(view==='test'){
+  const pool=shuffled([...'O0QI1TPRB8S52ZG6']).slice(0,8);
+  sequence=shuffled(pool.flatMap(char=>modes.map(mode=>({mode,char}))));answers=[];trial=0;$('#score').textContent='';setupTrial()
+ }else draw();
+}
+document.querySelectorAll('[data-mode]').forEach(el=>el.onclick=()=>change(el.dataset.mode));
+window.addEventListener('resize',draw);document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();draw()}});
+window.gridReady=new Promise((res,rej)=>{photo.onload=()=>{draw();res()};photo.onerror=rej;photo.src=d.photo});
+window.gridCapture=(mode,char)=>{document.body.classList.add('capture');msg.value=char;cursor=0;change(mode);$('h1').textContent=mode==='atlas'?'Alphabet and numerals':'The letter '+char+' in dim light'};
+</script></body></html>
