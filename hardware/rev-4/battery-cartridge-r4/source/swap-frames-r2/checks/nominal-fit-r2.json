@@ -1,0 +1,147 @@
+{
+  "units": "mm",
+  "locations": [
+    {
+      "strike": [
+        -38.75,
+        13.735,
+        1.77
+      ],
+      "magnet": [
+        -39.42,
+        13.735,
+        2.75
+      ],
+      "strike_kicad": [
+        62.25,
+        54.5
+      ]
+    },
+    {
+      "strike": [
+        -38.75,
+        -25.265,
+        1.77
+      ],
+      "magnet": [
+        -39.42,
+        -25.265,
+        2.75
+      ],
+      "strike_kicad": [
+        62.25,
+        93.5
+      ]
+    },
+    {
+      "strike": [
+        38.75,
+        13.735,
+        1.77
+      ],
+      "magnet": [
+        39.42,
+        13.735,
+        2.75
+      ],
+      "strike_kicad": [
+        139.75,
+        54.5
+      ]
+    },
+    {
+      "strike": [
+        38.75,
+        -25.265,
+        1.77
+      ],
+      "magnet": [
+        39.42,
+        -25.265,
+        2.75
+      ],
+      "strike_kicad": [
+        139.75,
+        93.5
+      ]
+    }
+  ],
+  "frames": {
+    "flat": {
+      "bounds": [
+        [
+          -43.5144,
+          -43.5144,
+          1.88
+        ],
+        [
+          43.5144,
+          43.5144,
+          8.06
+        ]
+      ],
+      "dimensions": [
+        87.029,
+        87.029,
+        6.18
+      ],
+      "volume_mm3": 3230.7,
+      "intersections_mm3": {
+        "glass_removal": 0.0,
+        "pcb": 0.0,
+        "pixels_at_registration_-0.22_-0.22": 0.0,
+        "pixels_at_registration_-0.22_0.22": 0.0,
+        "pixels_at_registration_0.22_-0.22": 0.0,
+        "pixels_at_registration_0.22_0.22": 0.0,
+        "tab_0": 0.0,
+        "magnet_insertion_0": 0.0,
+        "tab_1": 0.0,
+        "magnet_insertion_1": 0.0,
+        "tab_2": 0.0,
+        "magnet_insertion_2": 0.0,
+        "tab_3": 0.0,
+        "magnet_insertion_3": 0.0
+      },
+      "window_radius_mm": 0.75,
+      "window_width_mm": 72.85
+    },
+    "sculpted": {
+      "bounds": [
+        [
+          -44.2162,
+          -47.5881,
+          1.6
+        ],
+        [
+          44.0414,
+          45.6,
+          12.1006
+        ]
+      ],
+      "dimensions": [
+        88.258,
+        93.188,
+        10.501
+      ],
+      "volume_mm3": 14587.2,
+      "intersections_mm3": {
+        "glass_removal": 0.0,
+        "pcb": 0.0,
+        "pixels_at_registration_-0.22_-0.22": 0.0,
+        "pixels_at_registration_-0.22_0.22": 0.0,
+        "pixels_at_registration_0.22_-0.22": 0.0,
+        "pixels_at_registration_0.22_0.22": 0.0,
+        "tab_0": 0.0,
+        "magnet_insertion_0": 0.0,
+        "tab_1": 0.0,
+        "magnet_insertion_1": 0.0,
+        "tab_2": 0.0,
+        "magnet_insertion_2": 0.0,
+        "tab_3": 0.0,
+        "magnet_insertion_3": 0.0
+      },
+      "nominal_skirt_gap_mm": 0.0,
+      "continuous_bottom_perimeter": true
+    }
+  }
+}
