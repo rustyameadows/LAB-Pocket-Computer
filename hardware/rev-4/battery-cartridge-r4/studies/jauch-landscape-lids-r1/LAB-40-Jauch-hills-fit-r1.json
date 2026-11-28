@@ -1,0 +1,19 @@
+{
+  "footprint_mm": [
+    63.4,
+    98.0
+  ],
+  "peak_above_pcb_mm": 16.998,
+  "rise_over_v4_mm": 3.698,
+  "added_volume_cm3": 6.675,
+  "mating_and_cavity_difference_mm3": 1.223e-05,
+  "screw_seat_differences_mm3": [
+    0.00041065,
+    0.0003838
+  ],
+  "overlap_with_v4_tray_and_max_cell_mm3": [
+    0.0,
+    0.0
+  ],
+  "closed_connected_solid": true
+}
