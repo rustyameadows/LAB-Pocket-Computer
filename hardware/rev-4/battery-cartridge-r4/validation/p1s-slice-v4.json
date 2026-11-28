@@ -1,0 +1,51 @@
+{
+  "slicer": "Bambu Studio 02.09.02.62",
+  "nozzle_mm": 0.4,
+  "layer_mm": 0.16,
+  "printed_objects": [
+    {
+      "bbox": {
+        "depth": 98.0,
+        "height": 10.149999618530273,
+        "width": 63.400001525878906,
+        "x": 21.299999237060547,
+        "y": 79.0,
+        "z": 7.34862837248329e-10
+      },
+      "id": 5,
+      "name": "01 Flat tray",
+      "triangle_count": 3768
+    },
+    {
+      "bbox": {
+        "depth": 98.0,
+        "height": 10.979999542236328,
+        "width": 63.39999771118164,
+        "x": 98.30000305175781,
+        "y": 79.0,
+        "z": -1.1181642278756954e-09
+      },
+      "id": 9,
+      "name": "02 Rounded lid",
+      "triangle_count": 7796
+    },
+    {
+      "bbox": {
+        "depth": 78.5,
+        "height": 7.900000095367432,
+        "width": 59.5,
+        "x": 175.25,
+        "y": 90.75,
+        "z": 2.3162840534496354e-09
+      },
+      "id": 13,
+      "name": "03 Inert Jauch gauge",
+      "triangle_count": 268
+    }
+  ],
+  "estimated_time": "1h 31m 31s",
+  "mass_g": 49.33,
+  "supports": false,
+  "gcode_md5_verified": true,
+  "warnings": []
+}
