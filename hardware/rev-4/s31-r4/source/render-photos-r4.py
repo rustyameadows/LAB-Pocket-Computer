@@ -16,10 +16,10 @@ cy=mid-lens_y
 shots={
  'front':(False,(0,0,1),(0,-.001,1),184,0,(1120,1420)),
  'three-quarter':(False,(0,0,1),(.64,-.78,1.55),183,-13,(1240,1400)),
- 'low-angle':(False,(0,-4,1),(-1.50,-1.1,.86),167,14,(1440,1050)),
+ 'low-angle':(False,(0,-1,1),(-1.50,-1.1,.86),188,-56,(1440,1050)),
  'rear':(True,(0,0,1),(-.33,-.41,1.92),180,5,(1120,1420)),
  'display-edge':(False,(bank_x-101+9,mid-bank_y+3,3),(-.33,-.64,1.37),74,-9,(1400,940)),
- 'keypad':(False,(-2,mid-160,4),(.38,-.74,1.16),62,-10,(1400,940)),
+ 'keypad':(False,(-2,mid-160,4),(.27,.65,1.18),62,-10,(1400,940)),
  'rear-optics':(True,(0,cy+13,2),(-.20,-.29,1.5),84,4,(1400,960)),
 }
 panel=bpy.data.collections['03 · Removable display and its flex'];root=bpy.data.objects['LAB Pocket assembly'];floor=bpy.data.objects['Studio floor']

@@ -159,7 +159,10 @@ assert abs(cx-(101-panel['width']/2+panel['active_left']+panel['active']/2))<.00
 assert abs(cy-(top+panel['screen_pad']+panel['active_top']+panel['active']/2))<.002
 box('OV5640 sensor substrate',cx,cy,-.29,8.5,8.5,.55,amber_dark,r=.22)
 box('OV5640 autofocus housing',cx,cy,-1.62,8.1,8.1,2.45,black,r=.42,edge=.14)
-disc('AF barrel',cx,cy,-3.67,3.26,1.76,black);disc('Barrel shoulder',cx,cy,-4.72,3.01,.45,black);disc('Lens face',cx,cy,-5.09,2.78,.51,lens);disc('Lens pupil',cx,cy,-5.36,1.13,.035,dark)
+disc('AF barrel',cx,cy,-3.67,3.26,1.76,black);disc('Barrel shoulder',cx,cy,-4.72,3.01,.45,black);disc('Lens face',cx,cy,-5.09,2.78,.51,lens);disc('Lens pupil',cx,cy,-5.25,1.13,.035,dark)
+outer=material('AF front element',(.16,.27,.34),.08,.10);optics=outer.node_tree.nodes['Principled BSDF'];optics.inputs['Transmission Weight'].default_value=.68;optics.inputs['IOR'].default_value=1.52
+bpy.ops.mesh.primitive_uv_sphere_add(segments=48,ring_count=20,location=loc(cx,cy,-5.23));crown=attach(bpy.context.object,'AF coated front element',parts_col,outer);crown.scale=(2.35,2.35,.16)
+for face_poly in crown.data.polygons:face_poly.use_smooth=True
 stations=[(cx,cy,-.20,6),(tangent,cy,-.20,6)]
 for i in range(1,25):
  t=math.pi*i/24;stations.append((tangent+1.5*math.sin(t),cy,1.30-1.5*math.cos(t),6))
@@ -185,7 +188,10 @@ for i in range(1,25):
 p.extend([(fx,j[1]+5,2.62,20.5),(j[0],j[1]+2,2.62,20.5)])
 ribbon('LCD folded FPC',p,amber,panel_col,'x')
 # GPS envelope top on the rear. Add legible scale-correct identification to its can.
-x,y=parts['U701']['xy'];words('GPS shield identifier','Quectel',x,y+.6,-2.014,1.26,mark,True);words('GPS module code','L96-M33',x,y+2.3,-2.016,.83,mark,True)
+x,y=parts['U701']['xy'];gps_mesh=next(o for o in cad.objects if o.name.startswith('U701 ·'))
+shield_face=min((gps_mesh.matrix_world@Vector(p)).z for p in gps_mesh.bound_box)-.012
+etch=material('Shield engraving',(.085,.085,.077),.45,.22)
+words('GPS shield identifier','Quectel',x,y+.6,shield_face,1.26,etch,True);words('GPS module code','L96-M33',x,y+2.3,shield_face,.83,etch,True)
 # Flat studio floor; camera poses and board flip are chosen per photograph.
 floor_mat=material('Warm grey studio paper',(.40,.395,.374),.82,0,23)
 bpy.ops.mesh.primitive_plane_add(size=2400,location=(0,0,-8.08));floor=bpy.context.object;floor.name='Studio floor';relink(floor,studio);floor.data.materials.append(floor_mat)
