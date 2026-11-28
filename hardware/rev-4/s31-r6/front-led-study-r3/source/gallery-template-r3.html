@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAB Pocket · Front LED spacing</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:light;--ink:#202321;--mute:#555e58;--line:#c9ccc4;--paper:#f8f8f4;--green:#235942;--sans:"Inter","DejaVu Sans",sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}
+main{width:min(1550px,100%);margin:auto;padding:clamp(18px,3vw,48px)}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:clamp(35px,4.5vw,68px);letter-spacing:-.062em;line-height:1.05;font-weight:600}
+.project{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.09em;margin-bottom:10px;color:var(--green)}
+.lead{font-size:15px;color:var(--mute);margin:12px 0 0;line-height:1.5}
+label,.label{font-size:12px;font-weight:650}select,button{font:inherit;color:inherit}select,button,input{accent-color:var(--green)}
+select,button{cursor:pointer;border:1px solid var(--line);border-radius:5px;background:#fff;padding:8px 11px;font-size:13px}
+button:hover,select:hover{border-color:#68766c}button:focus-visible,select:focus-visible,canvas:focus-visible,input:focus-visible{outline:3px solid #277e60;outline-offset:2px}
+.assembly,.transport,.wave-tabs,.clock{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.assembly label{display:flex;align-items:center;gap:7px}
+.toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding:15px 0;border-block:1px solid var(--line);margin:24px 0 18px}
+.wave-tabs{gap:4px}.wave-tabs button{background:transparent;border-color:transparent}.wave-tabs button[aria-pressed=true]{background:#25382f;color:white}
+input[type=range]{width:100px}.clock{border-left:1px solid var(--line);padding-left:12px}.clock button{min-width:64px}button:disabled,input:disabled{opacity:.46;cursor:default}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(9px,1.3vw,24px)}
+article{min-width:0}canvas{display:block;width:100%;height:auto;aspect-ratio:88/84;border:1px solid #bbbbb1;border-radius:5px;background:#bab8ac;cursor:crosshair}
+.cardtitle{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:5px;margin:13px 0 5px}h2{font-size:clamp(17px,1.65vw,25px);letter-spacing:-.045em}.count{font-size:12px;color:var(--green);font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}
+article p{font-size:13px;line-height:1.55;color:var(--mute);max-width:40ch}
+.foot{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px 24px;margin-top:25px;border-top:1px solid var(--line);padding-top:15px;font-size:13px;color:var(--mute)}
+.legend{display:flex;gap:15px;align-items:center;flex-wrap:wrap}.mark{display:inline-block;width:9px;height:9px;border-radius:1px;margin-right:5px;border:1px solid #55645a}.new{background:#6cf1d8}.old{background:#f4cf84}
+#hint{line-height:1.5}.capture header,.capture .toolbar,.capture .foot,.capture .lead,.capture .project{display:none}.capture main{width:100%;padding:18px 20px 14px}
+#exporthead{display:none}.capture #exporthead{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:14px}.capture #exporthead strong{font-size:26px;letter-spacing:-.045em}.capture #exporthead span{font-size:15px;color:var(--mute)}
+.capture .gallery{gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}.capture .cardtitle{margin-top:9px}.capture h2{font-size:21px}.capture .count{font-size:13px}.capture article p{font-size:12px}
+@media(max-width:1000px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.cardtitle{margin:8px 0 3px}.gallery{row-gap:20px}}
+@media(max-width:550px){.toolbar{margin-top:16px}.assembly{gap:7px}.assembly label,.transport{font-size:11px}.clock{border:0;padding:0}.gallery{gap:14px 8px}article p{font-size:12px}.cardtitle{display:block}.count{display:block;margin-top:2px}}
+.gallery,.capture .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:650px){.gallery{grid-template-columns:1fr}}
+</style></head><body><main>
+<header><div><div class="project">LAB POCKET / S31 · R3</div><h1>Front LED spacing</h1><p class="lead">The original layout alongside two small increases. Each step adds 12 lights.</p></div>
+<div class="assembly"><label>Pattern <select id="pattern"><option value="stars">Star field</option><option value="weave">Woven grid</option></select></label><label>Panel <select id="panel"><option value="40">4.0″</option><option value="34">3.4″</option></select></label>
+<label>Mount <select id="mount"><option value="bare">Carrier only</option><option value="trim">Squiggle on</option></select></label>
+<label>View <select id="view"><option value="keys">Key area</option><option value="full">Full board</option></select></label></div></header>
+<div class="toolbar"><div class="wave-tabs" role="group" aria-label="Display effect">
+<button data-effect="map" aria-pressed="true">Placement</button><button data-effect="wave" aria-pressed="false">Color wave</button><button data-effect="ripple" aria-pressed="false">Key ripple</button><button data-effect="stars" aria-pressed="false">Twinkle</button></div>
+<div class="transport"><label for="key">Ripple from</label><select id="key"></select><div class="clock"><button id="play" disabled>Play</button>
+<label for="phase">Phase</label><input id="phase" type="range" min="0" max="1000" value="0" disabled></div></div></div>
+<div id="exporthead"><strong>LAB Pocket · Front LED spacing</strong><span id="exportlabel"></span></div>
+<section class="gallery" aria-label="Three density steps"></section>
+<div class="foot"><div class="legend" id="legend"><span><i class="mark old"></i>Original layout</span><span><i class="mark new"></i>Additions since R1</span></div>
+<div id="hint">Select a switch in any view to compare the same ripple at each density.</div></div>
+</main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.querySelector('#payload').textContent);
+const steps=[0,12,24];
+const $=s=>document.querySelector(s), boards={}, images={};
+const panel=$('#panel'), mount=$('#mount'), view=$('#view'), key=$('#key'), play=$('#play'), slider=$('#phase');
+let effect='map', phase=0, playing=false, last=0;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const TAU=2*Math.PI, period=6500;
+function current(){return data.placements[panel.value]}
+for(let i=0;i<20;i++)key.add(new Option(String(i+1).padStart(2,'0'),String(i)));
+key.value='12';
+for(const step of steps){
+ const id=String(step), card=document.createElement('article');
+ const label=step===0?'Original R1':'R1 + '+step+' LEDs';
+ card.innerHTML='<canvas aria-label="'+label+'. Click a switch to start a ripple."></canvas><div class="cardtitle"><h2>'+label+'</h2><span class="count"></span></div>';
+ $('.gallery').append(card);
+ const canvas=card.querySelector('canvas');
+ boards[id]={canvas,ctx:canvas.getContext('2d'),count:card.querySelector('.count')};
+ canvas.addEventListener('pointerdown',e=>{
+   const rect=canvas.getBoundingClientRect(), v=viewport();
+   const x=v.x+(e.clientX-rect.left)/rect.width*v.w,y=v.y+(e.clientY-rect.top)/rect.height*v.h;
+   const hits=current().keys.map(([a,b],i)=>({i,d:Math.hypot(x-a,y-b)})).sort((a,b)=>a.d-b.d);
+   if(hits[0].d<5.4){ key.value=String(hits[0].i); triggerKey(); }
+ });
+}
+function viewport(){
+ const [l,t,r,b]=current().edges;
+ if(view.value==='full'){
+   // Both crop modes retain the orthographic source scale and physical aspect ratio.
+   return {x:(l+r)/2-49,y:t-4,w:98,h:b-t+8};
+ }
+ return {x:(l+r)/2-44,y:110.5,w:88,h:84};
+}
+function updateSizes(){
+
+ const v=viewport();
+ Object.values(boards).forEach(({canvas})=>{
+   canvas.style.aspectRatio=v.w+'/'+v.h;
+   const w=Math.max(240,Math.round(canvas.getBoundingClientRect().width*Math.min(devicePixelRatio||1,2)));
+   canvas.width=w; canvas.height=Math.round(w*v.h/v.w);
+ });
+ draw();
+}
+const colors=[[71,230,215],[105,154,255],[198,140,255],[255,150,119],[255,214,120],[71,230,215]];
+function palette(t){
+ const pos=((t%1+1)%1)*(colors.length-1), i=Math.floor(pos), f=pos-i;
+ return colors[i].map((v,j)=>v+(colors[i+1][j]-v)*f);
+}
+function lamp(x,y,isNew){
+ if(effect==='map')return {c:isNew?[104,255,221]:[255,214,144],a:isNew ? .93 : .8};
+ const [l,,r]=current().edges, u=(x-l)/(r-l), v=(y-117)/73;
+ if(effect==='wave'){
+   const w=u*.74+v*.61-phase, crest=(.5+.5*Math.cos(TAU*(2*w+.07)))**1.2;
+   return {c:palette(w+.14),a:.21+.79*crest};
+ }
+ if(effect==='ripple'){
+   const [a,b]=current().keys[Number(key.value)];
+   const distance=Math.hypot(x-a,y-b);
+   const cycle=((phase-distance/108)%1+1)%1;
+   const crest=Math.exp(-((cycle/.066)**2)); // fast leading crest, expanding from this key
+   return {c:palette(.01+.58*cycle+distance*.003),a:.035+.965*crest};
+ }
+ const hash=Math.sin(x*51.139+y*17.733)*421.863;
+ const offset=hash-Math.floor(hash), beat=1+Math.floor(offset*2.9);
+ const sparkle=((1+Math.cos(TAU*(phase*beat+offset)))/2)**7;
+ return {c:palette(offset*.64),a:.045+.955*sparkle};
+}
+const sprites=new Map();
+function emitPixel(ctx,x,y,isNew){
+ const {c,a}=lamp(x,y,isNew);
+ const rgb=c.map(v=>Math.min(255,Math.round(v/12)*12)), opacity=Math.round(a*24)/24;
+ const key=rgb.join(',')+'/'+opacity+'/'+isNew;
+ let image=sprites.get(key);
+ if(!image){
+   image=document.createElement('canvas');image.width=image.height=48;
+   const pen=image.getContext('2d');
+   pen.setTransform(10,0,0,10,24,24);
+   pen.fillStyle=isNew?'#8c8b77':'#9b9281';pen.fillRect(-.55,-.55,1.1,1.1);
+   pen.fillStyle='#49504d';pen.fillRect(-.47,-.47,.94,.94);
+   if(opacity>.04){
+     const radius=1.4+opacity*.48,halo=pen.createRadialGradient(0,0,.23,0,0,radius);
+     halo.addColorStop(0,'rgba('+rgb+','+(opacity*.54)+')');
+     halo.addColorStop(.38,'rgba('+rgb+','+(opacity*.22)+')');halo.addColorStop(1,'rgba('+rgb+',0)');
+     pen.fillStyle=halo;pen.fillRect(-radius,-radius,2*radius,2*radius);
+   }
+   const body=rgb.map(ch=>Math.round(34+(ch-34)*opacity));
+   pen.fillStyle='rgb('+body+')';pen.fillRect(-.45,-.45,.9,.9);
+   const core=body.map(ch=>Math.round(ch+(255-ch)*opacity*.4));
+   pen.fillStyle='rgb('+core+')';pen.fillRect(-.28,-.28,.56,.56);
+   if(sprites.size>=2400)sprites.clear();
+   sprites.set(key,image);
+ }
+ ctx.drawImage(image,x-2.4,y-2.4,4.8,4.8);
+}
+function draw(){
+ const h=current(), layout=h.patterns[$('#pattern').value], v=viewport(), photo=images[panel.value+mount.value];
+ if(!photo?.complete||!photo.naturalWidth)return;
+ const mm=1250/182, mid=(h.edges[1]+h.edges[3])/2;
+ const sx=480+(v.x-101)*mm,sy=625+(v.y-mid)*mm;
+ for(const [id,{canvas,ctx,count}] of Object.entries(boards)){
+   count.textContent=(h.existing.length+layout.original.length+Number(id))+' front LEDs';
+   if(!canvas.offsetWidth)continue;
+   ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(photo,sx,sy,v.w*mm,v.h*mm,0,0,canvas.width,canvas.height);
+   const scaleX=canvas.width/v.w,scaleY=canvas.height/v.h;
+   ctx.setTransform(scaleX,0,0,scaleY,-v.x*scaleX,-v.y*scaleY);
+   for(const [x,y] of h.existing)emitPixel(ctx,x,y,false);
+   for(const [x,y] of layout.original)emitPixel(ctx,x,y,false);
+   for(const [x,y] of layout.additional.slice(0,Number(id)))emitPixel(ctx,x,y,true);
+ }
+ slider.value=Math.round(phase*1000);
+}
+function syncControls(){
+ document.querySelectorAll('[data-effect]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.effect===effect)));
+ play.disabled=slider.disabled=effect==='map';play.textContent=playing?'Pause':'Play';
+ $('#legend').style.visibility=effect==='map'?'visible':'hidden';
+}
+function setEffect(next,initial=0){
+ effect=next;phase=initial;playing=next!=='map'&&!reduced.matches;last=performance.now();
+ syncControls();draw();
+}
+function triggerKey(){setEffect('ripple',reduced.matches ? .16 : 0)}
+document.querySelectorAll('[data-effect]').forEach(el=>el.onclick=()=>setEffect(el.dataset.effect,el.dataset.effect==='ripple'&&reduced.matches ? .16 : 0));
+play.onclick=()=>{playing=!playing;last=performance.now();syncControls()};
+slider.oninput=()=>{playing=false;phase=Number(slider.value)/1000;syncControls();draw()};
+panel.onchange=mount.onchange=view.onchange=$('#pattern').onchange=updateSizes;
+key.onchange=triggerKey;
+reduced.addEventListener('change',()=>{if(reduced.matches){playing=false;syncControls()}});
+function tick(now){
+ if(playing && !document.hidden){phase=(phase+Math.min(125,now-last)/period)%1;draw()}
+ last=now;requestAnimationFrame(tick);
+}
+const loaded=Promise.all(Object.entries(data.photos).map(([name,src])=>new Promise((resolve,reject)=>{
+ const img=new Image();images[name]=img;img.onload=resolve;img.onerror=reject;img.src=src;
+})));
+loaded.then(()=>{updateSizes();syncControls();requestAnimationFrame(tick);});
+window.addEventListener('resize',updateSizes);
+// Fixed-phase stills use the same renderer and physical coordinates as the interactive controls.
+window.studyPreview={ready:loaded,capture(options){
+ document.body.classList.add('capture');panel.value=options.size;mount.value=options.mount||'bare';
+ $('#pattern').value=options.pattern;
+ view.value=options.view||'keys';effect=options.effect;phase=options.phase;playing=false;
+ $('#exportlabel').textContent=options.label;syncControls();updateSizes();
+}};
+</script></body></html>
