@@ -2,7 +2,7 @@
 import pcbnew as k
 
 def vec(x,y):
-    return k.VECTOR2I(k.FromMM(round(x,6)),k.FromMM(round(y,6)))
+    return k.VECTOR2I(round(x*1_000_000),round(y*1_000_000))
 
 def route(board,fps,size):
     def pad(ref,n):

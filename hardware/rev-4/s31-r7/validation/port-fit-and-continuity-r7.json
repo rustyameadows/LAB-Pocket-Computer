@@ -1,0 +1,78 @@
+{
+  "34": {
+    "optional_second_socket_fit_study": {
+      "populated": false,
+      "center_spacing_mm": 48,
+      "plug_to_nearest_populated_rear_footprint_mm": 3.241,
+      "socket_to_nearest_populated_rear_footprint_mm": 2.63,
+      "plug_to_gnss_rule_area_mm": 13.6,
+      "mirrored_support_bounding_box_conflicts": [
+        [
+          "U801",
+          "C701"
+        ],
+        [
+          "C801",
+          "C701"
+        ]
+      ]
+    },
+    "gpio_copper_paths": 8,
+    "protected_power_and_ground_continuity": true,
+    "earlier_component_placements_verified": 380,
+    "edge_geometry_verified": true,
+    "top_edge_y_mm": 37.70500000000001,
+    "connector_center_x_mm": 125.0,
+    "rear_view_offset_left_of_center_mm": 24.0,
+    "socket_mouth_inset_mm": 0.725,
+    "plug_sweep_width_mm": 13.5,
+    "straight_approach_outside_edge_mm": 15,
+    "plug_sweep_to_nearest_other_rear_footprint_mm": 1.675,
+    "nearest_rear_ref": "U801",
+    "plug_sweep_to_gps_keepout_mm": 13.6,
+    "carrier_and_trim_intersection_mm3": 0,
+    "erc_violations": 0,
+    "drc_violations": 0,
+    "schematic_parity_issues": 0,
+    "r5_reported_unconnected_items": 499,
+    "r7_reported_unconnected_items": 499
+  },
+  "40": {
+    "optional_second_socket_fit_study": {
+      "populated": false,
+      "center_spacing_mm": 48,
+      "plug_to_nearest_populated_rear_footprint_mm": 3.241,
+      "socket_to_nearest_populated_rear_footprint_mm": 2.75,
+      "plug_to_gnss_rule_area_mm": 13.6,
+      "mirrored_support_bounding_box_conflicts": [
+        [
+          "U801",
+          "C701"
+        ],
+        [
+          "C801",
+          "C701"
+        ]
+      ]
+    },
+    "gpio_copper_paths": 8,
+    "protected_power_and_ground_continuity": true,
+    "earlier_component_placements_verified": 380,
+    "edge_geometry_verified": true,
+    "top_edge_y_mm": 28.235000000000014,
+    "connector_center_x_mm": 125.0,
+    "rear_view_offset_left_of_center_mm": 24.0,
+    "socket_mouth_inset_mm": 0.725,
+    "plug_sweep_width_mm": 13.5,
+    "straight_approach_outside_edge_mm": 15,
+    "plug_sweep_to_nearest_other_rear_footprint_mm": 1.675,
+    "nearest_rear_ref": "U801",
+    "plug_sweep_to_gps_keepout_mm": 13.6,
+    "carrier_and_trim_intersection_mm3": 0,
+    "erc_violations": 0,
+    "drc_violations": 0,
+    "schematic_parity_issues": 0,
+    "r5_reported_unconnected_items": 499,
+    "r7_reported_unconnected_items": 499
+  }
+}

@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-11-28T09:21:17",
+    "date": "2026-11-28T09:26:21",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -4092,12 +4092,12 @@
                     "uuid": "6eb4cf95-933a-4d28-8863-415471a4692f"
                 },
                 {
-                    "description": "Pad B1 [GND] of J1 on B.Cu",
+                    "description": "Pad A12 [GND] of J1 on B.Cu",
                     "pos": {
                         "x": 97.8,
                         "y": 184.645
                     },
-                    "uuid": "31cc3618-5ba4-4e46-a383-ccf4955582d5"
+                    "uuid": "18d6fd05-db7a-4e60-b7a6-4bece65ad665"
                 }
             ],
             "severity": "error",
@@ -4268,12 +4268,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad B1 [GND] of J1 on B.Cu",
+                    "description": "Pad A12 [GND] of J1 on B.Cu",
                     "pos": {
                         "x": 97.8,
                         "y": 184.645
                     },
-                    "uuid": "31cc3618-5ba4-4e46-a383-ccf4955582d5"
+                    "uuid": "18d6fd05-db7a-4e60-b7a6-4bece65ad665"
                 },
                 {
                     "description": "Pad A1 [GND] of J1 on B.Cu",
@@ -4299,12 +4299,12 @@
                     "uuid": "9fa1138f-24ad-4eb3-85f6-e282e4206e63"
                 },
                 {
-                    "description": "Pad B1 [GND] of J1 on B.Cu",
+                    "description": "Pad A12 [GND] of J1 on B.Cu",
                     "pos": {
                         "x": 97.8,
                         "y": 184.645
                     },
-                    "uuid": "31cc3618-5ba4-4e46-a383-ccf4955582d5"
+                    "uuid": "18d6fd05-db7a-4e60-b7a6-4bece65ad665"
                 }
             ],
             "severity": "error",
@@ -5607,7 +5607,7 @@
                         "x": 114.275,
                         "y": 63.7
                     },
-                    "uuid": "74d99e9b-3176-4601-a14f-20a5be7221c7"
+                    "uuid": "cb85c6ae-c205-4614-b682-ebb59a816f6a"
                 },
                 {
                     "description": "Pad 2 [GND] of C512 on F.Cu",
@@ -5653,7 +5653,7 @@
                         "x": 115.275,
                         "y": 44.855
                     },
-                    "uuid": "b8ef077f-d25a-4e55-9f0e-f567a06aeda9"
+                    "uuid": "ea207376-e9e4-474c-8c0c-2758b9b49ca1"
                 },
                 {
                     "description": "Pad 2 [GND] of C516 on F.Cu",
@@ -5883,7 +5883,7 @@
                         "x": 118.6,
                         "y": 58.425
                     },
-                    "uuid": "61f76409-f032-4d4e-83bd-644bb1aa2569"
+                    "uuid": "d9a9c1ba-456a-42d1-a9fb-33e81ad74f04"
                 },
                 {
                     "description": "Pad 2 [GND] of C510 on F.Cu",
@@ -5906,7 +5906,7 @@
                         "x": 118.6,
                         "y": 58.425
                     },
-                    "uuid": "61f76409-f032-4d4e-83bd-644bb1aa2569"
+                    "uuid": "d9a9c1ba-456a-42d1-a9fb-33e81ad74f04"
                 },
                 {
                     "description": "Pad 12 [GND] of U4 on F.Cu",
@@ -5983,7 +5983,7 @@
                         "x": 118.6,
                         "y": 58.425
                     },
-                    "uuid": "61f76409-f032-4d4e-83bd-644bb1aa2569"
+                    "uuid": "d9a9c1ba-456a-42d1-a9fb-33e81ad74f04"
                 }
             ],
             "severity": "error",
@@ -11081,7 +11081,7 @@
                         "x": 112.725,
                         "y": 63.7
                     },
-                    "uuid": "75c9d531-0559-4e33-a868-47ccc4cb8f1f"
+                    "uuid": "54e7a7e6-d2c2-479a-8c76-084d911adaa7"
                 },
                 {
                     "description": "Pad 1 [3V3] of C512 on F.Cu",
@@ -11150,7 +11150,7 @@
                         "x": 113.0,
                         "y": 44.855
                     },
-                    "uuid": "9c86900c-c1e0-4f42-a74d-5d2a31e8954a"
+                    "uuid": "4e414d5b-adca-44a2-8b5b-825bcd0310c6"
                 },
                 {
                     "description": "Pad 1 [3V3] of R23 on F.Cu",
@@ -11181,7 +11181,7 @@
                         "x": 113.0,
                         "y": 44.855
                     },
-                    "uuid": "9c86900c-c1e0-4f42-a74d-5d2a31e8954a"
+                    "uuid": "4e414d5b-adca-44a2-8b5b-825bcd0310c6"
                 }
             ],
             "severity": "error",
