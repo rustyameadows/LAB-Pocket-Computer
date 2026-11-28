@@ -1,0 +1,9 @@
+34: board 74.000 x 154.295 mm. All eight outer outline primitives, front controls and legends, both cards, all original drills, battery and USB match R2.
+  Slot 128.800, 73.620 mm in KiCad front-view coordinates. Center lowered 28.915 mm. Clear opening 4 x 14 mm; camera axis 99.945, 73.620; model flex length 63.450 mm.
+  GPS centered at X=101, physical top edge 1.15 mm from outline. Antenna copper exclusion begins 1.15 mm from outline; LCD glass overlaps its Y extent by 4.87 mm including the KiCad clearance tab. Metal extent and Z spacing require a physical test.
+  All 42 named support footprints are in the rear side strips. All old nets match except the two assigned RP UART pins. Both RF link traces connect. Native connectivity reports 1049 remaining connections.
+40: board 80.000 x 163.765 mm. All eight outer outline primitives, front controls and legends, both cards, all original drills, battery and USB match R2.
+  Slot 132.000, 68.235 mm in KiCad front-view coordinates. Center lowered 32.000 mm. Clear opening 4 x 14 mm; camera axis 101.000, 68.235; model flex length 63.450 mm.
+  GPS centered at X=101, physical top edge 1.15 mm from outline. Antenna copper exclusion begins 1.15 mm from outline; LCD glass overlaps its Y extent by 4.06 mm including the KiCad clearance tab. Metal extent and Z spacing require a physical test.
+  All 42 named support footprints are in the rear side strips. All old nets match except the two assigned RP UART pins. Both RF link traces connect. Native connectivity reports 1049 remaining connections.
+The populated electrical nets agree between variants.
