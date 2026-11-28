@@ -1,0 +1,78 @@
+{
+  "only_rear_footprints_in_pack_bed": [
+    "H901",
+    "H902",
+    "J901",
+    "J902",
+    "J903",
+    "J904"
+  ],
+  "front_through_holes_in_pack_bed": 0,
+  "mechanical_keepouts": 10,
+  "speaker_centers_mm": [
+    [
+      83.0,
+      50.5
+    ],
+    [
+      119.0,
+      50.5
+    ]
+  ],
+  "led_centers_mm": [
+    [
+      64.5,
+      50.5
+    ],
+    [
+      137.5,
+      50.5
+    ]
+  ],
+  "audio_jack_center_mm": [
+    62.5,
+    62.5
+  ],
+  "speaker_to_midline_mm": 18,
+  "speaker_lift_mm": 6.5,
+  "outline_and_slots_identical": true,
+  "camera_rule_areas_identical": true,
+  "camera_and_display_sockets_identical": true,
+  "verified_copper_groups": [
+    [
+      "J901.1",
+      "U11.2",
+      "U11.3",
+      "C20.1"
+    ],
+    [
+      "J902.1",
+      "U11.1"
+    ],
+    [
+      "J903.1",
+      "U11.17",
+      "C20.2",
+      "R26.2"
+    ],
+    [
+      "J904.1",
+      "R901.2"
+    ],
+    [
+      "R26.1",
+      "U11.16",
+      "R901.1"
+    ],
+    [
+      "U2.11",
+      "J802.2"
+    ],
+    [
+      "U2.12",
+      "J802.3"
+    ]
+  ],
+  "unconnected_host_items": 499,
+  "physical_error_count": 0
+}
