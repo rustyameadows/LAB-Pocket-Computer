@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Polka Parade · LAB Pocket</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#2a1916;color:#fff4d7;font:14px system-ui,sans-serif}body{margin:0;min-height:100svh;display:grid;place-items:center}
+main{width:min(94vw,calc(100svh - 86px),760px);margin:12px auto}canvas{width:100%;height:auto;aspect-ratio:1;display:block;box-shadow:0 8px 30px #11090670;touch-action:none;outline-offset:4px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 0}button{touch-action:manipulation;min-height:35px;color:#fff4d7;font:inherit;border:1px solid #9e8175;border-radius:24px;padding:5px 13px;background:#2a1916;cursor:pointer}button:focus-visible,button:hover{background:#51342d}button:disabled{opacity:.5;cursor:default}small{font-size:12px;color:#e7cfc0}.pad{display:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:600px),(pointer:coarse){main{width:min(100vw,calc(100svh - 120px),720px)}nav{padding:0 8px;flex-wrap:wrap}.pad{display:flex;gap:4px}.pad button{width:40px;height:40px;padding:0;font-size:18px}nav small{flex-basis:100%;text-align:center}}
+</style></head><body><main><canvas width="720" height="720" id="game" tabindex="0" aria-label="Polka Parade. Press Enter or tap to start."></canvas>
+<nav aria-label="Parade controls"><small id="hint">Enter or tap to start</small><div class="pad" aria-label="Steer"><button data-dir="left" aria-label="Left">←</button><button data-dir="up" aria-label="Up">↑</button><button data-dir="down" aria-label="Down">↓</button><button data-dir="right" aria-label="Right">→</button></div><button id="action" type="button">Start</button></nav>
+<p id="live" class="sr" role="status" aria-live="polite"></p></main><script>
+'use strict';
+const state={},art={},assets=ASSETS,cv=document.querySelector('canvas'),ctx=cv.getContext('2d',{alpha:false});
+let edges=new Set(), commands=[], last='', inputs=[], ready=false, ui='';
+function pressed(key){return edges.has(key)}
+function scene(k){commands.push([k,0,0])}
+function stamp(k,x,y){commands.push([k,x,y])}
+RULES
+function render(){
+ commands=[];paint();const sig=JSON.stringify(commands);
+ if(sig!==last){commands.forEach(([k,x,y],i)=>{const im=art[k];ctx.drawImage(im,i?Math.floor(x-im.width/2):0,i?Math.floor(y-im.height/2):0)});last=sig}
+ const mode=state.mode, sigUI=mode+':'+state.level+':'+state.gathered;
+ if(ui===sigUI)return;ui=sigUI;
+ const action=document.querySelector('#action'),hint=document.querySelector('#hint');
+ action.textContent=({cover:'Start',ready:'Steer to start',play:'Pause',pause:'Resume',crash:'Try again',home:'Next garden',finish:'Play again'})[mode];
+ action.disabled=mode==='ready';
+ hint.textContent=mode==='ready'||mode==='play'?'Arrow keys or swipe to steer · Enter to pause':'Enter or tap to continue';
+ const label=state.status+'. '+(mode==='ready'||mode==='play'?state.gathered+' of '+TARGETS[state.level].length+' hatchlings. '+(state.baby<0?'Head for the daisy.':''):'');
+ cv.setAttribute('aria-label',label);document.querySelector('#live').textContent=label;
+}
+function step(keys){edges=new Set(keys);update();render();edges.clear()}
+function send(k){if(ready&&inputs.length<4)inputs.push(k)}
+const directions={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right',w:'up',s:'down',a:'left',d:'right',Enter:'a',' ':'a',Escape:'start'};
+document.addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||(e.target.tagName==='BUTTON'&&(e.key==='Enter'||e.key===' ')))return;
+ const k=directions[e.key];if(k){e.preventDefault();if(!e.repeat)send(k)}});
+function bindButton(button,activate,eventName){
+ button.addEventListener(eventName,e=>{if(e.button===0&&e.isPrimary){e.preventDefault();activate()}});
+ button.addEventListener('click',e=>{if(e.detail===0)activate()});
+}
+bindButton(document.querySelector('#action'),()=>{cv.focus({preventScroll:true});send('a')},'pointerup');
+document.querySelectorAll('[data-dir]').forEach(b=>bindButton(b,()=>send(b.dataset.dir),'pointerdown'));
+let touch=null;
+cv.onpointerdown=e=>{if(!ready||touch||e.button!==0)return;cv.focus({preventScroll:true});cv.setPointerCapture(e.pointerId);touch=[e.pointerId,e.clientX,e.clientY]};
+cv.onpointercancel=()=>{touch=null};
+cv.onpointerup=e=>{if(!touch||touch[0]!==e.pointerId)return;
+ const dx=e.clientX-touch[1],dy=e.clientY-touch[2];touch=null;
+ if(state.mode!=='ready'&&state.mode!=='play'){send('a');return}
+ if(Math.max(Math.abs(dx),Math.abs(dy))>Math.max(12,cv.clientWidth*.035))send(Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'))};
+let prev=0,acc=0;
+function frame(now){if(!prev)prev=now;acc+=Math.min(now-prev,100);prev=now;
+ while(acc>=1000/30){step(inputs.length?[inputs.shift()]:[]);acc-=1000/30}requestAnimationFrame(frame)}
+function suspend(){inputs=[];if(ready&&state.mode==='play')step(['start']);prev=0;acc=0}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)suspend()});
+window.addEventListener('blur',suspend);
+Promise.all(Object.entries(assets).map(async([k,url])=>{const im=new Image();im.src='data:image/webp;base64,'+url;await im.decode();art[k]=im})).then(()=>{init();ready=true;render();requestAnimationFrame(frame)}).catch(()=>document.querySelector('#hint').textContent='The artwork could not load. Reopen the game in a current browser.');
+</script></body></html>
