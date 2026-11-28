@@ -86,7 +86,7 @@ def build_board(size,master,netlist):
     fps={f.GetReference():f for f in board.GetFootprints()}
     for f in fps.values():
         f.SetSheetfile(f.GetSheetfile().replace(size+'-r5',size+'-r7'))
-    coords={'J801':(125,top+3.30,0),'U801':(114.5,top+4,0),'C801':(114.5,top+6.45,0),'C802':(118.0,top+5.90,90)}
+    coords={'J801':(125,top+3.30,0),'U801':(114.5,top+4,0),'C801':(114.5,top+7.15,0),'C802':(117.5,top+8.20,0)}
     root=ET.parse(netlist)
     for ref,(x,y,angle) in coords.items():
         c=root.find('components/comp[@ref="'+ref+'"]')
@@ -115,9 +115,13 @@ def build_board(size,master,netlist):
                     pad.SetNet(net);pad.SetPinFunction(node.get('pinfunction',''));pad.SetPinType(node.get('pintype',''))
     # Mounts are near the mating opening; solder tails must point inboard.
     assert fps['J801'].FindPadByNumber('MP').GetPosition().y < fps['J801'].FindPadByNumber('1').GetPosition().y
-    routefile=HERE/'source/route-port-r7.py'
-    if routefile.exists():
-        runpy.run_path(str(routefile))['route'](board,fps,size)
+    legend=k.PCB_TEXT(board)
+    legend.SetText('3V3  47-40  GND')
+    legend.SetTextSize(pcb['vec'](.8,.8));legend.SetTextThickness(k.FromMM(.15))
+    legend.SetLayer(k.B_SilkS);legend.SetMirrored(True)
+    legend.SetPosition(pcb['vec'](125,top+10.5))
+    board.Add(legend)
+    runpy.run_path(str(HERE/'source/route-port-r7.py'))['route'](board,fps,size)
     path=master.with_suffix('.kicad_pcb')
     with tempfile.TemporaryDirectory() as tmp:
         tmpfile=Path(tmp)/path.name;k.SaveBoard(str(tmpfile),board);shutil.copyfile(tmpfile,path)
