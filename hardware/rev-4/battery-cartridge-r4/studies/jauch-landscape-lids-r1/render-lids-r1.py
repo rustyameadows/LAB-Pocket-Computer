@@ -1,0 +1,100 @@
+"""Blender: open LAB-40-installed-v4.blend, run with -- DIRECTORY CONCEPT."""
+import sys,runpy
+from pathlib import Path
+import bpy,bmesh
+import numpy as np
+from mathutils import Vector,Matrix
+
+out,kind=sys.argv[sys.argv.index('--')+1:]
+out=Path(out)
+surface=runpy.run_path(str(Path(__file__).with_name('relief-r1.py')))
+s=bpy.context.scene
+stock=bpy.data.objects['jauch lid']
+origin=stock.location.copy()
+stock.hide_render=True
+bpy.ops.wm.stl_import(filepath=str(out/f'LAB-40-Jauch-{kind}-lid-r1.stl'))
+lid=bpy.context.object
+lid.name='Landscape lid';lid.location=origin
+mesh=bmesh.new();mesh.from_mesh(lid.data)
+for face in mesh.faces: face.smooth=True
+for e in mesh.edges:
+    if e.is_manifold:e.smooth=e.calc_face_angle(0)<.5
+mesh.to_mesh(lid.data);mesh.free()
+
+def satin(name,rgb,roughness):
+    mat=bpy.data.materials.new(name);mat.use_nodes=True
+    bs=mat.node_tree.nodes.get('Principled BSDF')
+    bs.inputs['Base Color'].default_value=(*rgb,1)
+    bs.inputs['Roughness'].default_value=roughness
+    return mat
+lid.data.materials.append(satin('Pistachio satin',(.30,.54,.32),.42))
+# Conform the original capacity and wordmark to the real lid surface.
+marks=[]
+deps=bpy.context.evaluated_depsgraph_get()
+for name in ('LAB  /  POCKET','4820 mAh    /    1S'):
+    old=bpy.data.objects[name]
+    geom=bpy.data.meshes.new_from_object(old.evaluated_get(deps))
+    copy=bpy.data.objects.new('Printed '+name,geom);s.collection.objects.link(copy)
+    old.hide_render=True;marks.append(copy)
+    bm=bmesh.new();bm.from_mesh(geom)
+    bmesh.ops.triangulate(bm,faces=list(bm.faces))
+    for _ in range(3):
+        edges=[e for e in bm.edges if e.calc_length()>.65]
+        if not edges:break
+        bmesh.ops.subdivide_edges(bm,edges=edges,cuts=1,use_grid_fill=True)
+        bmesh.ops.triangulate(bm,faces=[f for f in bm.faces if len(f.verts)>3])
+    for v in bm.verts:
+        pt=old.matrix_world@v.co
+        rise=surface['height'](kind,np.asarray(pt.x-origin.x),np.asarray(pt.y-origin.y))
+        pt.z+=float(rise)+.024;v.co=pt
+    bm.to_mesh(geom);bm.free()
+    geom.materials.clear()
+    geom.materials.append(satin('Subtle pack print',(.14,.25,.18),.56))
+
+floor=bpy.data.objects['Studio floor']
+floor.data.materials.clear()
+floor.data.materials.append(satin('Blue grey sweep',(.038,.079,.097),.81))
+for o in s.objects:
+    if o.type=='LIGHT':o.hide_render=True
+def area(name,pos,aim,power,size,rgb):
+    data=bpy.data.lights.new(name,'AREA');data.shape='DISK';data.size=size;data.energy=power;data.color=rgb
+    obj=bpy.data.objects.new(name,data);s.collection.objects.link(obj)
+    obj.location=pos;obj.rotation_euler=(Vector(aim)-obj.location).to_track_quat('-Z','Y').to_euler()
+area('Raking softbox',(-105,32,77),origin,445000,68,(1,.94,.83))
+area('Satin fill',(92,-80,96),origin,62000,90,(.78,.89,1))
+area('Back light',(34,91,70),origin,125000,66,(.80,.97,1))
+area('Camera fill',(25,-120,134),origin,35000,92,(1,1,1))
+s.view_settings.exposure=-.55
+s.render.engine='CYCLES';s.cycles.samples=96;s.cycles.use_denoising=True
+s.render.threads_mode='FIXED';s.render.threads=16
+s.render.image_settings.file_format='JPEG';s.render.image_settings.quality=96
+s.render.resolution_percentage=100
+cam=s.camera
+def photograph(tag,aim,vector,scale,size,up):
+    eye=Vector(vector).normalized();right=Vector(up).cross(eye).normalized()
+    vertical=eye.cross(right).normalized()
+    cam.rotation_euler=Matrix((right,vertical,eye)).transposed().to_quaternion().to_euler()
+    cam.location=Vector(aim)+eye*275;cam.data.type='ORTHO';cam.data.ortho_scale=scale;cam.data.dof.use_dof=False
+    s.render.resolution_x,s.render.resolution_y=size
+    s.render.filepath=str(out/f'LAB-40-Jauch-{kind}-{tag}-r1.jpg')
+    bpy.ops.render.render(write_still=True)
+photograph('mounted',(0,-1.,3.6),(.56,-.66,1.30),173,(920,1010),(0,1,0))
+# Both following views are of the actual lid, tray, mounting screws and wordmark.
+keep=[lid,bpy.data.objects['jauch tray'],*marks,floor]
+for ob in s.objects:
+    if ob.type in ('MESH','FONT','CURVE') and ob not in keep and not ob.name.startswith(('Flush upper screw head','Mount shank')):
+        ob.hide_render=True
+floor.location.z=.035
+photograph('low',(0,origin.y,7.4),(.91,-.37,.56),119,(1160,640),(0,0,1))
+# Plain backdrop in the true side elevation makes the profile easy to trace.
+floor.hide_render=True
+nodes=s.world.node_tree.nodes;links=s.world.node_tree.links
+world_out=next(n for n in nodes if n.type=='OUTPUT_WORLD')
+ambient=world_out.inputs['Surface'].links[0].from_socket
+backdrop=nodes.new('ShaderNodeBackground')
+backdrop.inputs['Color'].default_value=(.068,.14,.16,1)
+rays=nodes.new('ShaderNodeLightPath')
+mix=nodes.new('ShaderNodeMixShader')
+links.new(rays.outputs['Is Camera Ray'],mix.inputs[0]);links.new(ambient,mix.inputs[1])
+links.new(backdrop.outputs[0],mix.inputs[2]);links.new(mix.outputs[0],world_out.inputs['Surface'])
+photograph('profile',(0,origin.y,8.4),(1,0,0),108,(1120,290),(0,0,1))
