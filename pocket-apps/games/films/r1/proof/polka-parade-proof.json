@@ -1,0 +1,69 @@
+{
+  "frames": 448,
+  "seconds": 14.93,
+  "shots": 11,
+  "audio_tracks": 0,
+  "captures": [
+    [
+      89,
+      "pickup",
+      13
+    ],
+    [
+      115,
+      "pickup",
+      8
+    ],
+    [
+      154,
+      "pickup",
+      6
+    ],
+    [
+      193,
+      "pickup",
+      11
+    ],
+    [
+      245,
+      "finish",
+      17
+    ],
+    [
+      268,
+      "cut",
+      2
+    ],
+    [
+      333,
+      "pickup",
+      5
+    ],
+    [
+      388,
+      "pickup",
+      11
+    ],
+    [
+      399,
+      "finish",
+      16
+    ]
+  ],
+  "lcd_sample_error_by_shot": [
+    12.1,
+    11.6,
+    12.1,
+    11.6,
+    11.5,
+    11.8,
+    11.4,
+    11.9,
+    11.3,
+    7.9,
+    7.7
+  ],
+  "red_minus_green_at_ripple": 176.0,
+  "red_minus_green_at_idle_red": 115.0,
+  "white_wave_core_level": 220.8
+}
