@@ -1,0 +1,52 @@
+{
+  "34": {
+    "panel": "Adafruit 5825",
+    "host": "S31 R5",
+    "lcd_above_pcb_mm": 3.15,
+    "active_inset_mm": 6.76,
+    "clearance_above_lcd_to_trim_face_mm": 1.34,
+    "trim_outer_width_mm": 79.739,
+    "lowest_accessory_z_above_pcb_front_mm": 0.82,
+    "accessory_catches": 4,
+    "receiver_tooth_overlap_mm": 0.28,
+    "simulated_outward_release_mm": 0.52,
+    "independent_carrier_front_lip_mm": 0.82,
+    "carrier_top_z_mm": 7.74,
+    "trim_face_z_mm": 9.18,
+    "pcb_latch_centres_y": [
+      12.305000000000014,
+      -31.094999999999985
+    ],
+    "accessory_latch_centres_y": [
+      22.3,
+      -22.3
+    ],
+    "carrier_volume_mm3": 1043.8,
+    "trim_volume_mm3": 2899.9
+  },
+  "40": {
+    "panel": "Adafruit 5795",
+    "host": "S31 R5",
+    "lcd_above_pcb_mm": 3.15,
+    "active_inset_mm": 4.035,
+    "clearance_above_lcd_to_trim_face_mm": 1.34,
+    "trim_outer_width_mm": 87.029,
+    "lowest_accessory_z_above_pcb_front_mm": 0.82,
+    "accessory_catches": 4,
+    "receiver_tooth_overlap_mm": 0.28,
+    "simulated_outward_release_mm": 0.52,
+    "independent_carrier_front_lip_mm": 0.82,
+    "carrier_top_z_mm": 7.3100000000000005,
+    "trim_face_z_mm": 8.75,
+    "pcb_latch_centres_y": [
+      28.735000000000014,
+      -37.56499999999998
+    ],
+    "accessory_latch_centres_y": [
+      18.5,
+      -18.5
+    ],
+    "carrier_volume_mm3": 1115.0,
+    "trim_volume_mm3": 2513.5
+  }
+}
