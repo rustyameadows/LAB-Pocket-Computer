@@ -1,0 +1,191 @@
+{
+  "adafruit-dummy-v3.stl": {
+    "triangles": 268,
+    "connected_shells": [
+      268
+    ],
+    "nonmanifold_edges": 0,
+    "bounds_mm": [
+      [
+        -25.25,
+        25.25
+      ],
+      [
+        -23.25,
+        39.25
+      ],
+      [
+        4.7,
+        12.8
+      ]
+    ]
+  },
+  "adafruit-lid-v3.stl": {
+    "triangles": 7732,
+    "connected_shells": [
+      7732
+    ],
+    "nonmanifold_edges": 0,
+    "bounds_mm": [
+      [
+        -31.7,
+        31.7
+      ],
+      [
+        -49.0,
+        49.0
+      ],
+      [
+        2.32,
+        15.3
+      ]
+    ]
+  },
+  "adafruit-tray-v3.stl": {
+    "triangles": 5900,
+    "connected_shells": [
+      5900
+    ],
+    "nonmanifold_edges": 0,
+    "bounds_mm": [
+      [
+        -31.7,
+        31.7
+      ],
+      [
+        -49.0,
+        49.0
+      ],
+      [
+        0.05,
+        12.2
+      ]
+    ]
+  },
+  "jauch-dummy-v3.stl": {
+    "triangles": 268,
+    "connected_shells": [
+      268
+    ],
+    "nonmanifold_edges": 0,
+    "bounds_mm": [
+      [
+        -29.75,
+        29.75
+      ],
+      [
+        -37.25,
+        41.25
+      ],
+      [
+        4.7,
+        12.6
+      ]
+    ]
+  },
+  "jauch-lid-v3.stl": {
+    "triangles": 7796,
+    "connected_shells": [
+      7796
+    ],
+    "nonmanifold_edges": 0,
+    "bounds_mm": [
+      [
+        -31.7,
+        31.7
+      ],
+      [
+        -49.0,
+        49.0
+      ],
+      [
+        2.32,
+        15.3
+      ]
+    ]
+  },
+  "jauch-tray-v3.stl": {
+    "triangles": 5412,
+    "connected_shells": [
+      5412
+    ],
+    "nonmanifold_edges": 0,
+    "bounds_mm": [
+      [
+        -31.7,
+        31.7
+      ],
+      [
+        -49.0,
+        49.0
+      ],
+      [
+        0.05,
+        12.2
+      ]
+    ]
+  },
+  "slim-dummy-v3.stl": {
+    "triangles": 268,
+    "connected_shells": [
+      268
+    ],
+    "nonmanifold_edges": 0,
+    "bounds_mm": [
+      [
+        -17.65,
+        17.65
+      ],
+      [
+        -23.15,
+        39.15
+      ],
+      [
+        4.7,
+        10.0
+      ]
+    ]
+  },
+  "slim-lid-v3.stl": {
+    "triangles": 7732,
+    "connected_shells": [
+      7732
+    ],
+    "nonmanifold_edges": 0,
+    "bounds_mm": [
+      [
+        -31.7,
+        31.7
+      ],
+      [
+        -49.0,
+        49.0
+      ],
+      [
+        2.32,
+        13.3
+      ]
+    ]
+  },
+  "slim-tray-v3.stl": {
+    "triangles": 5788,
+    "connected_shells": [
+      5788
+    ],
+    "nonmanifold_edges": 0,
+    "bounds_mm": [
+      [
+        -31.7,
+        31.7
+      ],
+      [
+        -49.0,
+        49.0
+      ],
+      [
+        0.05,
+        10.2
+      ]
+    ]
+  }
+}

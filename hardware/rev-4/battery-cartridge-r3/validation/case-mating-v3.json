@@ -1,0 +1,13 @@
+{
+  "overlap_mm3": {
+    "jauch_tray_lid": 0.0,
+    "jauch_tray_dummy": 0.0,
+    "jauch_lid_dummy": 0.0,
+    "adafruit_tray_lid": 0.0,
+    "adafruit_tray_dummy": 0.0,
+    "adafruit_lid_dummy": 0.0,
+    "slim_tray_lid": 0.0,
+    "slim_tray_dummy": 0.0,
+    "slim_lid_dummy": 0.0
+  }
+}
