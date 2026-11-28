@@ -1,0 +1,11 @@
+{
+  "printer": "Bambu Lab P1S 0.4 nozzle",
+  "filament": "Generic PLA",
+  "bed": "Textured PEI Plate",
+  "seconds": 1082.8533935546875,
+  "grams": 3.7231526374816895,
+  "objects": [
+    "LAB-S31-34-squiggle-accessory-print-r6"
+  ],
+  "warning": ""
+}

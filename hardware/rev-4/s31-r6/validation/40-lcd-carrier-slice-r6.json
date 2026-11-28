@@ -1,0 +1,11 @@
+{
+  "printer": "Bambu Lab P1S 0.4 nozzle",
+  "filament": "Generic PLA",
+  "bed": "Textured PEI Plate",
+  "seconds": 1182.5435791015625,
+  "grams": 1.9904093742370605,
+  "objects": [
+    "LAB-S31-40-lcd-carrier-print-r6"
+  ],
+  "warning": ""
+}
