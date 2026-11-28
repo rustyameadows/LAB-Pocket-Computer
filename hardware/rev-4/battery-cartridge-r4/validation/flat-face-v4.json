@@ -1,0 +1,17 @@
+{
+  "adafruit-tray-v4.stl": {
+    "coplanar_area_mm2": 6085.07,
+    "plan_area_mm2": 6202.08,
+    "face_percent": 98.11
+  },
+  "jauch-tray-v4.stl": {
+    "coplanar_area_mm2": 6085.07,
+    "plan_area_mm2": 6202.08,
+    "face_percent": 98.11
+  },
+  "slim-tray-v4.stl": {
+    "coplanar_area_mm2": 6085.07,
+    "plan_area_mm2": 6202.08,
+    "face_percent": 98.11
+  }
+}
