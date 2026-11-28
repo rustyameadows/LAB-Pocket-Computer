@@ -1,0 +1,4 @@
+*.pgm binary
+*.a4 binary
+*.idx binary
+type/LICENSE-DejaVu.txt -whitespace

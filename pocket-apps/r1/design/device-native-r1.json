@@ -1,0 +1,92 @@
+{
+  "runs": {
+    "mpy-480-0": {
+      "free_after_scenes": 415936,
+      "heap": 1048576
+    },
+    "mpy-480-32": {
+      "free_after_scenes": 133216,
+      "heap": 327680
+    },
+    "mpy-480-47": {
+      "free_after_scenes": 151200,
+      "heap": 360448
+    },
+    "mpy-720-0": {
+      "free_after_scenes": 362336,
+      "heap": 1572864
+    },
+    "mpy-720-32": {
+      "free_after_scenes": 123072,
+      "heap": 327680
+    },
+    "mpy-720-47": {
+      "free_after_scenes": 133600,
+      "heap": 360448
+    },
+    "source-480-0": {
+      "free_after_scenes": 417440,
+      "heap": 1048576
+    },
+    "source-480-32": {
+      "free_after_scenes": 134912,
+      "heap": 327680
+    },
+    "source-480-47": {
+      "free_after_scenes": 152896,
+      "heap": 360448
+    },
+    "source-720-0": {
+      "free_after_scenes": 363840,
+      "heap": 1572864
+    },
+    "source-720-32": {
+      "free_after_scenes": 124768,
+      "heap": 327680
+    },
+    "source-720-47": {
+      "free_after_scenes": 135296,
+      "heap": 360448
+    }
+  },
+  "scenes": {
+    "480": {
+      "battery": "664fd834f2b378ff7e09121b512f5d619d62fb078178229196748d7d05d9f8fc",
+      "calc": "75c6816ac9e2a91f4698a3940337655e9400c8c2cdc85d7a1c20389498fa05e8",
+      "camera": "8c00f8ba693516bb37eb150933b1c6d76dcd344643012a9179f8fafe1dd87e98",
+      "charge-trend": "4dab9b224509e49fce59cb06cb099edc851da66994194659ad2f9a25a34bbaf3",
+      "clock": "a1ae1dcd2ab50da1bceb35c2013fb13a09bcb435b6300d8cb71de69dfed5aded",
+      "color": "42357a0ea8991d2fddd3df280182516f653fe41b852d87b651ef256ca42ec737",
+      "comms": "38e4cf98dc5a78b900cfa3bf2c91ba495578ccc6401e95092b8438bfbf7bcbe7",
+      "day-strip": "b98ca7078ad68877f2a4cf8d02f394ba8067e3fbbcc235ad73fdcbcf4f352f26",
+      "dial": "d0ad6309d59c8dc7272f24ebb76c0c9171371609ec5da61b50fcd5928121a9f6",
+      "forecast": "5c6bcd82e4235ea0e9553f220e6614c61be48a8cb54ab2909aafc7fcafaad96a",
+      "home": "eede3d64e171c2b4af697bdbedcedc7d48c021c012077a2763d616375a712684",
+      "inbox": "8083123cf8e67d2e2f7071c71a0eb58f600a4b5239eeaab2ce08293782591711",
+      "keys": "7ffc96489e5916d9b439947c0ae98b49f73f07d48ec86192cfd231af68bd762b",
+      "pong": "a8bffb75e894f0a6922d93802d9ae818ffc68123d9ae021febba18423b4cc937",
+      "snake": "b237bbff38fc7faee7c07d39e037635cdcff6bcf87ea7b2992403805c6754627",
+      "timer": "b0bbae0639879c6efa9ce4879f60fcbaf5dd737c5f8a8b8a222d10c5faf89825",
+      "weather": "9d6a02f803a4f61c5ea90fbb03d0804f82f1fbada964dd34aa2717949add6654"
+    },
+    "720": {
+      "battery": "d9b0545db8a8e865a6833b78addb4be62004694daa1984f2300da5a4f5efcc87",
+      "calc": "0292f064252b6e6573c61e5736d1475f5e9aac1b6e57de6231d2a81b47dd9bb0",
+      "camera": "ccefa96b7227c37de31c82382973228bbf21241fe8d133d77cd5f6cb47aac118",
+      "charge-trend": "66445c020634a0687be2fb5bcb54afb234009de19065efb2ef74d42361577eaa",
+      "clock": "60d30c7fba7b92b96bcaa930d92a7a8b0f6a480a01874e0b51a1e4f5f0d6a06f",
+      "color": "499479211522c2ec743e47c64b7391fe70522e4ef1680ad6903f2c7c295c7fd1",
+      "comms": "0c8df7a8e85c44c5e1993b88b3f2702e93ac8a50b72018d42dc045f3b1b1f3e0",
+      "day-strip": "d07216493be8d4a7f52ba9924645c326b20bdad659b3a8776d82fa9a1b7014d9",
+      "dial": "4de5d5574bdd96deb285df718db1ca8a2d4e0f0c9a6acf8a382b2fe14ee3f98f",
+      "forecast": "7ba211a24b058136e28c2968f60a53bd07d81ac1a9f622d323b770ac0f6c258c",
+      "home": "f961dbbd780c67dda19a6d6d55ac21b7f2b9c270ec096a50e8148db75dc73b78",
+      "inbox": "01cb55450942baa77b6e0006f12d33f21b5fa71d74c6ec63122649a5551d5d3c",
+      "keys": "71a6a50cc45008cf504507162e6021232bff975d0494c9b104dd39d4106a5ec1",
+      "pong": "931f294b45c14706b0d42094c47893e7d54431ce6f256e9869dac9d682afa203",
+      "snake": "1a8bd95e6914de4c98c460882575b595cd7c6d463e429155c889dbd61c49894a",
+      "timer": "54a36a464bb4161ff9828d9bb3548c79ebc7fbf0d31b59c9dec325e8b22a766f",
+      "weather": "a342924c465d01f54bec063cfe9a62f0eb1422fa7589f13ab0656e89921e4f60"
+    }
+  }
+}

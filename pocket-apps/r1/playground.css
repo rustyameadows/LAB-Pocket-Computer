@@ -1,0 +1,18 @@
+window.bench {background:#f7f7f1; color:#181b15; font-family:Inter,"DejaVu Sans",sans-serif;}
+.bench headerbar {background:#f7f7f1;color:#181b15;border-bottom:1px solid #b9bdb1;box-shadow:none;}
+.badge {background:#e1ff12;color:#181b15;font-weight:900;padding:4px 9px;letter-spacing:.5px;}
+.wordmark {font-weight:650;font-size:16px;}
+.nav {background:#f7f7f1;padding:12px 9px;border-right:1px solid #bdc1b7;}
+.bench button {background:#f9f9f5;color:#171a14;border:1px solid #bec3b8;border-radius:4px;box-shadow:none;}
+.bench button:hover {background:#e7ebdf;}
+.nav .nav-item,.nav .home {border:none;padding:5px 11px;border-radius:3px;}
+.nav .nav-item {background:transparent;}
+.nav .home {margin-bottom:4px;border:1px solid #b8beb0;}
+.group-heading {font-size:11px;font-weight:650;color:#59614f;margin:10px 11px 3px;}
+.nav .current,.bench .padkey.pressed,.bench togglebutton:checked {background:#e1ff12;color:#171a14;}
+.stage {background:#e1e4da;padding:12px 14px;}
+.bench dropdown > button {background:#f9f9f5;color:#181b15;}
+.bench .padkey {min-width:38px;min-height:25px;padding:0;font-size:11px;font-weight:600;}
+.padkey.mapped {border-color:#858f79;}
+.eyebrow {font-size:12px;font-weight:700;color:#2d3427;}
+.status {font-size:11px;color:#4e5747;}
