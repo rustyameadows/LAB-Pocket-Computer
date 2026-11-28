@@ -64,15 +64,24 @@ def generate(revisions):
                 shift = .075 if (course//2+lane)%2 else -.075
                 add_woven((lane+.5+shift,y))
 
+    # Double the lateral sampling across the exposed strips above, between and below
+    # switch bodies. Alternate slight vertical offsets to make the cross threads legible.
+    for row in range(5):
+        band = y0 - 4.25 + 17*row
+        for column in range(-4,21):
+            if column%2:
+                offset = .35 if (column//2+row)%2 else -.35
+                add_woven((column/4,round(band+offset,3)))
+
     # Start from the delivered R1 stars. A seeded random dart sampler keeps the irregular
     # spacing, with the same count as the weave for an equal-pixel comparison.
     stars = [norm(small,p) for p in old['stars']]
     rng = random.Random(17319)
     minimum_distance = 3.25
-    for attempt in range(160000):
+    for attempt in range(420000):
         if len(stars) == len(warp):
             break
-        if attempt in (12000,40000,90000):
+        if attempt in (12000,30000,60000,90000,130000):
             minimum_distance -= .20
         p = (rng.uniform(-.88,4.88),rng.uniform(116.05,189.8))
         q = project(small,p)
