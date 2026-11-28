@@ -1,0 +1,38 @@
+{
+  "lens_to_active_display_center_xy_mm": 1e-06,
+  "case_intersections": [],
+  "mount_seating_faces": [
+    [
+      "tray",
+      "=>[0:1:1:8]"
+    ],
+    [
+      "tray",
+      "Blind threaded boss"
+    ],
+    [
+      "tray",
+      "Blind threaded boss.001"
+    ],
+    [
+      "lid",
+      "Flush upper screw head"
+    ],
+    [
+      "lid",
+      "Flush upper screw head.001"
+    ],
+    [
+      "tray",
+      "Underside screw head"
+    ],
+    [
+      "tray",
+      "Underside screw head.001"
+    ]
+  ],
+  "modeled_lead_centerline_mm": {
+    "Factory insulated PH lead": 101.9,
+    "Factory insulated PH lead.001": 101.9
+  }
+}

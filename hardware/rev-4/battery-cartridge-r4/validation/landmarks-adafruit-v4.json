@@ -1,0 +1,104 @@
+{
+ "mounted": {
+  "mount-top": [
+   349,
+   315
+  ],
+  "mount-bottom": [
+   349,
+   831
+  ],
+  "closure-upper": [
+   241,
+   334
+  ],
+  "closure-lower": [
+   490,
+   836
+  ],
+  "contacts": [
+   362,
+   813
+  ]
+ },
+ "open": {
+  "mount-top": [
+   376,
+   111
+  ],
+  "mount-bottom": [
+   376,
+   752
+  ],
+  "closure-upper": [
+   238,
+   134
+  ],
+  "closure-lower": [
+   550,
+   760
+  ],
+  "contacts": [
+   389,
+   730
+  ]
+ },
+ "exploded": {
+  "mount-top": [
+   924,
+   1202
+  ],
+  "mount-bottom": [
+   537,
+   1294
+  ],
+  "closure-upper": [
+   865,
+   1231
+  ],
+  "closure-lower": [
+   603,
+   1390
+  ],
+  "contacts": [
+   561,
+   1345
+  ],
+  "mounting": [
+   537,
+   260
+  ],
+  "lid": [
+   811,
+   444
+  ],
+  "nut": [
+   603,
+   608
+  ],
+  "cell": [
+   711,
+   787
+  ],
+  "terminal": [
+   584,
+   827
+  ],
+  "tray": [
+   811,
+   1049
+  ],
+  "closure": [
+   603,
+   1210
+  ],
+  "standoff": [
+   537,
+   1346
+  ],
+  "springs": [
+   566,
+   1346
+  ]
+ }
+}

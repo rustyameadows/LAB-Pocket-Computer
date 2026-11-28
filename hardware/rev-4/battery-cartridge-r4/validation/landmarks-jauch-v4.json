@@ -1,0 +1,258 @@
+{
+ "mounted": {
+  "mount-top": [
+   349,
+   315
+  ],
+  "mount-bottom": [
+   349,
+   831
+  ],
+  "closure-upper": [
+   241,
+   334
+  ],
+  "closure-lower": [
+   490,
+   836
+  ],
+  "contacts": [
+   362,
+   813
+  ]
+ },
+ "rear": {
+  "mount-top": [
+   383,
+   365
+  ],
+  "mount-bottom": [
+   383,
+   923
+  ],
+  "closure-upper": [
+   252,
+   364
+  ],
+  "closure-lower": [
+   520,
+   916
+  ],
+  "contacts": [
+   383,
+   887
+  ]
+ },
+ "open": {
+  "mount-top": [
+   376,
+   111
+  ],
+  "mount-bottom": [
+   376,
+   752
+  ],
+  "closure-upper": [
+   238,
+   134
+  ],
+  "closure-lower": [
+   550,
+   760
+  ],
+  "contacts": [
+   389,
+   730
+  ]
+ },
+ "whole-pcb": {
+  "mount-top": [
+   383,
+   365
+  ],
+  "mount-bottom": [
+   383,
+   923
+  ],
+  "closure-upper": [
+   252,
+   364
+  ],
+  "closure-lower": [
+   520,
+   916
+  ],
+  "contacts": [
+   383,
+   887
+  ]
+ },
+ "exploded": {
+  "mount-top": [
+   924,
+   1202
+  ],
+  "mount-bottom": [
+   537,
+   1294
+  ],
+  "closure-upper": [
+   865,
+   1231
+  ],
+  "closure-lower": [
+   603,
+   1390
+  ],
+  "contacts": [
+   561,
+   1345
+  ],
+  "mounting": [
+   537,
+   260
+  ],
+  "lid": [
+   811,
+   444
+  ],
+  "nut": [
+   603,
+   608
+  ],
+  "cell": [
+   711,
+   787
+  ],
+  "terminal": [
+   584,
+   827
+  ],
+  "tray": [
+   811,
+   1049
+  ],
+  "closure": [
+   603,
+   1210
+  ],
+  "standoff": [
+   537,
+   1346
+  ],
+  "springs": [
+   566,
+   1346
+  ]
+ },
+ "pack-lands": {
+  "mount-top": [
+   567,
+   -2173
+  ],
+  "mount-bottom": [
+   567,
+   704
+  ],
+  "closure-upper": [
+   1271,
+   -2418
+  ],
+  "closure-lower": [
+   -264,
+   502
+  ],
+  "contacts": [
+   525,
+   334
+  ]
+ },
+ "board-springs": {
+  "mount-top": [
+   476,
+   -2579
+  ],
+  "mount-bottom": [
+   476,
+   298
+  ],
+  "closure-upper": [
+   -227,
+   -2347
+  ],
+  "closure-lower": [
+   1307,
+   436
+  ],
+  "contacts": [
+   518,
+   302
+  ]
+ },
+ "controls": {
+  "mount-top": [
+   554,
+   628
+  ],
+  "mount-bottom": [
+   554,
+   1744
+  ],
+  "closure-upper": [
+   291,
+   670
+  ],
+  "closure-lower": [
+   844,
+   1770
+  ],
+  "contacts": [
+   560,
+   1711
+  ]
+ },
+ "underside": {
+  "mount-top": [
+   390,
+   139
+  ],
+  "mount-bottom": [
+   390,
+   860
+  ],
+  "closure-upper": [
+   546,
+   112
+  ],
+  "closure-lower": [
+   197,
+   836
+  ],
+  "contacts": [
+   377,
+   795
+  ]
+ },
+ "profile": {
+  "mount-top": [
+   962,
+   192
+  ],
+  "mount-bottom": [
+   120,
+   242
+  ],
+  "closure-upper": [
+   917,
+   265
+  ],
+  "closure-lower": [
+   179,
+   413
+  ],
+  "contacts": [
+   174,
+   349
+  ]
+ }
+}
