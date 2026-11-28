@@ -17,7 +17,8 @@ fv,ft=triangles(frame);tree=BVHTree.FromPolygons(fv,ft,all_triangles=True)
 bounds=[(min(v[i] for v in fv),max(v[i] for v in fv)) for i in range(3)]
 clashes=[];tested=0
 for o in root.children_recursive:
-    if o.name in ('Independent LCD carrier','Optional squiggle accessory') or o.type not in ('MESH','CURVE') or o.name.startswith(('LAB-Pocket-S31','Upper slide retaining tape','LCD active image')):continue
+    if o.name in ('Independent LCD carrier','Optional squiggle accessory') or o.type not in ('MESH','CURVE') or o.name.startswith('LAB-Pocket-S31'):continue
+    if supplied[0]=='carrier' and o.name.startswith(('Upper slide retaining tape','LCD active image')):continue
     corners=[o.matrix_world@Vector(v) for v in o.bound_box]
     if any(max(v[i] for v in corners)<a or min(v[i] for v in corners)>b for i,(a,b) in enumerate(bounds)):continue
     coords,poly=triangles(o)
