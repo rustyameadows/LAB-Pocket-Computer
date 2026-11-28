@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LAB Pocket · Integrated squiggle frames</title>
+<style>
+*{box-sizing:border-box}html{background:#f6f4f0;color:#282b28;font:16px/1.45 Inter,system-ui,sans-serif}main{margin:auto;max-width:1370px;padding:clamp(14px,3vw,40px)}h1{font-size:clamp(24px,3vw,38px);font-weight:600;letter-spacing:-.045em;margin:0 0 16px}nav{display:flex;gap:6px;flex-wrap:wrap}button{font:inherit;font-size:14px;cursor:pointer;padding:6px 12px;border:1px solid #a9a59e;border-radius:5px;background:transparent;color:inherit}button[aria-pressed=true]{background:#303530;color:white;border-color:#303530}.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,2vw,18px)}figure{margin:0;min-width:0}figcaption{margin:18px 0 6px;font-weight:550}img{width:100%;display:block}p{max-width:90ch}a{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #395e75} </style>
+<main><h1>LAB Pocket · Integrated squiggle frames</h1><nav aria-label="Assembly view"></nav>
+<div class="pair"><figure><figcaption>3.4″ · Adafruit 5825</figcaption><a data-size="34"><img></a></figure><figure><figcaption>4.0″ · Adafruit 5795</figcaption><a data-size="40"><img></a></figure></div><p id="caption"></p><p><a href="LAB-S31-carrier-sections-r5.png">Inspect the edge catch and locating post in section</a></p></main>
+<script>
+const shots={
+'oblique':['Mounted','The screen, bezel and carrier lift off together. Select an image to open it at full size.'],
+'front':['Front','The visible pixels are centered within each square wavy frame. The 3.4-inch active area sits 6.76 mm in from the PCB’s left, right and top edges.'],
+'edge':['Side detail','The spring arms reach around the PCB edge. The fixed seats set the height above the board.'],
+'module-back':['Carrier underside','The short side rails capture the LCD backlight chassis. Two amber tape tabs at the top retain it in the rails. The wider amber ribbon at the bottom connects the LCD to the board.'],
+'rear':['Rear','Four coral catches engage the rear edge of the PCB. The battery, speakers and centered top GPS stay accessible.'],
+'released':['Module removed','The bezel, screen and LCD ribbon have been removed together. The camera ribbon remains connected.'],
+'front-released':['Front, module removed','The board is viewed from the same front camera as the installed assembly.']};
+const nav=document.querySelector('nav');function select(id){document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===id));
+document.querySelectorAll('a[data-size]').forEach(a=>{const path='LAB-S31-'+a.dataset.size+'-squiggle-'+id+'-r5.jpg';a.href=path;a.firstElementChild.src=path;a.firstElementChild.alt=(a.dataset.size==='34'?'3.4-inch':'4-inch')+' LAB Pocket — '+shots[id][0]});document.querySelector('#caption').textContent=shots[id][1];}
+for(const [id,[label]] of Object.entries(shots)){const b=document.createElement('button');b.dataset.id=id;b.textContent=label;b.onclick=()=>select(id);nav.appendChild(b)}select('oblique');
+</script></html>
