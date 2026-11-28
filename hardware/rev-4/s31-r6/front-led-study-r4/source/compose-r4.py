@@ -14,9 +14,9 @@ DESIGNS = [
     ('halos','Key halos',120,'Six lights outline each switch, with open space between the twenty clusters.'),
     ('cloud','Milky Way',156,'A loose diagonal band crosses the original stars, thinning out toward its edges.'),
     ('woven','Basket weave',156,'Four winding strands meet five crossbars in the gaps between key rows.'),
-    ('echo','Echo',192,'Concentric arcs radiate from key 17, interrupted by the switch bodies.'),
+    ('chevron','Herringbone',192,'Mirrored diagonal rows meet at the centre and turn upward at the sides.'),
     ('marquee','Marquee',240,'Nested rounded borders gather the light along the edges and leave the middle quiet.'),
-    ('tides','Tidal lines',300,'Closely spaced waves run across the face and reappear beyond each switch.')
+    ('tides','Tidal lines',300,'Fine waves run along two banks, leaving an open channel across the keypad.')
 ]
 
 
@@ -88,6 +88,15 @@ class Study:
             account(pts[i])
         return np.array(chosen)
 
+    def mirror_pairs(self, candidates, count, earlier=()):
+        # Reject an entire pair if either side encounters a keepout.
+        half=self.eligible(candidates)
+        half=half[half[:,0]<99.9]
+        limit=set(map(tuple,self.eligible(np.column_stack((202-half[:,0],half[:,1])))))
+        half=np.asarray([p for p in half if (round(202-p[0],3),p[1]) in limit])
+        chosen=self.path([half],count,earlier)
+        return np.vstack([chosen,np.column_stack((202-chosen[:,0],chosen[:,1]))])
+
     def make(self):
         original=np.asarray(self.prior['34']['layouts']['stars'])
         self.layout['original']=original
@@ -111,22 +120,28 @@ class Study:
         rng=np.random.default_rng(5290)
         order=np.argsort(-np.log(rng.uniform(.001,1,len(pool)))/(density+.014))
         self.layout['cloud']=np.vstack([original,pool[order[:96]]])
-        ys=np.linspace(117.35,188.9,900)
-        lanes=[np.column_stack((83+12*i+1.10*np.sin((ys-125.4)/17*TAU+i*math.pi),ys)) for i in range(4)]
-        warp=np.vstack([self.path([lane],21) for lane in lanes])
-        xs=np.linspace(67.8,134.2,840)
-        seams=[np.column_stack((xs, y+.66*np.cos((xs-77)/12*TAU+i*math.pi)))
-               for i,y in enumerate([117.12,133.96,150.96,167.96,185.05])]
-        self.layout['woven']=np.vstack([warp,self.path(seams,52,warp)])
-        cx,cy=self.hosts[0]['keys'][16]
-        self.layout['echo']=self.path([ellipse(cx,cy,r,r,0,360) for r in np.arange(8,84,4.6)],172)
+        ys=np.linspace(117.6,187.8,21)
+        lanes=[np.column_stack((83+12*i+1.07*np.sin((ys-125.4)/17*TAU+i*math.pi),ys)) for i in range(4)]
+        warp=np.round(np.vstack(lanes),3)
+        assert len(self.eligible(warp))==len(warp)
+        xs=np.linspace(67.8,100,840)
+        threads=[]
+        for i,(y,pairs) in enumerate(zip([117.12,133.96,150.96,167.96,185.05],[6,5,4,5,6])):
+            seam=np.column_stack((xs,y+.66*np.cos((xs-101)/12*TAU+i*math.pi)))
+            threads.extend(self.mirror_pairs(seam,pairs,warp))
+        self.layout['woven']=np.vstack([warp,threads])
+        # Start with an equally spaced diagonal lattice and select intact mirrored sites.
+        xs=np.linspace(66.8,99.9,400)
+        lines=[np.column_stack((xs,117+i*5.0-.60*(101-xs))) for i in range(22)]
+        self.layout['chevron']=self.mirror_pairs(np.vstack(lines),86)
         self.layout['marquee']=self.path([
             rounded_border(67.0+d,116.65+d,135.0-d,189.4-d,max(2.5,7.6-d*.45))
             for d in (0,2.65,5.3,7.95,10.6,13.25,15.9)],220)
         xs=np.linspace(66.4,135.6,500)
         waves=[]
-        for i in range(-4,26):
-            ys=116+3.72*i+.18*(xs-101)+6.4*np.sin((xs-100)*.095+i*.11)
+        for i in range(-17,18):
+            if abs(i)<2:continue
+            ys=152.5+3.25*i-.30*(xs-101)+6.2*np.sin((xs-100)*.091+i*.057)
             waves.append(np.column_stack((xs,ys)))
         self.layout['tides']=self.path(waves,280)
 
