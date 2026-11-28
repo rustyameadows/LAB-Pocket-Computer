@@ -1,0 +1,68 @@
+{
+  "34": {
+    "window": 61.18,
+    "outer": 79.74,
+    "pcb_width": 74,
+    "wave_band_min": 7.94,
+    "peak_band": 9.28,
+    "top_z": 8.2,
+    "glass_top": 6.64,
+    "active_margin": 6.76,
+    "xy_center_kicad": [
+      101,
+      74.70500000000001
+    ],
+    "opening_clearance_per_edge": 0.35,
+    "pcb_hook_bite": 0.55,
+    "bottom_glass_stops_clearance": 0.1,
+    "glass_chassis_play_lateral": 0.22,
+    "max_side_overhang": 2.87,
+    "tape_lands": [
+      [
+        -34.17,
+        -1,
+        29.94
+      ],
+      [
+        36.28,
+        1,
+        29.94
+      ]
+    ],
+    "triangle_count": 8916,
+    "volume_mm3": 3182.21
+  },
+  "40": {
+    "window": 72.63000000000001,
+    "outer": 87.03,
+    "pcb_width": 80,
+    "wave_band_min": 5.86,
+    "peak_band": 7.2,
+    "top_z": 7.77,
+    "glass_top": 6.21,
+    "active_margin": 4.035,
+    "xy_center_kicad": [
+      101,
+      68.23500000000001
+    ],
+    "opening_clearance_per_edge": 0.35,
+    "pcb_hook_bite": 0.55,
+    "bottom_glass_stops_clearance": 0.1,
+    "glass_chassis_play_lateral": 0.22,
+    "max_side_overhang": 3.515,
+    "tape_lands": [
+      [
+        -37.415000000000006,
+        -1,
+        33.21500000000001
+      ],
+      [
+        37.41499999999999,
+        1,
+        33.21500000000001
+      ]
+    ],
+    "triangle_count": 8494,
+    "volume_mm3": 2776.97
+  }
+}
