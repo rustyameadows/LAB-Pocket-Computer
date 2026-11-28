@@ -1,0 +1,110 @@
+{
+  "34": {
+    "ports": {
+      "A": {
+        "gpios_in_cable_order": [
+          8,
+          9,
+          10,
+          11,
+          40,
+          41,
+          42,
+          43
+        ],
+        "copper_paths_verified": 8,
+        "protected_rail": "EXP_A_3V3",
+        "plug_to_nearest_rear_footprint_mm": 3.525,
+        "nearest_ref": "U801",
+        "plug_to_gps_keepout_mm": 13.6,
+        "socket_mouth_inset_mm": 0.725
+      },
+      "B": {
+        "gpios_in_cable_order": [
+          12,
+          13,
+          14,
+          15,
+          46,
+          47,
+          44,
+          45
+        ],
+        "copper_paths_verified": 8,
+        "protected_rail": "EXP_B_3V3",
+        "plug_to_nearest_rear_footprint_mm": 3.241,
+        "nearest_ref": "C701",
+        "plug_to_gps_keepout_mm": 13.6,
+        "socket_mouth_inset_mm": 0.725
+      }
+    },
+    "independent_signals_verified": 16,
+    "protected_power_and_common_ground_continuity": true,
+    "socket_center_spacing_mm": 48,
+    "plug_corridor_width_mm": 13.5,
+    "straight_approach_mm": 15,
+    "between_plug_corridors_mm": 34.5,
+    "carrier_and_trim_interference": false,
+    "preserved_original_footprints": 380,
+    "edge_geometry_preserved": true,
+    "erc_violations": 0,
+    "drc_geometry_violations": 0,
+    "schematic_parity_issues": 0,
+    "reported_unconnected_items_r7": 499,
+    "reported_unconnected_items_r8": 499
+  },
+  "40": {
+    "ports": {
+      "A": {
+        "gpios_in_cable_order": [
+          8,
+          9,
+          10,
+          11,
+          40,
+          41,
+          42,
+          43
+        ],
+        "copper_paths_verified": 8,
+        "protected_rail": "EXP_A_3V3",
+        "plug_to_nearest_rear_footprint_mm": 3.525,
+        "nearest_ref": "U801",
+        "plug_to_gps_keepout_mm": 13.6,
+        "socket_mouth_inset_mm": 0.725
+      },
+      "B": {
+        "gpios_in_cable_order": [
+          12,
+          13,
+          14,
+          15,
+          46,
+          47,
+          44,
+          45
+        ],
+        "copper_paths_verified": 8,
+        "protected_rail": "EXP_B_3V3",
+        "plug_to_nearest_rear_footprint_mm": 3.241,
+        "nearest_ref": "C701",
+        "plug_to_gps_keepout_mm": 13.6,
+        "socket_mouth_inset_mm": 0.725
+      }
+    },
+    "independent_signals_verified": 16,
+    "protected_power_and_common_ground_continuity": true,
+    "socket_center_spacing_mm": 48,
+    "plug_corridor_width_mm": 13.5,
+    "straight_approach_mm": 15,
+    "between_plug_corridors_mm": 34.5,
+    "carrier_and_trim_interference": false,
+    "preserved_original_footprints": 380,
+    "edge_geometry_preserved": true,
+    "erc_violations": 0,
+    "drc_geometry_violations": 0,
+    "schematic_parity_issues": 0,
+    "reported_unconnected_items_r7": 499,
+    "reported_unconnected_items_r8": 499
+  }
+}
