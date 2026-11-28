@@ -1,0 +1,187 @@
+{
+  "portrait": {
+    "closest_pairs": [
+      [
+        3,
+        "PR"
+      ],
+      [
+        4,
+        "CO"
+      ],
+      [
+        4,
+        "IT"
+      ],
+      [
+        4,
+        "O0"
+      ],
+      [
+        5,
+        "CG"
+      ],
+      [
+        5,
+        "E5"
+      ],
+      [
+        5,
+        "EF"
+      ],
+      [
+        5,
+        "FP"
+      ]
+    ],
+    "single_and_double_faults": {
+      "1": {
+        "unique_correct": 2448,
+        "ambiguous": 0,
+        "incorrect": 0,
+        "total": 2448
+      },
+      "2": {
+        "unique_correct": 81966,
+        "ambiguous": 36,
+        "incorrect": 6,
+        "total": 82008
+      }
+    },
+    "dim": {
+      "unique_correct": 3456,
+      "total": 3456,
+      "frequent_errors": [],
+      "parameters": {
+        "field_mm": 82,
+        "sensor_px": 20,
+        "spot_sigma_mm": 2.5,
+        "noise_sd_as_fraction_of_one_led_peak": 0.12,
+        "random_offset_per_axis_mm": 1.5,
+        "led_gain_range": [
+          0.7,
+          1.3
+        ],
+        "trials_per_glyph": 96,
+        "seed": 6103
+      }
+    },
+    "degraded": {
+      "unique_correct": 3450,
+      "total": 3456,
+      "frequent_errors": [
+        [
+          "P\u2192R",
+          3
+        ],
+        [
+          "R\u2192P",
+          2
+        ],
+        [
+          "0\u2192O",
+          1
+        ]
+      ],
+      "parameters": {
+        "field_mm": 82,
+        "sensor_px": 12,
+        "spot_sigma_mm": 4.3,
+        "noise_sd_as_fraction_of_one_led_peak": 0.32,
+        "random_offset_per_axis_mm": 3.0,
+        "led_gain_range": [
+          0.7,
+          1.3
+        ],
+        "trials_per_glyph": 96,
+        "seed": 6103
+      }
+    }
+  },
+  "docked": {
+    "closest_pairs": [
+      [
+        4,
+        "FP"
+      ],
+      [
+        4,
+        "O0"
+      ],
+      [
+        4,
+        "S9"
+      ],
+      [
+        5,
+        "CO"
+      ],
+      [
+        6,
+        "CG"
+      ],
+      [
+        6,
+        "EF"
+      ],
+      [
+        6,
+        "IT"
+      ],
+      [
+        6,
+        "OU"
+      ]
+    ],
+    "single_and_double_faults": {
+      "1": {
+        "unique_correct": 2448,
+        "ambiguous": 0,
+        "incorrect": 0,
+        "total": 2448
+      },
+      "2": {
+        "unique_correct": 81972,
+        "ambiguous": 36,
+        "incorrect": 0,
+        "total": 82008
+      }
+    },
+    "dim": {
+      "unique_correct": 3456,
+      "total": 3456,
+      "frequent_errors": [],
+      "parameters": {
+        "field_mm": 82,
+        "sensor_px": 20,
+        "spot_sigma_mm": 2.5,
+        "noise_sd_as_fraction_of_one_led_peak": 0.12,
+        "random_offset_per_axis_mm": 1.5,
+        "led_gain_range": [
+          0.7,
+          1.3
+        ],
+        "trials_per_glyph": 96,
+        "seed": 6103
+      }
+    },
+    "degraded": {
+      "unique_correct": 3456,
+      "total": 3456,
+      "frequent_errors": [],
+      "parameters": {
+        "field_mm": 82,
+        "sensor_px": 12,
+        "spot_sigma_mm": 4.3,
+        "noise_sd_as_fraction_of_one_led_peak": 0.32,
+        "random_offset_per_axis_mm": 3.0,
+        "led_gain_range": [
+          0.7,
+          1.3
+        ],
+        "trials_per_glyph": 96,
+        "seed": 6103
+      }
+    }
+  }
+}
