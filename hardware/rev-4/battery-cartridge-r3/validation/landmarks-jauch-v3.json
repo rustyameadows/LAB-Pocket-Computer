@@ -1,0 +1,156 @@
+{
+ "mounted": {
+  "mount-top": [
+   347,
+   312
+  ],
+  "mount-bottom": [
+   347,
+   828
+  ],
+  "closure-upper": [
+   241,
+   334
+  ],
+  "closure-lower": [
+   490,
+   836
+  ],
+  "contacts": [
+   362,
+   813
+  ]
+ },
+ "rear": {
+  "mount-top": [
+   383,
+   365
+  ],
+  "mount-bottom": [
+   383,
+   923
+  ],
+  "closure-upper": [
+   252,
+   364
+  ],
+  "closure-lower": [
+   520,
+   916
+  ],
+  "contacts": [
+   383,
+   887
+  ]
+ },
+ "open": {
+  "mount-top": [
+   374,
+   107
+  ],
+  "mount-bottom": [
+   374,
+   749
+  ],
+  "closure-upper": [
+   238,
+   134
+  ],
+  "closure-lower": [
+   550,
+   760
+  ],
+  "contacts": [
+   389,
+   730
+  ]
+ },
+ "whole-pcb": {
+  "mount-top": [
+   383,
+   365
+  ],
+  "mount-bottom": [
+   383,
+   923
+  ],
+  "closure-upper": [
+   252,
+   364
+  ],
+  "closure-lower": [
+   520,
+   916
+  ],
+  "contacts": [
+   383,
+   887
+  ]
+ },
+ "controls": {
+  "mount-top": [
+   552,
+   621
+  ],
+  "mount-bottom": [
+   552,
+   1738
+  ],
+  "closure-upper": [
+   291,
+   670
+  ],
+  "closure-lower": [
+   844,
+   1770
+  ],
+  "contacts": [
+   560,
+   1711
+  ]
+ },
+ "underside": {
+  "mount-top": [
+   390,
+   139
+  ],
+  "mount-bottom": [
+   390,
+   860
+  ],
+  "closure-upper": [
+   544,
+   109
+  ],
+  "closure-lower": [
+   195,
+   832
+  ],
+  "contacts": [
+   375,
+   792
+  ]
+ },
+ "profile": {
+  "mount-top": [
+   962,
+   174
+  ],
+  "mount-bottom": [
+   120,
+   223
+  ],
+  "closure-upper": [
+   917,
+   265
+  ],
+  "closure-lower": [
+   179,
+   413
+  ],
+  "contacts": [
+   174,
+   349
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "mounted": {
+  "mount-top": [
+   347,
+   312
+  ],
+  "mount-bottom": [
+   347,
+   828
+  ],
+  "closure-upper": [
+   241,
+   334
+  ],
+  "closure-lower": [
+   490,
+   836
+  ],
+  "contacts": [
+   362,
+   813
+  ]
+ },
+ "open": {
+  "mount-top": [
+   374,
+   107
+  ],
+  "mount-bottom": [
+   374,
+   749
+  ],
+  "closure-upper": [
+   238,
+   134
+  ],
+  "closure-lower": [
+   550,
+   760
+  ],
+  "contacts": [
+   389,
+   730
+  ]
+ }
+}
