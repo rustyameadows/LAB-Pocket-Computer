@@ -21,9 +21,9 @@
     ]
   },
   "adafruit-lid-v2.stl": {
-    "triangles": 1100,
+    "triangles": 1132,
     "connected_shells": [
-      1100
+      1132
     ],
     "nonmanifold_edges": 0,
     "bounds_mm": [
@@ -36,15 +36,15 @@
         49.0
       ],
       [
-        13.5,
+        2.32,
         15.5
       ]
     ]
   },
   "adafruit-tray-v2.stl": {
-    "triangles": 4344,
+    "triangles": 4924,
     "connected_shells": [
-      4344
+      4924
     ],
     "nonmanifold_edges": 0,
     "bounds_mm": [
@@ -84,9 +84,9 @@
     ]
   },
   "jauch-lid-v2.stl": {
-    "triangles": 1100,
+    "triangles": 1132,
     "connected_shells": [
-      1100
+      1132
     ],
     "nonmanifold_edges": 0,
     "bounds_mm": [
@@ -99,15 +99,15 @@
         49.0
       ],
       [
-        12.75,
+        2.32,
         14.75
       ]
     ]
   },
   "jauch-tray-v2.stl": {
-    "triangles": 4280,
+    "triangles": 4500,
     "connected_shells": [
-      4280
+      4500
     ],
     "nonmanifold_edges": 0,
     "bounds_mm": [
@@ -147,9 +147,9 @@
     ]
   },
   "slim-lid-v2.stl": {
-    "triangles": 1100,
+    "triangles": 1132,
     "connected_shells": [
-      1100
+      1132
     ],
     "nonmanifold_edges": 0,
     "bounds_mm": [
@@ -162,15 +162,15 @@
         49.0
       ],
       [
-        10.55,
+        2.32,
         12.55
       ]
     ]
   },
   "slim-tray-v2.stl": {
-    "triangles": 4344,
+    "triangles": 4812,
     "connected_shells": [
-      4344
+      4812
     ],
     "nonmanifold_edges": 0,
     "bounds_mm": [

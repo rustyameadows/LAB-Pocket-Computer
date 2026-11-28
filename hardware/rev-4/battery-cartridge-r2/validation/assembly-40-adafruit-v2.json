@@ -1,0 +1,17 @@
+{
+  "case_intersections": [],
+  "mount_seating_faces": [
+    [
+      "tray",
+      "Blind threaded boss"
+    ],
+    [
+      "tray",
+      "Blind threaded boss.001"
+    ]
+  ],
+  "modeled_lead_centerline_mm": {
+    "Factory insulated PH lead": 102.11,
+    "Factory insulated PH lead.001": 102.11
+  }
+}
