@@ -25,7 +25,7 @@ for ref in ('J901','J902','J903','J904'):
     for a,c in zip(points,points[1:]):
         t=k.PCB_TRACK(b);t.SetStart(point(*a));t.SetEnd(point(*c));t.SetWidth(w);t.SetLayer(k.B_Cu);t.SetNet(p.GetNet());b.Add(t)
 # The old bonded-pouch keepout now corresponds to the vacant center under the
-# rigid cartridge. Retain the restriction there and also reserve its seating rails.
+# rigid cartridge. Keep the center vacant. Check the perimeter rail in the assembled CAD.
 def front_rect(z,x0,y0,x1,y1):
     poly=z.Outline();poly.RemoveAllContours();poly.NewOutline()
     for x,y in [(x0,y0),(x1,y0),(x1,y1),(x0,y1)]:poly.Append(point(x,y))
@@ -43,4 +43,7 @@ for n,start,turn,end,newx in [('EXP_GP12',(73.6,40.),(73.6,62.),(114.6,103.),75.
     path=[start,(start[0],56.2),(newx,56.2+newx-start[0]),(newx,turn[1]+newx-turn[0]),end]
     for a,c in zip(path,path[1:]):
         t=k.PCB_TRACK(b);t.SetStart(point(*a));t.SetEnd(point(*c));t.SetLayer(layer);t.SetWidth(width);t.SetNet(net);b.Add(t)
+for item in b.GetDrawings():
+    if isinstance(item,k.PCB_TEXT) and item.GetLayer()==k.B_SilkS and item.GetText() in ('INT','EXT'):
+        pos=item.GetPosition();item.SetPosition(point(pos.x/1e6,174.25))
 k.SaveBoard(str(out/(name+'.kicad_pcb')),b)
