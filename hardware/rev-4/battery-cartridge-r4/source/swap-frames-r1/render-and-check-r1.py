@@ -82,10 +82,13 @@ else:
         s.render.resolution_x=w;s.render.resolution_y=h
         s.render.filepath=str(output/f'LAB-40-{label}-swap-r1.jpg')
         bpy.ops.render.render(write_still=True)
-    s.cycles.samples=14;s.render.threads=12
+    s.cycles.samples=56;s.render.threads=14
+    floor=bpy.data.objects['Studio floor']
+    floor.data.materials.clear();floor.data.materials.append(mat('Warm grey studio',(.19,.18,.17),.83))
     for name in ('flat','sculpted'):
         for k,obj in frames.items():obj.hide_render=k!=name
         shot(name+'-installed',(0,6,1),(.29,-.36,1.46),178,850,1260)
+        shot(name+'-face',(0,off,4),(.11,-.21,1.55),104,960,960)
         shot(name+'-edge',(21,18,4.55),(.88,-1.12,.64),95,1000,680)
     for o in frames.values():o.hide_render=True
     for o in magnet_objs:o.hide_render=True

@@ -1,0 +1,30 @@
+[
+  {
+    "center_kicad_mm": [
+      62.25,
+      54.5
+    ],
+    "footprint_pad_drill_keepout_edge_intersections": []
+  },
+  {
+    "center_kicad_mm": [
+      62.25,
+      93.5
+    ],
+    "footprint_pad_drill_keepout_edge_intersections": []
+  },
+  {
+    "center_kicad_mm": [
+      139.75,
+      54.5
+    ],
+    "footprint_pad_drill_keepout_edge_intersections": []
+  },
+  {
+    "center_kicad_mm": [
+      139.75,
+      93.5
+    ],
+    "footprint_pad_drill_keepout_edge_intersections": []
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "flat": {
+    "project_sha256": "7fb4dcbba2d5257fb559b952c955683fa5fef51eb9a0ccdda3dc8f2b05558144",
+    "printer": "Bambu Lab P1S",
+    "nozzle_mm": [
+      "0.4"
+    ],
+    "material": [
+      "PLA"
+    ],
+    "bed": "Textured PEI Plate",
+    "layer_mm": "0.12",
+    "support": "0",
+    "native_slicer_success": true,
+    "slicer_warning": "",
+    "predicted_seconds": 1273.5,
+    "filament_g": 4.07,
+    "verified_gcode_checksum": true
+  },
+  "sculpted": {
+    "project_sha256": "9dceff5a72c4f810f040ec55c1003b31b894852c4dee026fc1b87bc8496de134",
+    "printer": "Bambu Lab P1S",
+    "nozzle_mm": [
+      "0.4"
+    ],
+    "material": [
+      "PLA"
+    ],
+    "bed": "Textured PEI Plate",
+    "layer_mm": "0.12",
+    "support": "1",
+    "native_slicer_success": true,
+    "slicer_warning": "",
+    "predicted_seconds": 3067.1,
+    "filament_g": 14.06,
+    "verified_gcode_checksum": true
+  }
+}

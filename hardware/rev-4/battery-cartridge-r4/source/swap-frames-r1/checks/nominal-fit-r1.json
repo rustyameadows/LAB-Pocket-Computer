@@ -85,7 +85,7 @@
         87.029,
         6.18
       ],
-      "volume_mm3": 3415.4,
+      "volume_mm3": 3268.5,
       "single_closed_solid": true,
       "glass_vertical_removal_sweep_mm3": 0,
       "glass_volume_collision_mm3": 0,
@@ -109,7 +109,7 @@
         93.188,
         10.221
       ],
-      "volume_mm3": 11115.8,
+      "volume_mm3": 11608.1,
       "single_closed_solid": true,
       "glass_vertical_removal_sweep_mm3": 0,
       "glass_volume_collision_mm3": 0,

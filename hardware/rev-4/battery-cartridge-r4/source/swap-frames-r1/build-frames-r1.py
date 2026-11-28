@@ -64,11 +64,17 @@ def frosted_wave():
     depth=radii(parent)*parent_flat-25.30
     swell=(depth-depth.min())/(depth.max()-depth.min())
     ro=np.maximum(rb+(1.3+4.3*swell)/parent_flat,rc+2.85)
+    # Blend the rigid seats into the sidewall; arch the lower wall over the flex.
+    cx,cy=(unit*rc[:,None]).T
+    local_width=sum(np.exp(-((cy-y)/9.25)**4) for y in Y_STATIONS)*(np.abs(cx)>36)
+    apron=1.95*np.exp(-(cx/17)**4)*(cy<-37)
+    haunch=(2.90*local_width+apron)/parent_flat
+    ro=np.maximum(ro,rc+2.35+haunch)
     crest=9.55+2.45*swell
     # Follow a rolled section around the whole perimeter. Closed bottom shelf is
     # outside the glass. The narrow rim over the glass starts 0.65 mm above its face.
-    bands=[(rw,6.86),(rc,6.86),(rc,2.55),(rc+.26,2.29),(rc+1.48,2.29),
-           (rc+1.75,2.6),(rc+1.90,4.9),(ro-.72,5.78),(ro-.17,6.28),(ro,6.91),
+    bands=[(rw,6.86),(rc,6.86),(rc,2.55),(rc+.26,2.29),(rc+1.48+haunch,2.29),
+           (rc+1.75+haunch,2.6),(rc+1.90+haunch,4.9),(ro-.72,5.78),(ro-.17,6.28),(ro,6.91),
            (ro-.10,7.58),(ro-.43,8.06)]
     for t in np.linspace(.96,.02,32):
         # Rolled shoulder grows higher and wider in the large lobes.
@@ -86,7 +92,7 @@ def frosted_wave():
     if t.volume<0:t.invert()
     body=m.Manifold(m.Mesh(np.float32(t.vertices),np.uint32(t.faces)))
     # Open the lower skirt over the actual folded display flex.
-    return body-block(-12.6,-49,1.70,12.6,-40.7,6.69)
+    return body-block(-12.6,-43.96,1.70,12.6,-40.7,6.69)
 
 def apply_mount(face):
     shoes=[];cuts=[]
@@ -95,7 +101,7 @@ def apply_mount(face):
             def local(a,b,c,d,e,f):
                 xa,xb=sorted((sx*a,sx*d))
                 return block(xa,y+b,c,xb,y+e,f)
-            foot=box(37.56,y-5.3,42.4,y+5.3).buffer(.32,quad_segs=10)
+            foot=box(38.43,y-4.27,41.08,y+4.27).buffer(1.18,quad_segs=16)
             from shapely.affinity import scale
             shoes.append(prism(scale(foot,xfact=sx,origin=(0,0)),1.88,7.12))
             # Straight guide walls, no spring arm. Entry lead-in then locating pocket.
