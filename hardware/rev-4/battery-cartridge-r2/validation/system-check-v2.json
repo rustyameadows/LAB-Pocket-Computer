@@ -1,0 +1,83 @@
+{
+  "LAB-Pocket-S31-34-battery-v2": {
+    "copper_errors": 0,
+    "unconnected_whole_host": 499,
+    "verified_routed_nodes": [
+      [
+        "J901.1",
+        "U11.2",
+        "U11.3",
+        "C20.1"
+      ],
+      [
+        "J902.1",
+        "U11.1"
+      ],
+      [
+        "J903.1",
+        "U11.17",
+        "C20.2",
+        "R26.2"
+      ],
+      [
+        "J904.1",
+        "R901.2"
+      ],
+      [
+        "R26.1",
+        "U11.16",
+        "R901.1"
+      ]
+    ],
+    "standoffs_surface_only": true,
+    "contact_centers_match_tray": true
+  },
+  "LAB-Pocket-S31-40-battery-v2": {
+    "copper_errors": 0,
+    "unconnected_whole_host": 499,
+    "verified_routed_nodes": [
+      [
+        "J901.1",
+        "U11.2",
+        "U11.3",
+        "C20.1"
+      ],
+      [
+        "J902.1",
+        "U11.1"
+      ],
+      [
+        "J903.1",
+        "U11.17",
+        "C20.2",
+        "R26.2"
+      ],
+      [
+        "J904.1",
+        "R901.2"
+      ],
+      [
+        "R26.1",
+        "U11.16",
+        "R901.1"
+      ]
+    ],
+    "standoffs_surface_only": true,
+    "contact_centers_match_tray": true
+  },
+  "adafruit-internal-terminal-v2": {
+    "unconnected": 0,
+    "copper_errors": 0,
+    "schematic_pad_nets_match": true
+  },
+  "jauch-internal-terminal-v2": {
+    "unconnected": 0,
+    "copper_errors": 0,
+    "schematic_pad_nets_match": true
+  },
+  "slim-internal-terminal-v2": {
+    "unconnected": 0,
+    "copper_errors": 0,
+    "schematic_pad_nets_match": true
+  }
+}

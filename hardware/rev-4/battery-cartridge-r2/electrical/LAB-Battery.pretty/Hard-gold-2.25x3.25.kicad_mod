@@ -1,0 +1,58 @@
+(footprint "Hard-gold-2.25x3.25"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "K"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "b19e4503-45b1-4666-b310-9ed58764aca7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Hard-gold-2.25x3.25"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "13be5a28-a558-44bb-b6d4-d97292091a9d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "20f419f3-c36d-4473-bcd1-5e3958a92972")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "90c6d8e2-9835-4a91-9ea0-f608b1e49eaf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 2.25 3.25)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.08)
+		(thermal_bridge_angle 45)
+		(uuid "0fbeb41c-50f1-4004-bcef-9b6be4f3309e")
+	)
+	(embedded_fonts no)
+)

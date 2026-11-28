@@ -1,0 +1,58 @@
+(footprint "Harwin-S7121-42R-v2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "09b376da-bf88-47eb-a4f6-d28c20030053")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "S7121-42R"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5998fc09-34e3-41b8-b8cd-7d4bde321757")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1251c221-f2b9-42aa-b038-f3e6a561c925")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8ff7c91a-d8c3-41dc-8e5f-2b42ba8fd2cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 1.9 3.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.08)
+		(thermal_bridge_angle 45)
+		(uuid "d0d26b8a-a901-40ef-b59b-992812715d20")
+	)
+	(embedded_fonts no)
+)

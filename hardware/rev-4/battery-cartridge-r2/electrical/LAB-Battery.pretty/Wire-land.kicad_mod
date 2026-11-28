@@ -1,0 +1,58 @@
+(footprint "Wire-land"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "W"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "de045fce-fb41-4623-a563-967652ec8cdf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Wire-land"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "44b575db-cf0f-4c94-a0a7-055f9f9fc761")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "496a821f-2c36-4be4-87dc-cebd5dc93b39")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc6cd8b9-678c-4873-8fca-58280084b313")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 2.2 2.6)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.08)
+		(thermal_bridge_angle 45)
+		(uuid "12ccb736-9938-4417-8764-3838fed378c0")
+	)
+	(embedded_fonts no)
+)
