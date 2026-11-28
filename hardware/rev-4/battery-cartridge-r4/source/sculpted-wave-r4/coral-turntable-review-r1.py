@@ -93,8 +93,8 @@ elif mode=='spin':
     # Orthographic long-axis orbit: front, right edge, rear, left edge.
     # Slight keypad-end pitch makes the frame depth visible throughout the rotation.
     s.cycles.samples=24
-    for i in range(int(args_in[2]) if len(args_in)>2 else 0,int(args_in[3]) if len(args_in)>3 else 48):
-        a=2*math.pi*i/48
+    for i in range(int(args_in[2]) if len(args_in)>2 else 0,int(args_in[3]) if len(args_in)>3 else 72):
+        a=2*math.pi*i/72
         eye=(math.sin(a),-.195,math.cos(a))
         for which in ('mounted','bare','loose'):
             state(which)
