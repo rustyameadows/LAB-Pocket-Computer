@@ -6,7 +6,7 @@
 	(property "Reference" "J"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "09b376da-bf88-47eb-a4f6-d28c20030053")
+		(uuid "ad1d0b37-54a9-4d0c-a667-98981ff311ce")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "S7121-42R"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "5998fc09-34e3-41b8-b8cd-7d4bde321757")
+		(uuid "c4e350b0-7f3f-47fd-9b38-9a4f1b4e5442")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1251c221-f2b9-42aa-b038-f3e6a561c925")
+		(uuid "d6fe881c-d0cd-4c60-ba19-3ab41cdf3867")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,13 +38,14 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8ff7c91a-d8c3-41dc-8e5f-2b42ba8fd2cd")
+		(uuid "5425df2f-28b7-4b0f-ad5e-e392b81c1554")
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 	)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(pad "1" smd roundrect
 		(at 0 0)
@@ -52,7 +53,18 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.08)
 		(thermal_bridge_angle 45)
-		(uuid "d0d26b8a-a901-40ef-b59b-992812715d20")
+		(uuid "a6b1d6de-2816-4ecd-b7f8-930d1131a6ba")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../LAB-Battery.3dshapes/Harwin-S7121-42R-v2.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

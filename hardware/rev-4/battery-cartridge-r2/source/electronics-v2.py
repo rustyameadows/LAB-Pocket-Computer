@@ -88,13 +88,16 @@ def pack(kind):
     k.SaveBoard(str(dst/f'{kind}-internal-terminal-v2.kicad_pcb'),b)
 def props(ref,mpn,fp,pins,sheet):
     return dict(ref=ref,mpn=mpn,footprint=fp,local_datasheet='${KIPRJMOD}/../../references/'+sheet,pins=pins)
+def model_spring(f):
+    m=k.FP_3DMODEL();m.m_Filename='${KIPRJMOD}/../LAB-Battery.3dshapes/Harwin-S7121-42R-v2.wrl'
+    f.Add3DModel(m);f.SetAttributes(k.FP_SMD)
 def host(sz):
     base=donor/'s31-r8'/sz; out=dst/sz;out.mkdir(exist_ok=True)
     old=f'LAB-Pocket-S31-{sz}-r8'; name=f'LAB-Pocket-S31-{sz}-battery-v2'
     for f in base.iterdir():
         if f.suffix not in ('.kicad_sch','.kicad_sym','.kicad_pro') and f.name not in ('fp-lib-table','sym-lib-table'):continue
         raw=f.read_text().replace(old,name).replace(f'S31_{sz}-r8',f'S31_{sz}-battery-v2')
-        raw=raw.replace('S31 layout R8','S31 battery V2')
+        raw=raw.replace('S31 layout R8','S31 battery V2').replace('USB receptacle, charger and bonded pack harness','USB receptacle, charger and battery pack interface')
         if f.name==old+'-power.kicad_sch':
             raw=re.sub(r'^\(symbol \(lib_id [^\n]*"Reference" "J6".*?\n(?:\((?:wire|global_label) [^\n]+\n){6}','',raw,flags=re.M)
             raw=raw.replace('J6 harness: pin 1 pack negative and sensor return, pin 2 pouch NTC, pin 3 protected pack positive.','J901–J904 mate to the removable battery terminal board. See Battery contact interface.')
@@ -121,7 +124,7 @@ def host(sz):
     if r.HasField('MPN'):r.GetField('MPN').SetText('CRCW06032K21FKEA')
     added=[]
     for i,(x,n) in enumerate(zip(xs,nets)):
-        f=single(b,'J'+str(901+i),spring,(101-x,174.2),(1.9,3.1),n,True,True);f.SetValue('S7121-42R');added.append(f)
+        f=single(b,'J'+str(901+i),spring,(101-x,174.2),(1.9,3.1),n,True,True);f.SetValue('S7121-42R');model_spring(f);added.append(f)
     for i,pos in enumerate([(95,88.7),(101,180.5)]):
         f=stock(b,'H'+str(901+i),fix,pos,True);f.SetValue('97730256330R');added.append(f)
     f=stock(b,'R901',res,(96.8,182.1),True);f.SetValue('1.82k');added.append(f)
@@ -162,6 +165,7 @@ if __name__=='__main__':
     dst.mkdir(exist_ok=True)
     local=dst/'LAB-Battery.pretty';local.mkdir(exist_ok=True)
     f=k.FOOTPRINT(None);f.SetFPID(k.LIB_ID('LAB-Battery',spring.split(':')[1]));f.SetReference('J');f.SetValue('S7121-42R');pad(f,'1',0,0,1.90,3.10,False,True)
+    model_spring(f);runpy.run_path(str(root/'source/spring-model-v2.py'))['add_model'](dst)
     k.PCB_IO_KICAD_SEXPR().FootprintSave(str(local),f)
     for sz in ('40','34'):host(sz)
     for kind in ('jauch','adafruit','slim'):pack(kind)

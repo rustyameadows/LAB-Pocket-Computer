@@ -6,7 +6,7 @@
 	(property "Reference" "K"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "b19e4503-45b1-4666-b310-9ed58764aca7")
+		(uuid "bcc3fdb2-1926-4fa4-ba26-470fbdbab197")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "Hard-gold-2.25x3.25"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "13be5a28-a558-44bb-b6d4-d97292091a9d")
+		(uuid "27811be1-cac2-4d96-b916-3e0da9568f55")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "20f419f3-c36d-4473-bcd1-5e3958a92972")
+		(uuid "356661a8-8b71-422e-9581-06cc1c15cdc8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "90c6d8e2-9835-4a91-9ea0-f608b1e49eaf")
+		(uuid "385e8ac6-15bf-4fc0-ae91-a45dc8a8bfcc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -52,7 +52,7 @@
 		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.08)
 		(thermal_bridge_angle 45)
-		(uuid "0fbeb41c-50f1-4004-bcef-9b6be4f3309e")
+		(uuid "d3003b4f-edc1-4ce0-984e-9158989b718b")
 	)
 	(embedded_fonts no)
 )

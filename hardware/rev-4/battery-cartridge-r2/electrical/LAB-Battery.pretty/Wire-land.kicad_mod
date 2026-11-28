@@ -6,7 +6,7 @@
 	(property "Reference" "W"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "de045fce-fb41-4623-a563-967652ec8cdf")
+		(uuid "4cf9ecf8-c624-42d1-a333-cbdfddf4a154")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "Wire-land"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "44b575db-cf0f-4c94-a0a7-055f9f9fc761")
+		(uuid "dbe79bdb-d6ce-4308-a1a7-54f05c5894b2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "496a821f-2c36-4be4-87dc-cebd5dc93b39")
+		(uuid "d3865041-53cb-43e4-975e-aa841892eee6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cc6cd8b9-678c-4873-8fca-58280084b313")
+		(uuid "5caf4548-d106-4629-8709-3c3efeebab6a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -52,7 +52,7 @@
 		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.08)
 		(thermal_bridge_angle 45)
-		(uuid "12ccb736-9938-4417-8764-3838fed378c0")
+		(uuid "3b6f2b52-8ba0-4a56-ac1c-791bea01aa84")
 	)
 	(embedded_fonts no)
 )
