@@ -223,15 +223,16 @@ cases=[
  ('board-springs',{'host','free'},(0,origin.y-39.7,1),(.12,-.60,1.2),29,(1040,620)),
  ('controls',closed,(0,s['board_mid_y_mm']-52,2),(.06,-.35,1.35),87,(1120,660)),
  ('underside',{'tray','terminal','lid','close-screws','nuts'},(0,origin.y,10),(.20,-.30,1.48),117,(760,960)),
+ ('side-elevation',closed-{'host','loaded'},(0,origin.y,7.0),(1,0,0),110,(1320,292)),
  ('profile',closed,(0,origin.y+3,5),(1,-.24,.26),119,(1150,585)),
 ]
 pts={'mount-top':(0,44.2,top-.05),'mount-bottom':(0,-45.4,top-.05),'closure-upper':(-21,44.4,.36),'closure-lower':(22,-44.4,.36),'contacts':(0,-39.7,1.5)}
 from bpy_extras.object_utils import world_to_camera_view
 coords={}
 for label,groups,aim,eye,scale,dims in cases:
-    if kind!='jauch' and label not in ('mounted','open','exploded'):continue
+    if kind!='jauch' and label not in ('mounted','open','exploded','side-elevation'):continue
     if os.environ.get('LAB_SHOT') and label!=os.environ['LAB_SHOT']:continue
-    for o in rear:o.hide_render=prior[o] or label in ('underside','pack-lands')
+    for o in rear:o.hide_render=prior[o] or label in ('underside','pack-lands','side-elevation')
     for o in objects:
         o.hide_render=objects[o] not in groups;o.matrix_world=basis[o]
         if label in ('underside','pack-lands') and objects[o] in groups:
@@ -245,7 +246,7 @@ for label,groups,aim,eye,scale,dims in cases:
                 'nuts':157,'lid':178,'mark':178,'mount-screws':216}.get(objects[o],0)
             o.matrix_world=Matrix.Translation((0,0,dz))@basis[o]
     back=Vector(eye).normalized()
-    ref=Vector((0,0,1)) if label in ('profile','exploded') else Vector((0,1,0))
+    ref=Vector((0,0,1)) if label in ('profile','exploded','side-elevation') else Vector((0,1,0))
     right=ref.cross(back).normalized();up=back.cross(right).normalized()
     cam.rotation_euler=Matrix((right,up,back)).transposed().to_quaternion().to_euler()
     cam.location=Vector(aim)+back*275;cam.data.ortho_scale=scale
@@ -286,4 +287,7 @@ for label,groups,aim,eye,scale,dims in cases:
     bpy.ops.render.render(write_still=True)
     if label=='exploded':
         for obj in lights:bpy.data.objects.remove(obj,do_unlink=True)
-if coords:(root/'validation'/f'landmarks-{kind}-v4.json').write_text(json.dumps(coords,indent=1))
+if coords:
+    suffix='-'+os.environ['LAB_SHOT'] if os.environ.get('LAB_SHOT') else ''
+    (root/'validation'/f'landmarks-{kind}{suffix}-v4.json').write_text(json.dumps(coords,indent=1))
+

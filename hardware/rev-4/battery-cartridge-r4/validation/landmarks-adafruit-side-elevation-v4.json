@@ -1,0 +1,24 @@
+{
+ "side-elevation": {
+  "mount-top": [
+   1190,
+   71
+  ],
+  "mount-bottom": [
+   115,
+   71
+  ],
+  "closure-upper": [
+   1193,
+   226
+  ],
+  "closure-lower": [
+   127,
+   226
+  ],
+  "contacts": [
+   184,
+   212
+  ]
+ }
+}
