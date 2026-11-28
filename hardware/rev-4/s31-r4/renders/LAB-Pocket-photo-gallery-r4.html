@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAB Pocket · R4 photographs</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ef;color:#222421;font:16px/1.45 Inter,system-ui,sans-serif}main{max-width:1480px;margin:auto;padding:clamp(18px,3vw,44px)}h1{font-size:clamp(24px,3vw,38px);font-weight:600;letter-spacing:-.05em;margin:0}header{display:flex;gap:20px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}nav{display:flex;gap:5px;flex-wrap:wrap}.sizes button,nav button{font:inherit;font-size:14px;color:inherit;cursor:pointer;border:1px solid #c9c9c2;background:transparent;padding:7px 12px;border-radius:5px}button[aria-pressed=true]{color:#fff;background:#28352f;border-color:#28352f}button:focus-visible,a:focus-visible{outline:3px solid #536fc0;outline-offset:3px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,2vw,24px);margin-top:22px}figure{margin:0;min-width:0}figcaption{margin-bottom:6px;font-size:14px;font-weight:550}img{width:100%;height:auto;display:block;border-radius:4px}.sizes{display:flex;gap:4px}
+</style>
+<main><header><h1>LAB Pocket R4</h1><div class="sizes" role="group" aria-label="Panel size"><button data-size="34" aria-pressed="true">3.4-inch</button><button data-size="40" aria-pressed="false">4-inch</button></div></header>
+<nav aria-label="Camera angle"></nav>
+<div class="pair"><figure><figcaption>Screen installed</figcaption><a id="installed"><img alt="LAB Pocket with screen installed"></a></figure><figure><figcaption>Screen removed</figcaption><a id="removed"><img alt="LAB Pocket with screen removed"></a></figure></div></main>
+<script>
+const shots={'three-quarter':'Three-quarter','front':'Front','low-angle':'Low angle','rear':'Rear','display-edge':'Display edge','keypad':'Keypad','rear-optics':'GPS and camera'};
+let size='34',shot='three-quarter';
+function update(){
+ document.querySelectorAll('[data-size]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.size===size));
+ document.querySelectorAll('[data-shot]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.shot===shot));
+ for(const state of ['installed','removed']){
+  const link=document.getElementById(state),path=size+'/LAB-S31-'+size+'-r4-screen-'+state+'-'+shot+'.jpg';
+  link.href=path;link.firstElementChild.src=path;link.firstElementChild.alt=(size==='34'?'3.4-inch':'4-inch')+' LAB Pocket, '+shots[shot]+', screen '+state;
+ }
+}
+for(const [key,label] of Object.entries(shots)){const b=document.createElement('button');b.dataset.shot=key;b.textContent=label;b.onclick=()=>{shot=key;update()};document.querySelector('nav').append(b)}
+document.querySelectorAll('[data-size]').forEach(b=>b.onclick=()=>{size=b.dataset.size;update()});update();
+</script></html>
