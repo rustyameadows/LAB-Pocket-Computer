@@ -1,0 +1,367 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T11:43:31",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708",
+            "violations": [
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 [WS2812B-V6]",
+                            "pos": {
+                                "x": 0.635,
+                                "y": 1.1303
+                            },
+                            "uuid": "cbcc0fda-b0cb-5897-842b-6c4e2cb9b0d3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED5 [WS2812B-V6]",
+                            "pos": {
+                                "x": 0.635,
+                                "y": 1.6637
+                            },
+                            "uuid": "71948331-7f3b-52df-b625-65448865e8f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED9 [WS2812B-V6]",
+                            "pos": {
+                                "x": 0.635,
+                                "y": 2.1971
+                            },
+                            "uuid": "d9c4ee43-3e9c-5fdc-8d82-8b4d0da2120a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED2 [WS2812B-V6]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.1303
+                            },
+                            "uuid": "264b5c71-38b1-57e8-9d57-548bc882cd35"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED6 [WS2812B-V6]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.6637
+                            },
+                            "uuid": "c52c1052-0b34-5c1e-af87-2fe718f1c64c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED10 [WS2812B-V6]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 2.1971
+                            },
+                            "uuid": "0b674f13-b284-5207-a59e-82606729769f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED3 [WS2812B-V6]",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.1303
+                            },
+                            "uuid": "12114ac4-06e1-5c70-9efa-746c148eae13"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED7 [WS2812B-V6]",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.6637
+                            },
+                            "uuid": "74c85756-e6f9-590d-b085-1910dba11fc1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED11 [WS2812B-V6]",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 2.1971
+                            },
+                            "uuid": "0ba01a62-391d-53fb-9ad8-f7a7083948f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED4 [WS2812B-V6]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 1.1303
+                            },
+                            "uuid": "98907329-2e15-5123-bc5e-be5c57ea3e85"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED8 [WS2812B-V6]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 1.6637
+                            },
+                            "uuid": "43049358-3a2e-5e0f-ba0f-9133ac3d103a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'WS2812B-V6' doesn't match copy in library 'LAB'",
+                    "items": [
+                        {
+                            "description": "Symbol LED12 [WS2812B-V6]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 2.1971
+                            },
+                            "uuid": "27fcb207-2b65-58f5-a468-7ff3658e0c06"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        },
+        {
+            "path": "/ESP32-S31 processor and peripheral buses/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/80ca67e2-936a-54b9-a305-bf6944ff762c",
+            "violations": []
+        },
+        {
+            "path": "/Processor power and reference bypass/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/4b3f98e9-0bb4-53da-8d83-c98cce2a3206",
+            "violations": []
+        },
+        {
+            "path": "/16 MB host NOR and 40 MHz reference/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/fd4773bc-f2ab-51af-929d-fa1edf472161",
+            "violations": []
+        },
+        {
+            "path": "/Boot straps, reset and programming pads/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/68319c6d-248f-5dac-8472-42d1f9b3abd6",
+            "violations": []
+        },
+        {
+            "path": "/Display, camera and system controls/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/797f8399-e2d0-55f8-a32f-4d09f15edaa9",
+            "violations": []
+        },
+        {
+            "path": "/2.4 GHz radio and onboard antenna/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/8745d4a9-0f04-54d2-a1a5-4d690de4d72a",
+            "violations": []
+        },
+        {
+            "path": "/OV5640 autofocus flex and local bypass/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/8dc5bf79-bf5b-5df7-a866-ae492a292425",
+            "violations": []
+        },
+        {
+            "path": "/Camera pixel bus and clock translation/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/755dfe69-8c07-5ac4-82f3-84f1ddbc367e",
+            "violations": []
+        },
+        {
+            "path": "/Camera supply sequencing and SCCB/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/9e7ba52b-0557-551a-8a9e-da1ffb474aa7",
+            "violations": []
+        },
+        {
+            "path": "/4.0-inch 720 x 720 RGB display/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/fe9c25ba-482c-547d-b096-882d6e999a54",
+            "violations": []
+        },
+        {
+            "path": "/Dual-string display backlight/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/3c27134f-5818-516b-9ffd-d7986e2c5c46",
+            "violations": []
+        },
+        {
+            "path": "/Key matrix and scan port/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/60010778-0109-5760-a4b1-5306140504f1",
+            "violations": []
+        },
+        {
+            "path": "/Key illumination/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/79568977-3c4d-5f82-a6ac-e33e419c8461",
+            "violations": []
+        },
+        {
+            "path": "/Perimeter LEDs/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/59ef1f7f-d86a-547f-bc7a-efa98d006554",
+            "violations": []
+        },
+        {
+            "path": "/Dual microSD/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/36bf7db2-cbda-5a68-b670-770231730771",
+            "violations": []
+        },
+        {
+            "path": "/RP2350B user processor/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/34e818bb-b718-5a24-bdbf-621c5e94da5f",
+            "violations": []
+        },
+        {
+            "path": "/RP2350B supplies and memory/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/a71a9c84-0d3d-5292-a274-9cd956ff6d7f",
+            "violations": []
+        },
+        {
+            "path": "/Audio connectors and IMU/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/3c349cd4-b6ac-57e8-aec7-a92f8c2765e8",
+            "violations": []
+        },
+        {
+            "path": "/Stereo codec and amplifier/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/b51b1f73-3378-5853-909e-c7d6d947f449",
+            "violations": []
+        },
+        {
+            "path": "/IMU address/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/7e1a2d13-b152-5408-8c66-88be343a32e4",
+            "violations": []
+        },
+        {
+            "path": "/Battery and USB connector/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/b17074c9-ac95-58cd-b09c-db13ef1b0c86",
+            "violations": []
+        },
+        {
+            "path": "/Charge interlock and gauge/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/e51d5276-6e96-5b7c-974d-a17f94f51c71",
+            "violations": []
+        },
+        {
+            "path": "/Type-C current detection/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/350003fe-af18-5c4b-8f8b-4eca696dd665",
+            "violations": []
+        },
+        {
+            "path": "/System voltage regulator/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/8ae5cc22-97dc-5ba0-bf78-f05548508bcc",
+            "violations": []
+        },
+        {
+            "path": "/Pixel boost supply/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/d969cf89-0310-586b-8ee4-75c07417cfc7",
+            "violations": []
+        },
+        {
+            "path": "/Supply entry points/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/96324318-dfe0-58f4-97a7-fd051258d29d",
+            "violations": []
+        },
+        {
+            "path": "/GNSS receiver and RP2350B serial interface/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/fb560cfd-9f2e-5df6-80d3-d4e2c5328644",
+            "violations": []
+        },
+        {
+            "path": "/Dual breadboard expansion ports/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/c2a760a4-693a-5172-9831-c210ef6c43ef",
+            "violations": []
+        },
+        {
+            "path": "/Wired battery service bay/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/d8569bb1-45ee-5f19-8ed7-3e3d5bd6d67a",
+            "violations": []
+        },
+        {
+            "path": "/Dock power and native USB selection/",
+            "uuid_path": "/b147579f-4c35-5a31-b531-cca78c50f708/ec6d7ae4-c062-4146-93c6-84618f0fbb9a",
+            "violations": []
+        }
+    ],
+    "source": "LAB-40-data-dock-v4.kicad_sch"
+}

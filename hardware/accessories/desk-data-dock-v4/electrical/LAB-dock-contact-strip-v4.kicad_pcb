@@ -91,95 +91,14 @@
 	)
 	(footprint "LAB-Dock-v4:Harwin-S1791-42R-upright-v4"
 		(layer "F.Cu")
-		(uuid "23d83222-b16a-4260-aba3-6bc24d32f1b5")
-		(at 102.55 93.55)
-		(descr "Recommended 3.00 x 7.50 mm land. Mount with CLOSED BEND toward top edge / decreasing Y.")
-		(property "Reference" "J2"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d0349900-d656-4120-a69f-948106570e11")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "S1791-42R"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "87781f82-5f74-4109-aa3e-84e4e9fab05f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1c25d88b-9d93-403d-8921-9b5ff60a6438")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3b924c1a-a22c-4623-948f-2a710eb9d237")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -1.35 -3.95)
-			(end 1.35 -3.95)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "777ad142-7b72-4cc1-b89a-9bbc064037a6")
-		)
-		(fp_rect
-			(start -1.6 -3.85)
-			(end 1.6 3.85)
-			(stroke
-				(width 0.05)
-				(type default)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "660636a7-b15c-4810-aef0-bb6fe467bc7f")
-		)
-		(pad "1" smd rect
-			(at 0 0)
-			(size 3 7.5)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "DOCK_DM")
-			(uuid "cbf774aa-0d6d-4892-9956-349a8c3eaccc")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "LAB-Dock-v4:Harwin-S1791-42R-upright-v4"
-		(layer "F.Cu")
-		(uuid "45b4d599-e23e-48fd-a560-c3790f52cc91")
+		(uuid "072bafaa-25d9-4cc1-a95b-db552dac56b0")
 		(at 86.5 94.45)
 		(descr "Recommended 3.00 x 7.50 mm land. Mount with CLOSED BEND toward top edge / decreasing Y.")
 		(property "Reference" "J4"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "08996243-9d28-4d78-9488-08c61ce70d83")
+			(uuid "53ac17ed-8d7e-472b-9a1e-b98e5c5b57a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -190,18 +109,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "73194ed5-a6de-4a56-9fe5-637b70dffa18")
+			(uuid "f44560db-9b3c-4058-aa3c-94f3b857bd08")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/../../desk-charge-dock-v1/references/Harwin-S1791-42R-drawing-v1.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c2fa82c9-6c4a-4ada-a13a-1203f883abbe")
+			(uuid "87040a3c-7f0e-4cad-93e1-bdf88c2ad85f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -212,7 +131,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fd9821fb-154a-4d47-bb9d-ee59110a76b1")
+			(uuid "cee2b6ab-2079-4d61-85d8-450c146e80fc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -229,7 +148,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "3d525363-5fb8-4a02-8f9f-cd7c5d953390")
+			(uuid "d0ef325f-f2d5-4c29-9324-33a6e5061055")
 		)
 		(fp_rect
 			(start -1.6 -3.85)
@@ -240,27 +159,270 @@
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "b33650f8-3ddf-4eff-ae28-bc6ae1c003f6")
+			(uuid "3ea6b0e3-ddc7-4ca4-a512-0167feb7239e")
 		)
 		(pad "1" smd rect
 			(at 0 0)
 			(size 3 7.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "DOCK_5V")
-			(uuid "3d8fa363-dc78-45e2-97b9-d51c43211bb8")
+			(uuid "9a8ea812-0dfb-4bea-8be5-efa6821a7e71")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LAB-Dock-v4:Harwin-S1791-42R-upright-v4"
+		(layer "F.Cu")
+		(uuid "24dd60b8-79ff-4392-811a-2e13bc05924c")
+		(at 113.5 92.65)
+		(descr "Recommended 3.00 x 7.50 mm land. Mount with CLOSED BEND toward top edge / decreasing Y.")
+		(property "Reference" "J1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f2d0e1fe-0ea3-4c11-824e-f48a30663bfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "S1791-42R"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9375e36e-ac09-4ca2-92db-bb81ecca30eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/../../desk-charge-dock-v1/references/Harwin-S1791-42R-drawing-v1.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "074a393c-6a60-4288-824e-ea270d0545bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d517a47a-cc35-411e-99f8-f25ed67431fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.35 -3.95)
+			(end 1.35 -3.95)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "fc319d2f-4f92-4834-9a4a-6ae4b7eaee23")
+		)
+		(fp_rect
+			(start -1.6 -3.85)
+			(end 1.6 3.85)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "96dc10a2-48c0-4b52-9286-4bca90fe03b8")
+		)
+		(pad "1" smd rect
+			(at 0 0)
+			(size 3 7.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "GND")
+			(uuid "74256def-aeeb-4200-9c8c-442a740a801e")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LAB-Dock-v4:Harwin-S1791-42R-upright-v4"
+		(layer "F.Cu")
+		(uuid "2f8f6c10-f130-4a6c-80e9-e7748ef5de1e")
+		(at 102.55 93.55)
+		(descr "Recommended 3.00 x 7.50 mm land. Mount with CLOSED BEND toward top edge / decreasing Y.")
+		(property "Reference" "J2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "84a8cd5a-6208-4730-86ea-26dfe654bdd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "S1791-42R"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a3f0257-29f8-49c4-8ca5-904725f064ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/../../desk-charge-dock-v1/references/Harwin-S1791-42R-drawing-v1.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbde6f39-97d7-42f9-8de3-2066317adaaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93add178-8ff0-44a7-a93e-d2fb7ef25e4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.35 -3.95)
+			(end 1.35 -3.95)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "790d3887-a277-4de2-a465-aa23195f72ff")
+		)
+		(fp_rect
+			(start -1.6 -3.85)
+			(end 1.6 3.85)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ec97a414-053b-4eef-bd03-cd68dbc40788")
+		)
+		(pad "1" smd rect
+			(at 0 0)
+			(size 3 7.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "DOCK_DM")
+			(uuid "a72bc3df-a613-4e03-90c5-5095a36d80cd")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LAB-Dock-v4:Harwin-S1791-42R-upright-v4"
+		(layer "F.Cu")
+		(uuid "5e5533fa-0f3b-4249-8207-3dbcc6d865ed")
+		(at 97.45 93.55)
+		(descr "Recommended 3.00 x 7.50 mm land. Mount with CLOSED BEND toward top edge / decreasing Y.")
+		(property "Reference" "J3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7504bd8b-d4b1-46ae-9beb-ccda38fd926a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "S1791-42R"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a943d44-ba52-4b4c-a5a3-fe138c779e10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/../../desk-charge-dock-v1/references/Harwin-S1791-42R-drawing-v1.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c24603b-7c26-4e63-bfb0-87c2f3f6008a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bec2ee1-02a8-4fc7-bfe3-aeb04ac9ad54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.35 -3.95)
+			(end 1.35 -3.95)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "d3125d89-d33a-4b83-81af-623a6a2da57c")
+		)
+		(fp_rect
+			(start -1.6 -3.85)
+			(end 1.6 3.85)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "b7b62496-166e-40c5-a8e7-d70ef0d63e20")
+		)
+		(pad "1" smd rect
+			(at 0 0)
+			(size 3 7.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "DOCK_DP")
+			(uuid "3229864c-7d57-47af-ad39-504a1f21251a")
 		)
 		(embedded_fonts no)
 	)
 	(footprint "LAB-Dock-v4:Dock-twisted-pair-tail-v4"
 		(layer "F.Cu")
-		(uuid "5f1157b5-a480-4150-9a14-c2088a170209")
+		(uuid "d4dc620c-feb6-45e1-8043-9708365c1ad9")
 		(at 100 106.9)
 		(descr "Hand solder cable harness; pins 1..4 GND DM DP VBUS.")
 		(property "Reference" "W1"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ba97412e-f223-4b3e-b421-6509abceb90f")
+			(uuid "44389e5a-51be-4d52-90cd-a4d92e3870a0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -271,7 +433,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b72abbd2-f61d-4f1f-aa21-8c64db1014f8")
+			(uuid "43c7561a-750e-4e91-91ba-4012e3dff84f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -282,7 +444,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a7f431ee-14fc-42f6-ac84-23ac7d56e9a7")
+			(uuid "427a22d7-15f8-43cd-ba1f-20a0baa82222")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -293,7 +455,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "255eaccd-19ef-4553-b75e-8f99d7823994")
+			(uuid "1db51133-8086-41e5-ba2c-62e1a5be0356")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -308,7 +470,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.12)
 			(net "GND")
-			(uuid "6315a7a4-e212-4027-b068-624e2f713b1e")
+			(uuid "c2299a5c-c2e6-4fdb-a5b1-940d21eca3ee")
 		)
 		(pad "2" smd roundrect
 			(at 0.8 0)
@@ -316,7 +478,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.12)
 			(net "DOCK_DM")
-			(uuid "10ebb909-667d-4b67-b35d-8b4353cc80a4")
+			(uuid "256c9039-ed21-41f8-ae64-a5ebd7357d5f")
 		)
 		(pad "3" smd roundrect
 			(at -0.8 0)
@@ -324,7 +486,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.12)
 			(net "DOCK_DP")
-			(uuid "ba754a8c-85f8-4ed2-9f1b-c1fd1750018a")
+			(uuid "b2d16ad4-e6d6-46e9-b75c-88f70305ff5b")
 		)
 		(pad "4" smd roundrect
 			(at -2.4 0)
@@ -332,169 +494,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.12)
 			(net "DOCK_5V")
-			(uuid "1645287e-0778-4a0f-86d0-58f207e215cc")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "LAB-Dock-v4:Harwin-S1791-42R-upright-v4"
-		(layer "F.Cu")
-		(uuid "c9cd4372-70ae-410b-aa06-50c5ec061de2")
-		(at 113.5 92.65)
-		(descr "Recommended 3.00 x 7.50 mm land. Mount with CLOSED BEND toward top edge / decreasing Y.")
-		(property "Reference" "J1"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "94c08eac-90a5-4631-a4f4-181ad4770ca8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "S1791-42R"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6bb090e0-44ba-4db4-836c-f8210dc35596")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "41a0c307-72bd-4ebb-849f-2ebd3a175cd9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1dec95c1-4ddd-43ae-b447-dee55514fb80")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -1.35 -3.95)
-			(end 1.35 -3.95)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "116a3ce0-4cf1-4527-a4af-7ce96df47475")
-		)
-		(fp_rect
-			(start -1.6 -3.85)
-			(end 1.6 3.85)
-			(stroke
-				(width 0.05)
-				(type default)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "218f96c4-5adc-4f55-a431-d490abcc9ab1")
-		)
-		(pad "1" smd rect
-			(at 0 0)
-			(size 3 7.5)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "GND")
-			(uuid "c2f211f9-e00c-4957-9f97-d32cbabd3300")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "LAB-Dock-v4:Harwin-S1791-42R-upright-v4"
-		(layer "F.Cu")
-		(uuid "f9062d99-eb27-45e9-adc6-6600ebc295d4")
-		(at 97.45 93.55)
-		(descr "Recommended 3.00 x 7.50 mm land. Mount with CLOSED BEND toward top edge / decreasing Y.")
-		(property "Reference" "J3"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "49655693-5bfe-4c88-be04-333af284e85c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "S1791-42R"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0c147b53-1258-4997-be17-f2c22bf667e5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e31295c9-27b1-4bb7-b123-b65b726ef9f0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "525cbe37-6ce3-4800-94da-1fc766d32e14")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -1.35 -3.95)
-			(end 1.35 -3.95)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "8c5018f5-18ef-46f1-a3de-d716f6282ae2")
-		)
-		(fp_rect
-			(start -1.6 -3.85)
-			(end 1.6 3.85)
-			(stroke
-				(width 0.05)
-				(type default)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "dca9fc3f-a09d-4314-8554-85230edf3a8b")
-		)
-		(pad "1" smd rect
-			(at 0 0)
-			(size 3 7.5)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "DOCK_DP")
-			(uuid "5dd87272-57ba-4a61-9ae3-a8f72f21d27b")
+			(uuid "2c751ea2-602c-4659-93e4-1ea343c3c815")
 		)
 		(embedded_fonts no)
 	)
@@ -506,7 +506,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "bf4a9b14-b97b-4fce-8de0-b4308b7b13dd")
+		(uuid "260c002e-188b-4b27-ad86-658762545e34")
 	)
 	(gr_line
 		(start 81.5 109.4)
@@ -516,7 +516,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "b999b1b0-fcec-43b4-8c68-3ad732897784")
+		(uuid "5cf10326-8b97-4987-8027-08af06da9a53")
 	)
 	(gr_line
 		(start 84.35 90.2)
@@ -526,7 +526,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "a6bba6ce-db5c-43cd-964a-46d1623dbe27")
+		(uuid "ef95cd6b-7f94-431d-890c-bed66ae179ef")
 	)
 	(gr_line
 		(start 84.35 92.05)
@@ -536,7 +536,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "ec3c8371-b98f-46f9-a7d1-b1acce4a0256")
+		(uuid "3886d626-0f80-48da-93df-3e18797153e8")
 	)
 	(gr_line
 		(start 88.65 90.2)
@@ -546,7 +546,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "60311244-e0fb-43c7-a2dd-560a09ab7654")
+		(uuid "7be6ce18-2e0f-4c9c-a3fd-8937aaf5eaac")
 	)
 	(gr_line
 		(start 88.65 92.05)
@@ -556,7 +556,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "2307e2c5-cdb3-4610-a4fb-2aa00a7f0043")
+		(uuid "119d1c7a-eb02-4b1b-ac3a-409486a57118")
 	)
 	(gr_line
 		(start 95.3 89.3)
@@ -566,7 +566,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "1005afd8-383f-4d0e-9a67-21d51047f5c2")
+		(uuid "64bac922-42c3-4575-a126-32ff74b299bc")
 	)
 	(gr_line
 		(start 95.3 92.05)
@@ -576,7 +576,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "e05a14a6-9fad-41a1-bbba-c9a2bbe5da99")
+		(uuid "64844d19-cd9d-43d3-9b50-1cc9f96a3c6f")
 	)
 	(gr_line
 		(start 99.6 89.3)
@@ -586,7 +586,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "e1278340-305e-443e-8a71-66aef735ebe7")
+		(uuid "1147b336-96b5-47a0-923c-003568176bec")
 	)
 	(gr_line
 		(start 99.6 92.05)
@@ -596,7 +596,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "cf425a98-22de-460b-83b4-cb45e65710f3")
+		(uuid "e892788e-5ede-4c30-a6c1-dba62f133c05")
 	)
 	(gr_line
 		(start 100.4 89.3)
@@ -606,7 +606,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "0bb02c78-879a-4537-aacb-ec973c4eb7dc")
+		(uuid "78f796e2-4260-4812-a6e0-5cd27206fcfc")
 	)
 	(gr_line
 		(start 100.4 92.05)
@@ -616,7 +616,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "76aaed38-0f72-47fa-b949-da585574f043")
+		(uuid "849ed256-3ad8-4906-84fe-76b53089ce82")
 	)
 	(gr_line
 		(start 104.7 89.3)
@@ -626,7 +626,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "46631d0f-a320-47e7-afad-88473f4dfc03")
+		(uuid "8e9d0601-833a-4065-b36a-9b49ad70f43f")
 	)
 	(gr_line
 		(start 104.7 92.05)
@@ -636,7 +636,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "f0db3e98-109f-4c59-bca0-2b79bacc23a2")
+		(uuid "d8bdd19d-c103-4ed3-a3bc-1a8749065a61")
 	)
 	(gr_line
 		(start 111.35 88.4)
@@ -646,7 +646,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "c4cff18a-71f9-4c8a-8e6a-cfccfe52ae02")
+		(uuid "6f0a8e31-68f8-4c40-8d01-45e17a71d5c2")
 	)
 	(gr_line
 		(start 111.35 92.05)
@@ -656,7 +656,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "4edf6b08-2dba-42f7-816c-a3b9b4df249d")
+		(uuid "9fec79a6-412c-4092-9cd4-8186c1ec8184")
 	)
 	(gr_line
 		(start 115.65 88.4)
@@ -666,7 +666,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "a91bb80d-3ccb-4b30-9a5a-4bbbbb2a629e")
+		(uuid "53b013d5-c6e3-406f-89b9-38f33e433aab")
 	)
 	(gr_line
 		(start 115.65 92.05)
@@ -676,7 +676,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "cbe06ee0-1794-4aae-a900-42878b8de1bf")
+		(uuid "7c5d317e-8f8c-4477-b169-9a37752a635c")
 	)
 	(gr_line
 		(start 118.5 92.05)
@@ -686,7 +686,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "c6e14525-be6c-4633-838a-325bb519d4bd")
+		(uuid "316b930d-7d4e-47ec-83cc-3f7f79f15465")
 	)
 	(gr_line
 		(start 118.5 109.4)
@@ -696,39 +696,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "19e0682c-1f10-42ea-972d-b4920ca15300")
-	)
-	(segment
-		(start 113.5 98.8)
-		(end 108.5 103.8)
-		(width 0.85)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "96a28e79-04d3-48a9-b775-41a3a63b054f")
-	)
-	(segment
-		(start 113.5 92.65)
-		(end 113.5 98.8)
-		(width 0.85)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "a3b8391d-2723-4a2c-adad-a17deb726c68")
-	)
-	(segment
-		(start 108.5 103.8)
-		(end 105.5 103.8)
-		(width 0.85)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "a81e3184-e538-42ca-8bdd-0ec890d17c24")
-	)
-	(segment
-		(start 102.4 105.9)
-		(end 102.4 106.9)
-		(width 0.45)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "c3c7781e-3c34-43d0-b2e9-5b71d8936ed7")
+		(uuid "491a72db-20b3-44c9-b6e9-b699be65e319")
 	)
 	(segment
 		(start 105.5 103.8)
@@ -736,7 +704,39 @@
 		(width 0.85)
 		(layer "F.Cu")
 		(net "GND")
-		(uuid "f7594d9b-2fcd-4694-9ce9-0bb55d5bcd83")
+		(uuid "63303380-f0f2-4869-a507-58595de21b9d")
+	)
+	(segment
+		(start 108.5 103.8)
+		(end 105.5 103.8)
+		(width 0.85)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "7a75c68a-7944-4da0-9b51-478e51eea933")
+	)
+	(segment
+		(start 113.5 98.8)
+		(end 108.5 103.8)
+		(width 0.85)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "d936efb5-51e6-4915-956b-334eb55832a0")
+	)
+	(segment
+		(start 102.4 105.9)
+		(end 102.4 106.9)
+		(width 0.45)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "da2704ea-1605-415b-a1aa-429b27441e4b")
+	)
+	(segment
+		(start 113.5 92.65)
+		(end 113.5 98.8)
+		(width 0.85)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "efde377c-2d56-4ab8-b627-c3a3e3df31e2")
 	)
 	(via
 		(at 113.5 98.3)
@@ -744,7 +744,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
-		(uuid "0fed3de9-5717-4652-b9d0-42872efd3274")
+		(uuid "4aaff864-b647-4501-9cb3-ace45282fac9")
 	)
 	(via
 		(at 102.4 105.9)
@@ -752,15 +752,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
-		(uuid "c835df9c-6c6b-47eb-afc4-1f5ea0702eee")
-	)
-	(segment
-		(start 102.55 93.55)
-		(end 102.55 97.55)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "DOCK_DM")
-		(uuid "30306b81-fed5-4c44-bb40-fe0b40ff5a96")
+		(uuid "a9b282d3-76ad-40d3-b934-b619668ddc0d")
 	)
 	(segment
 		(start 102.55 97.55)
@@ -768,7 +760,15 @@
 		(width 0.2)
 		(layer "F.Cu")
 		(net "DOCK_DM")
-		(uuid "53162b81-2bd9-4a88-a4a6-7d3f4ebf2a1a")
+		(uuid "24e9c937-a349-40af-ab08-807cf311cba7")
+	)
+	(segment
+		(start 102.55 93.55)
+		(end 102.55 97.55)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "DOCK_DM")
+		(uuid "43020c6d-214a-41b7-b990-6577a0d8b934")
 	)
 	(segment
 		(start 100.8 105.6)
@@ -776,7 +776,7 @@
 		(width 0.2)
 		(layer "F.Cu")
 		(net "DOCK_DM")
-		(uuid "889aa390-1433-4a1d-be49-3ab47be27b92")
+		(uuid "47c535de-df65-4c40-b387-1df84c74dc3b")
 	)
 	(segment
 		(start 100.21 105.01)
@@ -784,7 +784,7 @@
 		(width 0.2)
 		(layer "F.Cu")
 		(net "DOCK_DM")
-		(uuid "92884807-899e-492c-ab65-981bbc7713de")
+		(uuid "52927c74-50dc-4c88-b9ee-ff6fb81daeb2")
 	)
 	(segment
 		(start 100.21 99.89)
@@ -792,7 +792,7 @@
 		(width 0.2)
 		(layer "F.Cu")
 		(net "DOCK_DM")
-		(uuid "b36ffab9-82eb-4a76-8ffc-a94c4ac98201")
+		(uuid "c393b4e5-b3d0-4fa5-a7c0-887dfce7cc71")
 	)
 	(segment
 		(start 97.45 97.55)
@@ -800,15 +800,7 @@
 		(width 0.2)
 		(layer "F.Cu")
 		(net "DOCK_DP")
-		(uuid "266a8dcb-f28a-4b71-8e06-c8d47ea47b8d")
-	)
-	(segment
-		(start 97.45 93.55)
-		(end 97.45 97.55)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "DOCK_DP")
-		(uuid "5e3c4768-2836-4df9-88b5-376d1a14d3d8")
+		(uuid "268d449e-b87f-4eff-bffd-178ed7357d1a")
 	)
 	(segment
 		(start 99.2 105.6)
@@ -816,15 +808,7 @@
 		(width 0.2)
 		(layer "F.Cu")
 		(net "DOCK_DP")
-		(uuid "7c31a214-5cf0-42be-b342-f70222b17a6f")
-	)
-	(segment
-		(start 99.79 105.01)
-		(end 99.2 105.6)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "DOCK_DP")
-		(uuid "84d3eca1-b760-4309-ae08-0813f6417e38")
+		(uuid "49e92e9d-f055-452d-a2e3-f8d21c95fb20")
 	)
 	(segment
 		(start 99.79 99.89)
@@ -832,31 +816,23 @@
 		(width 0.2)
 		(layer "F.Cu")
 		(net "DOCK_DP")
-		(uuid "e5867535-3597-43ce-8db1-f1e8dce2ebdc")
+		(uuid "7817688d-d915-4066-b1f7-ec2e10c1001f")
 	)
 	(segment
-		(start 94.5 103.8)
-		(end 97.6 106.9)
-		(width 0.85)
+		(start 99.79 105.01)
+		(end 99.2 105.6)
+		(width 0.2)
 		(layer "F.Cu")
-		(net "DOCK_5V")
-		(uuid "022f0a74-1637-41a5-9e37-6fb3b5a793ab")
+		(net "DOCK_DP")
+		(uuid "eadd6f23-f4ed-4d16-b425-9233e0511971")
 	)
 	(segment
-		(start 91.5 103.8)
-		(end 94.5 103.8)
-		(width 0.85)
+		(start 97.45 93.55)
+		(end 97.45 97.55)
+		(width 0.2)
 		(layer "F.Cu")
-		(net "DOCK_5V")
-		(uuid "6f739479-9deb-4120-ae02-c6c0e47553b2")
-	)
-	(segment
-		(start 86.5 94.45)
-		(end 86.5 98.8)
-		(width 0.85)
-		(layer "F.Cu")
-		(net "DOCK_5V")
-		(uuid "718c8ad9-7878-47a1-b970-b69c1721855e")
+		(net "DOCK_DP")
+		(uuid "f6e11d60-5848-4aa7-9054-7966113a28b3")
 	)
 	(segment
 		(start 86.5 98.8)
@@ -864,12 +840,36 @@
 		(width 0.85)
 		(layer "F.Cu")
 		(net "DOCK_5V")
-		(uuid "a97223eb-0f4c-4d79-8015-ad2a04a13f58")
+		(uuid "39b778fc-7977-4424-852b-f6e4ab7ca54a")
+	)
+	(segment
+		(start 86.5 94.45)
+		(end 86.5 98.8)
+		(width 0.85)
+		(layer "F.Cu")
+		(net "DOCK_5V")
+		(uuid "462d8be9-288c-4350-9087-809e6ae8fbae")
+	)
+	(segment
+		(start 91.5 103.8)
+		(end 94.5 103.8)
+		(width 0.85)
+		(layer "F.Cu")
+		(net "DOCK_5V")
+		(uuid "99e71503-6e17-40e0-9d1c-2d939bef6015")
+	)
+	(segment
+		(start 94.5 103.8)
+		(end 97.6 106.9)
+		(width 0.85)
+		(layer "F.Cu")
+		(net "DOCK_5V")
+		(uuid "ef55e9e9-e0ab-410e-ae01-fde19c707caa")
 	)
 	(zone
 		(net "GND")
 		(layer "In1.Cu")
-		(uuid "78587a68-3f30-43e6-aa0e-f0c46dd10b92")
+		(uuid "064ebd82-071a-479d-899a-c30ef13408cb")
 		(hatch edge 0.5)
 		(connect_pads
 			(clearance 0.2)

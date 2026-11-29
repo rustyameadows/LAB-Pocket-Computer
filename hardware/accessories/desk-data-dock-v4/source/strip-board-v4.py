@@ -13,6 +13,8 @@ for r in rows:
     n=k.NETINFO_ITEM(b,r['net']);b.Add(n);nets[r['net']]=n
 def footprint(name,ref,val,x,y,ns):
     f=k.FootprintLoad(str(lib),name);f.SetFPID(k.LIB_ID('LAB-Dock-v4',name));f.SetReference(ref);f.SetValue(val)
+    if ref.startswith('J'):
+        f.GetField('Datasheet').SetText('${KIPRJMOD}/../../desk-charge-dock-v1/references/Harwin-S1791-42R-drawing-v1.pdf')
     f.SetPosition(pos(x,y));f.Reference().SetVisible(False);f.Value().SetVisible(False);b.Add(f)
     for pad in f.Pads():pad.SetNet(nets[ns[pad.GetNumber()]])
     return f

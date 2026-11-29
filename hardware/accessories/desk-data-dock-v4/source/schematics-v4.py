@@ -26,6 +26,18 @@ def effect(size=1, just='', hidden=False):
     return f'(effects (font (size {size} {size})) '+(f'(justify {just}) ' if just else '')+('(hide yes)' if hidden else '')+')'
 def prop(k,v,x,y,hidden=False):
     return f'(property {q(k)} {q(v)} (at {x:.3f} {y:.3f} 0) {effect(1,hidden=hidden)})'
+# Parallel supply pads have one driver designation per physical output.
+roles={
+    'USB4110':{'A4':'power_out','A1':'power_out'},
+    'CCsink':{'3':'input','4':'input','6':'open_collector','7':'open_collector','8':'open_collector','9':'open_collector','10':'power_in','11':'input','12':'power_in'},
+    'Limiter':{'1':'power_in','2':'open_collector','3':'input','4':'power_in','7':'power_out'},
+    'PowerMux':{'1':'power_in','2':'power_out','3':'power_in','4':'input','5':'input','6':'passive','8':'open_collector'},
+    'LDO':{'1':'power_in','2':'power_in','3':'input','5':'power_out'},
+    'Inverter':{'2':'input','3':'power_in','4':'output','5':'power_in'},
+    'USBswitch':{'5':'power_in','6':'input','9':'input','10':'power_in'},
+    'ChgModeSwitch':{'2':'power_in','5':'power_in','6':'input'},
+    'NMOS':{'1':'input'},
+}
 def symbol(kind, pins):
     pairs = math.ceil(len(pins)/2)
     height = (pairs+1)*1.27
@@ -39,7 +51,8 @@ def symbol(kind, pins):
         x = -11.43 if left else 11.43
         y = height-2.54*(i%pairs+1)
         positions.append((x,y,left))
-        body.append(f'(pin passive line (at {x} {y:.3f} {0 if left else 180}) (length 2.54) (name {q(name)} {effect(.95)}) (number {q(number)} {effect(.85)}))')
+        role=roles.get(kind,{}).get(number,'passive')
+        body.append(f'(pin {role} line (at {x} {y:.3f} {0 if left else 180}) (length 2.54) (name {q(name)} {effect(.95)}) (number {q(number)} {effect(.85)}))')
     definition = '\n'.join(body)+'))'
     assert symbols.setdefault(kind,definition)==definition
     return definition,positions,height
@@ -60,7 +73,8 @@ class Sheet:
         self.parts[ref]=pins
         definition,positions,h=symbol(kind,pins)
         self.used[kind]=definition.replace(f'(symbol "{kind}"', f'(symbol "LABDock:{kind}"',1)
-        self.elements.append(f'(symbol (lib_id "LABDock:{kind}") (at {x:.3f} {y:.3f} 0) (unit 1) (in_bom yes) (on_board yes) (uuid {uid(self.name+ref)}) '+prop('Reference',ref,x,y-h-4)+prop('Value',value,x,y-h-2)+prop('Footprint',fp,x,y,True)+prop('Datasheet',doc,x,y,True)+f'(instances (project "{self.name}" (path "/{self.root}" (reference "{ref}") (unit 1)))))')
+        bom='no' if kind in ('Harness','Lands') else 'yes'
+        self.elements.append(f'(symbol (lib_id "LABDock:{kind}") (at {x:.3f} {y:.3f} 0) (unit 1) (in_bom {bom}) (on_board yes) (uuid {uid(self.name+ref)}) '+prop('Reference',ref,x,y-h-4)+prop('Value',value,x,y-h-2)+prop('Footprint',fp,x,y,True)+prop('Datasheet',doc,x,y,True)+f'(instances (project "{self.name}" (path "/{self.root}" (reference "{ref}") (unit 1)))))')
         for (number,_,net),(dx,dy,left) in zip(pins,positions):
             px,py=x+dx,y-dy
             key=self.name+ref+'/'+number
@@ -77,6 +91,9 @@ class Sheet:
     def save(self):
         text=f'(kicad_sch (version 20250114) (generator eeschema) (uuid {self.root}) (paper "A3") (title_block (title {q(self.title)}) (rev "V4 engineering prototype") (company "LAB Pocket Computer"))\n(lib_symbols '+'\n'.join(self.used.values())+')\n'+'\n'.join(self.elements)+')\n'
         (ecad/(self.name+'.kicad_sch')).write_text(text)
+        project=ecad/(self.name+'.kicad_pro')
+        if not project.exists():
+            project.write_text(json.dumps({'meta':{'filename':project.name,'version':1}},indent=2)+'\n')
 
 def pins(spec):
     return [(str(i),name,net if net!='-' else None) for i,(name,net) in enumerate([t.split(':',1) for t in spec.split()],1)]
