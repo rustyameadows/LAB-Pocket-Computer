@@ -63,7 +63,11 @@ eco=re.sub(r'\(instances \(project "'+eco_name+r'" \(path "/[^"]+"',f'(instances
 
 s=(locked/(old+'.kicad_pro')).read_text().replace(old,new)
 (pocket/(new+'.kicad_pro')).write_text(s)
+# Keep symbol default document paths identical in the library and cached sheets.
+library='LAB-40-locked-parts-dock-v4.kicad_sym'
+(pocket/library).write_text((locked.parent/'libraries/LAB-r1.kicad_sym').read_text().replace('${KIPRJMOD}/../',locked_parent))
 for table,tag,typ,uri in [('fp-lib-table','LAB-Dock-v4','KiCad','../electrical/LAB-Dock-v4.pretty'),('sym-lib-table','LABDock','KiCad','../electrical/LABDock.kicad_sym')]:
     original=(locked/table).read_text().strip()
     original=original.replace('${KIPRJMOD}/../',locked_parent).replace('${KIPRJMOD}/S31_',locked_parent+'40/S31_').replace('${KIPRJMOD}/Shell40-',locked_parent+'40/Shell40-')
+    original=original.replace(locked_parent+'libraries/LAB-r1.kicad_sym','${KIPRJMOD}/'+library)
     (pocket/table).write_text(original[:-1]+f' (lib (name "{tag}")(type "{typ}")(uri "${{KIPRJMOD}}/{uri}")(options "")(descr "")))\n')
