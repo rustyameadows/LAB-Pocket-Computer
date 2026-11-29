@@ -1,0 +1,1 @@
+20 key-to-pixel addresses, 2 wave modes, bottom-to-top rise, idle-off and 340 frame budgets passed.
