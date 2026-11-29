@@ -1,0 +1,2 @@
+cold inhibit: 11.77 to 16.27 C
+hot inhibit: 36.98 to 41.94 C

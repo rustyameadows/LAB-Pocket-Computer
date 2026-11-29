@@ -65,6 +65,8 @@ tbl.write_text(tbl.read_text().rstrip()[:-1]+' (lib (name "Shell40")(type "KiCad
 sh=out/(leaf+'.kicad_sch');sh.write_text(sh.read_text().replace('4 · S31 study R1','4 inch battery shell R1'))
 j=common['stock'](b,'J905',head,(110,166.25),True,-90)
 j.SetValue(defs[0]['mpn'])
+model=j.Models()[0]
+model.m_Filename='${KIPRJMOD}/../shell-r1.3dshapes/S2B-PH-SM4-envelope-r1.wrl'
 for p in j.Pads():
     if p.GetNumber() in ['1','2']:p.SetNet(b.FindNet('PACK_POS' if p.GetNumber()=='1' else 'GND'))
 for ref,px,n in [('W905',95.5,'PACK_TS'),('W906',92.2,'GND')]:

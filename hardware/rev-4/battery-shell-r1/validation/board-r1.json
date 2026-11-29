@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-11-28T18:18:20",
+    "date": "2026-11-28T18:24:14",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -3084,7 +3084,7 @@
                         "x": 92.2,
                         "y": 164.0
                     },
-                    "uuid": "4baff8b0-346c-4886-8bd6-844ea9ba7b09"
+                    "uuid": "2619739b-41e8-4198-a7e0-d8e383e8091d"
                 }
             ],
             "severity": "error",
@@ -4487,7 +4487,7 @@
                         "x": 92.2,
                         "y": 164.0
                     },
-                    "uuid": "4baff8b0-346c-4886-8bd6-844ea9ba7b09"
+                    "uuid": "2619739b-41e8-4198-a7e0-d8e383e8091d"
                 }
             ],
             "severity": "error",
@@ -4505,12 +4505,12 @@
                     "uuid": "ad6a7356-0928-42a0-9b19-8cd81fa0a84b"
                 },
                 {
-                    "description": "Track [GND] on In4.Cu, length 10.1823 mm",
+                    "description": "Track [GND] on In4.Cu, length 11.3844 mm",
                     "pos": {
-                        "x": 92.2,
-                        "y": 168.95
+                        "x": 107.45,
+                        "y": 168.1
                     },
-                    "uuid": "cef23649-4da7-4165-9d1c-a3b3cb525d0e"
+                    "uuid": "49da52a9-2725-4dc0-9f92-685b22cc4dc6"
                 }
             ],
             "severity": "error",
@@ -9358,12 +9358,12 @@
                     "uuid": "7e900ece-d465-41b8-b26d-fc116ff187b9"
                 },
                 {
-                    "description": "Track [3V3] on In3.Cu, length 23.4759 mm",
+                    "description": "Track [3V3] on In3.Cu, length 21.0000 mm",
                     "pos": {
-                        "x": 73.6,
-                        "y": 39.2
+                        "x": 90.2,
+                        "y": 55.8
                     },
-                    "uuid": "c5a50a81-8711-407a-b6b1-4336a31a62f3"
+                    "uuid": "a4422b27-a188-4b59-8bb8-1bdf0c2afa3a"
                 }
             ],
             "severity": "error",
@@ -9925,12 +9925,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Track [3V3] on In3.Cu, length 6.2000 mm",
+                    "description": "Track [3V3] on In3.Cu, length 14.7078 mm",
                     "pos": {
-                        "x": 111.2,
-                        "y": 49.6
+                        "x": 121.6,
+                        "y": 39.2
                     },
-                    "uuid": "ec908864-9eb0-40a9-9f54-59b075113efb"
+                    "uuid": "dcf4780e-aa55-4297-99b7-f9384969bb87"
                 },
                 {
                     "description": "Pad 24 [3V3] of U4 on F.Cu",
@@ -10007,7 +10007,7 @@
                         "x": 111.2,
                         "y": 55.8
                     },
-                    "uuid": "279716f4-b21f-4e9c-accf-1538ee9e96ca"
+                    "uuid": "b64f532f-4cb5-4c64-96af-1388f2eddd5d"
                 }
             ],
             "severity": "error",
@@ -10945,12 +10945,12 @@
                     "uuid": "b7fa7ec6-b830-47ee-825c-40cd519e1e72"
                 },
                 {
-                    "description": "Track [3V3] on B.Cu, length 0.7875 mm",
+                    "description": "Pad 5 [3V3] of U801 on B.Cu",
                     "pos": {
-                        "x": 125.35,
+                        "x": 126.1375,
                         "y": 37.735
                     },
-                    "uuid": "0031218f-de10-474e-bdab-08575b67c95c"
+                    "uuid": "311e0c3f-45e1-4d09-ac60-ebb3b2841255"
                 }
             ],
             "severity": "error",
@@ -11514,6 +11514,29 @@
             "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
             "items": [
                 {
+                    "description": "Pad 1 [<no net>] of H42 on F.Cu",
+                    "pos": {
+                        "x": 135.525,
+                        "y": 36.5
+                    },
+                    "uuid": "85884ac1-5ed8-4945-8f4e-a8fcb2c8a330"
+                },
+                {
+                    "description": "NPTH pad of H42",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 36.5
+                    },
+                    "uuid": "869d5cd3-3a2c-4834-89c8-38c1b6c0f0e2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
                     "description": "Pad 1 [<no net>] of H43 on F.Cu",
                     "pos": {
                         "x": 71.025,
@@ -11551,29 +11574,6 @@
                         "y": 36.5
                     },
                     "uuid": "1562da87-a285-4045-a67a-ce8b2ebc349e"
-                }
-            ],
-            "severity": "error",
-            "type": "hole_clearance"
-        },
-        {
-            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
-            "items": [
-                {
-                    "description": "Pad 1 [<no net>] of H42 on F.Cu",
-                    "pos": {
-                        "x": 135.525,
-                        "y": 36.5
-                    },
-                    "uuid": "85884ac1-5ed8-4945-8f4e-a8fcb2c8a330"
-                },
-                {
-                    "description": "NPTH pad of H42",
-                    "pos": {
-                        "x": 134.0,
-                        "y": 36.5
-                    },
-                    "uuid": "869d5cd3-3a2c-4834-89c8-38c1b6c0f0e2"
                 }
             ],
             "severity": "error",
