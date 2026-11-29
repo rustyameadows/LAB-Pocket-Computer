@@ -1,0 +1,65 @@
+{
+  "release_pcb_sha256": "cfa95c6db9b2aeef78b5457fcf9fde07d5726ea127affe1afc3d952e51b26f05",
+  "pads_front": {
+    "+5 V": {
+      "candidate_center_x_mm": 125,
+      "native_y_min_max": [
+        184.75,
+        189.25
+      ],
+      "copper_hits": [
+        {
+          "net": "VBUS_OK_N",
+          "type": "track",
+          "uuid": "f7f4ddfe-0862-4bac-84ec-fd6315cb7125"
+        },
+        {
+          "net": "CC2",
+          "type": "track",
+          "uuid": "07d89e29-ad5c-43db-8bb0-b15307dfa460"
+        }
+      ],
+      "existing_pads": []
+    },
+    "GND": {
+      "candidate_center_x_mm": 77,
+      "native_y_min_max": [
+        184.75,
+        190.25
+      ],
+      "copper_hits": [],
+      "existing_pads": []
+    }
+  },
+  "antenna_box_xy_mm": [
+    61.0,
+    184.95,
+    68.05,
+    192.0
+  ],
+  "left_pad_to_RF_keepout_mm": 6.950000000000003,
+  "rear_strip_sweep_footprint_hits": {
+    "left": [],
+    "right": []
+  },
+  "charger_pins": {
+    "": "",
+    "1": "PACK_TS",
+    "2": "PACK_POS",
+    "3": "PACK_POS",
+    "4": "CHG_CE_N",
+    "5": "USB_HIGH_CURRENT",
+    "6": "GND",
+    "7": "VBUS_OK_N",
+    "8": "GND",
+    "9": "CHARGING_N",
+    "10": "VSYS",
+    "11": "VSYS",
+    "12": "ILIM_SET",
+    "13": "VBUS",
+    "14": "CHARGE_TIMER",
+    "15": "unconnected-(U11-ITERM-Pad15)",
+    "16": "CHG_ISET",
+    "17": "GND"
+  }
+}

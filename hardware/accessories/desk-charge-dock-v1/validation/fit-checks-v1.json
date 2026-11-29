@@ -1,0 +1,23 @@
+{
+  "dims_mm": [
+    94,
+    72
+  ],
+  "deck_top_mm": 8.27,
+  "board_bottom_world_z_mm": 16,
+  "lean_degrees": 12,
+  "solid_volume_cm3": 61.05,
+  "connected_solids": 1,
+  "swept_intersection_mm3": {
+    "PCB nominal (sharp corners, conservative)": 0.0,
+    "Jauch / Adafruit shell": 0.0,
+    "18 mm rear shell envelope": 0.0,
+    "left occupied SD slot": 0.0,
+    "right occupied SD slot": 0.0,
+    "native USB receptacle": 0.0
+  },
+  "reversed_SD_envelope_interference_mm3_by_lift_mm": {
+    "10": 80.331,
+    "14": 6.639
+  }
+}
