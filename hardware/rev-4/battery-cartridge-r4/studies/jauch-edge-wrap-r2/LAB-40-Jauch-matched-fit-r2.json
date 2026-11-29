@@ -1,0 +1,13 @@
+{
+  "width_mm": 70.825,
+  "length_mm": 104.072,
+  "peak_above_pcb_mm": 18.27,
+  "shell_overlap_mm3": 0.0,
+  "worst_lift_overlap_mm3": 0.0,
+  "max_cell_overlap_mm3": 0.0,
+  "pcb_face_difference_mm3": 0.000233,
+  "internal_difference_mm3": 0.000264,
+  "screw_seats_max_difference_mm3": 1.4e-05,
+  "unobstructed_camera_half_angle_deg": 35.892,
+  "v4_camera_reference_deg": 35.892
+}
