@@ -24,7 +24,7 @@ def radius_change(qx, qy, target, original):
     move = np.maximum(0, ray_to_old-target) * ease((length/ray_to_old - .21)/.79)
     return move, ux, uy
 
-def form(points, part):
+def sculpt(points, part):
     p = r2['deform'](points, 'matched', prior, part)
     x, y, z = points.T
     d, old_nx, old_ny = r2['boundary'](x,y)
@@ -66,6 +66,28 @@ def form(points, part):
         p[:,1] -= ny*amount*side
         p[:,2] -= amount*up
     return p
+
+def form(points, part):
+    result = sculpt(points, part)
+    if part != 'lid':
+        return result
+    x,y,z = points.T
+    weight = ease((np.abs(x)-16)/7) * ease((np.abs(y)-31)/8) * ease((z-10.75)/2.30)
+    select = weight > 1e-7
+    # Relax the change of direction at each crest. Filtering displacement
+    # leaves the donor surface and the protected screw and register depths intact.
+    source = points[select]
+    if not len(source):
+        return result
+    filtered = np.zeros_like(source)
+    tap = [(-2.8,1),(-1.4,4),(0,6),(1.4,4),(2.8,1)]
+    for dx,wx in tap:
+        for dy,wy in tap:
+            shifted = source + np.array((dx,dy,0))
+            filtered += wx*wy*(sculpt(shifted,part)-shifted)
+    blend = weight[select,None]
+    result[select] += blend*(source+filtered/256-result[select])
+    return result
 
 def load(path):
     mesh = trimesh.load_mesh(path,process=True)
