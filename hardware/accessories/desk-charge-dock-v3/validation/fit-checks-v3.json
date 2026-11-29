@@ -1,0 +1,46 @@
+{
+  "dims_mm": [
+    94,
+    72
+  ],
+  "deck_top_mm": 8.27,
+  "board_bottom_world_z_mm": 16,
+  "lean_degrees": 12,
+  "solid_volume_cm3": 68.76,
+  "connected_solids": 1,
+  "swept_intersection_mm3": {
+    "U16": 0.0,
+    "U15": 0.0,
+    "R36": 0.0,
+    "C20": 0.0,
+    "R41": 0.0,
+    "C46": 0.0,
+    "ANT401": 0.0,
+    "C43": 0.0,
+    "L405": 0.0,
+    "J4": 0.0,
+    "C45": 0.0,
+    "R25": 0.0,
+    "R40": 0.0,
+    "J3": 0.0,
+    "C44": 0.0,
+    "R38": 0.0,
+    "J1": 0.0,
+    "PCB nominal (sharp corners, conservative)": 0.0,
+    "Jauch / Adafruit shell": 0.0,
+    "18 mm rear shell envelope": 0.0,
+    "left occupied SD slot": 0.0,
+    "right occupied SD slot": 0.0,
+    "native USB receptacle": 0.0
+  },
+  "reversed_SD_envelope_interference_mm3_by_lift_mm": {
+    "10": 105.806,
+    "14": 6.639
+  },
+  "backstop_width_mm": 83.6,
+  "backstop_height_from_edge_mm": 7.8,
+  "old_rib_height_from_edge_mm": 11.33,
+  "clearance_to_shell_bottom_along_board_mm": 12.2,
+  "v3_nominal_bearing_area_mm2": 81.6,
+  "v1_nominal_bearing_area_mm2": 24.0
+}
