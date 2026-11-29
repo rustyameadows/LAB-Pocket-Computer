@@ -1,0 +1,9 @@
+LAB Pocket R9 / recessed starter insert / millimetres
+
+Choose one Hills or Dunes shell and print two copies of the starter insert.
+Standard = Jauch or Adafruit #328 R7 base. Slim = protected BatterySpace #1244 R7 base.
+Print the inserts on their flat adhesive face, using 0.12 mm layers for a thickness trial.
+Use the shell seam on the bed and preview internal support as with R7.
+Dry-fit the inserts before gluing. Use thin adhesive on the two ends of the floor.
+Mount screws now seat 1 mm lower. Use M1.6 x 9 mm (standard) or M1.6 x 7 mm (slim), 90-degree flat head.
+The two underside closure screws remain M2 x 6 mm.
