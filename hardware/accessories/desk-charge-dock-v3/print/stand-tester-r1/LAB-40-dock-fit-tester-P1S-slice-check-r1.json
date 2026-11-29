@@ -1,0 +1,22 @@
+{
+  "input_stl_sha256": "143f1165e137fcc66fac7a7684143a45fa57dd5aa32dc68876a09d791c698ab9",
+  "object_count": 1,
+  "centered_flat_on_bed": true,
+  "dimensions_mm": [
+    94,
+    72,
+    28.71
+  ],
+  "printer": "Bambu Lab P1S, 0.4 mm",
+  "material": "Generic PLA",
+  "bed": "Textured PEI Plate",
+  "layer_mm": 0.16,
+  "walls": 3,
+  "infill": "15% gyroid",
+  "supports": false,
+  "layers": 179,
+  "estimated_total_seconds": 5258,
+  "estimated_filament_g": 41.66,
+  "slicer_warnings": [],
+  "gcode_checksum_verified": true
+}
