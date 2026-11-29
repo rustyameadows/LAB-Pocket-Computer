@@ -1,0 +1,91 @@
+{
+  "pocket_mm": [
+    6.0,
+    3.0,
+    0.48
+  ],
+  "insert_mm": [
+    5.8,
+    2.8,
+    1.04
+  ],
+  "per_side_fit_mm": 0.1,
+  "modeled_adhesive_mm": 0.04,
+  "nominal_head_below_floor_mm": 0.52,
+  "mounts_xy_mm": [
+    [
+      0,
+      44.2
+    ],
+    [
+      0,
+      -45.4
+    ]
+  ],
+  "variants": {
+    "standard-hills": {
+      "source_sha256": "1fc147983edf55fa48bbb673cc57349444950d4c1292c849e75722f8f6a5044b",
+      "volume_added_mm3": 2e-06,
+      "removal_outside_cutters_mm3": 1.3e-05,
+      "bounding_box_change_mm": 0.0,
+      "insert_shell_overlap_mm3": 0.0,
+      "rounded_foot_rise_above_local_surface_mm": [
+        0.6,
+        0.6
+      ],
+      "min_sampled_floor_web_mm": 0.71,
+      "supported_insert_area_mm2": 6.47,
+      "mounting_screw_length_mm": 9,
+      "nominal_thread_engagement_mm": 1.2,
+      "nominal_blind_tip_margin_mm": 0.3
+    },
+    "standard-dunes": {
+      "source_sha256": "97ca81c9e2a33f7286bef80fb6f10050078d42b3c7edba0564d4a3c54fac49de",
+      "volume_added_mm3": 4e-06,
+      "removal_outside_cutters_mm3": 1.3e-05,
+      "bounding_box_change_mm": 0.0,
+      "insert_shell_overlap_mm3": 0.0,
+      "rounded_foot_rise_above_local_surface_mm": [
+        0.6,
+        0.6
+      ],
+      "min_sampled_floor_web_mm": 0.71,
+      "supported_insert_area_mm2": 6.47,
+      "mounting_screw_length_mm": 9,
+      "nominal_thread_engagement_mm": 1.2,
+      "nominal_blind_tip_margin_mm": 0.3
+    },
+    "slim-hills": {
+      "source_sha256": "2bf1323b2fc756808635627e1bbe91e74811ca3bcfea9b57ff3880664627dad6",
+      "volume_added_mm3": 0.0,
+      "removal_outside_cutters_mm3": 8e-06,
+      "bounding_box_change_mm": 0.0,
+      "insert_shell_overlap_mm3": 0.0,
+      "rounded_foot_rise_above_local_surface_mm": [
+        0.6,
+        0.6
+      ],
+      "min_sampled_floor_web_mm": 0.71,
+      "supported_insert_area_mm2": 6.47,
+      "mounting_screw_length_mm": 7,
+      "nominal_thread_engagement_mm": 0.95,
+      "nominal_blind_tip_margin_mm": 0.55
+    },
+    "slim-dunes": {
+      "source_sha256": "fc4f74e4a2a1de67dca779c5172165fde9d3fa29b6519585e1f0893efa8a0f38",
+      "volume_added_mm3": 2e-06,
+      "removal_outside_cutters_mm3": 8e-06,
+      "bounding_box_change_mm": 0.0,
+      "insert_shell_overlap_mm3": 0.0,
+      "rounded_foot_rise_above_local_surface_mm": [
+        0.6,
+        0.6
+      ],
+      "min_sampled_floor_web_mm": 0.71,
+      "supported_insert_area_mm2": 6.47,
+      "mounting_screw_length_mm": 7,
+      "nominal_thread_engagement_mm": 0.95,
+      "nominal_blind_tip_margin_mm": 0.55
+    }
+  }
+}
