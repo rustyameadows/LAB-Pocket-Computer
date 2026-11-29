@@ -1,0 +1,16 @@
+{
+  "size_xyz_mm": [
+    70.825,
+    104.072,
+    18.063
+  ],
+  "peak_above_pcb_mm": 18.113,
+  "bottom_plane_z_mm": 0.05,
+  "shell_overlap_mm3": 0.0,
+  "max_release_overlap_mm3": 0.0,
+  "pouch_dummy_overlap_mm3": 0.0,
+  "camera_half_angle_deg": 35.892,
+  "stock_camera_reference_deg": 35.892,
+  "screw_bores_and_seats_max_difference_mm3": 0.009832,
+  "central_bearing_and_terminal_zone_difference_mm3": 0.000252
+}
