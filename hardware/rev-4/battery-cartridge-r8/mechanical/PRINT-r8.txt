@@ -1,0 +1,11 @@
+LAB Pocket four-inch battery cartridge R8   /   units mm
+
+Print one shell and two copies of LAB-40-universal-pill-foot-r8.stl.
+Standard Hills or Dunes goes with R7 Jauch or Adafruit #328 bases.
+Slim Hills or Dunes goes with the R7 BatterySpace #1244 base.
+
+Set the shell seam on the bed, sculpted face up. Preview supports under the internal roof.
+Drop the insert to the bed on its broad glue side, small circular relief down.
+Print rigid inserts in a contrasting color for the shape test.
+Fit both mounting screws, then attach one insert over each screw.
+Two shallow wells receive adhesive at the ends. Keep the center and screw drive dry.

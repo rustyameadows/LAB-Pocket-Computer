@@ -1,0 +1,20 @@
+{
+  "jauch-hills": {
+    "max_shell_overlap_during_removal_mm3": 0.0
+  },
+  "jauch-dunes": {
+    "max_shell_overlap_during_removal_mm3": 0.0
+  },
+  "adafruit328-hills": {
+    "max_shell_overlap_during_removal_mm3": 0.0
+  },
+  "adafruit328-dunes": {
+    "max_shell_overlap_during_removal_mm3": 0.0
+  },
+  "batteryspace-hills": {
+    "max_shell_overlap_during_removal_mm3": 0.0
+  },
+  "batteryspace-dunes": {
+    "max_shell_overlap_during_removal_mm3": 0.0
+  }
+}
