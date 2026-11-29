@@ -1,5 +1,5 @@
 {
-  "electrical_nets": 382,
+  "electrical_nets": 383,
   "dangling_named_single_pin_nets": [],
   "intentional_one_pin_nets": {
     "ANT401": [
@@ -84,8 +84,12 @@
     ],
     "J905": [
       [
-        "MP",
-        "Hold-down_MP"
+        "MP1",
+        "Hold-down_1_MP1"
+      ],
+      [
+        "MP2",
+        "Hold-down_2_MP2"
       ]
     ],
     "LED32": [
