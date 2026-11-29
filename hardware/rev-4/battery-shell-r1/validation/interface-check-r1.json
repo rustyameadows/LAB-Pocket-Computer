@@ -1,0 +1,33 @@
+{
+  "reference_url": "https://github.com/adafruit/Adafruit-Feather-RP2040-PCB/blob/main/Adafruit%20Feather%20RP2040.brd",
+  "reference_sha256": "8ed4623de172bab6f33e27ac1675b28ac32fe68f8a6caf89c444167db343dda2",
+  "physical_pad_match": {
+    "1": "VBAT",
+    "2": "GND"
+  },
+  "charger_copper_verified": {
+    "PACK_POS": [
+      "J905.1",
+      "U11.2",
+      "U11.3",
+      "C20.1"
+    ],
+    "GND": [
+      "J905.2",
+      "W906.1",
+      "U11.17",
+      "R26.2",
+      "C20.2"
+    ],
+    "PACK_TS": [
+      "W905.1",
+      "U11.1"
+    ],
+    "CHG_ISET": [
+      "R26.1",
+      "U11.16"
+    ]
+  },
+  "unconnected_whole_board": 499,
+  "inherited_carrier_errors": 3
+}

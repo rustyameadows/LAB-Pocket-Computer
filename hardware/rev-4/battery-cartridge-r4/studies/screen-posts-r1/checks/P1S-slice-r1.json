@@ -1,0 +1,124 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 229.0703125,
+    "plate_index": 1,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 332.572021484375,
+                "Bridge": 6.528055191040039,
+                "Brim": 80.76595306396484,
+                "Custom": 364.5535583496094,
+                "Flush": 29.0,
+                "Gap infill": 71.74837493896484,
+                "Inner wall": 467.2573547363281,
+                "Internal solid infill": 935.3921508789063,
+                "Outer wall": 805.371826171875,
+                "Overhang wall": 0.03225193917751312,
+                "Sparse infill": 6.839085578918457,
+                "Top surface": 372.330810546875,
+                "Travel": 674.4549560546875,
+                "Undefined": 658.6771850585938
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 18.51767349243164,
+                    "total_used_g": 18.51767349243164
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 3724.37744140625,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 163.76499938964844,
+                        "height": 5.089000225067139,
+                        "width": 80.0,
+                        "x": 125.16500091552734,
+                        "y": 46.11751174926758,
+                        "z": -2.5335693543127036e-09
+                    },
+                    "id": 5,
+                    "name": "LAB-40-pcb-front-posts-print-r1.stl",
+                    "triangle_count": 70682
+                },
+                {
+                    "bbox": {
+                        "depth": 76.48001098632813,
+                        "height": 2.9200000762939453,
+                        "width": 72.33000183105469,
+                        "x": 50.835018157958984,
+                        "y": 89.75999450683594,
+                        "z": 1.8530272871686293e-09
+                    },
+                    "id": 9,
+                    "name": "LAB-40-screen-carrier-print-r1.stl",
+                    "triangle_count": 6646
+                }
+            ],
+            "times": {
+                "conflict_check_time": 27,
+                "detect_overhangs_time": 10,
+                "export_gcode_time": 483,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 193,
+                "infill_generate_time": 105,
+                "infill_time": 495,
+                "ironing_time": 0,
+                "make_perimeters_time": 295,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 2,
+                "prepare_infill_time": 390,
+                "region_split_time": 0,
+                "skirt_brim_time": 11,
+                "slice_layers_time": 111,
+                "sliced_time": 1542,
+                "sliced_time_with_cache": 494,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 20,
+                "wall_time": 184,
+                "wipe_tower_time": 6
+            },
+            "total_predication": 4131.12255859375,
+            "triangle_count": 77328,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 12.0,
+    "times": {
+        "export_3mf_time": 286,
+        "export_slicedata_time": 0,
+        "export_time": 286,
+        "import_time": 94,
+        "load_slicedata_time": 0,
+        "prepare_time": 99
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 3
+}

@@ -1,0 +1,10 @@
+{
+  "posts": [
+    {"ref":"H41","xy":[84.5,36.5],"rail":[84.5,33.9],"recess_radius":1.84,"slot_half":0.0},
+    {"ref":"H42","xy":[134,36.5],"rail":[134,33.9],"recess_radius":1.84,"slot_half":0.18},
+    {"ref":"H43","xy":[69.5,98],"rail":[66.5,98],"recess_radius":2.00,"slot_half":0.0}
+  ],
+  "rest_feet": [[68,34,6.0,3.25],[136,88,2.2,4.0],[68,106,3,4]],
+  "pcb_front":1.60, "post_top":3.60, "carrier_top":4.60, "lcd_bottom":4.75,
+  "glass_top":6.21, "screw_top":4.44
+}
