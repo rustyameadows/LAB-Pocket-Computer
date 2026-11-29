@@ -1,0 +1,4 @@
+(version 1)
+(rule "TPS61163 center ball filled via to its four adjacent lands"
+ (condition "A.Type == 'Via' && A.NetName == 'LCD_BL_COMP' && B.Type == 'Pad' && B.memberOfFootprint('U601')")
+ (constraint clearance (min 0.125mm)))
