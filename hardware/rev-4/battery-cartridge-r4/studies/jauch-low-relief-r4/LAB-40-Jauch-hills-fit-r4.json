@@ -1,0 +1,51 @@
+{
+  "peak_above_pcb_mm": 15.464,
+  "relief_above_lid_plane_mm": 2.164,
+  "assembled_overlap_mm3": 0.000141,
+  "worst_lift_overlap_mm3": 0.0,
+  "pouch_overlap_mm3": 0.0,
+  "clear_camera_half_angle_deg": 35.895,
+  "stock_camera_reference_deg": 35.895,
+  "screws": [
+    {
+      "part": "lid",
+      "xy_mm": [
+        0,
+        44.2
+      ],
+      "screw_face_z_mm": 13.3,
+      "ring_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "part": "lid",
+      "xy_mm": [
+        0,
+        -45.4
+      ],
+      "screw_face_z_mm": 13.3,
+      "ring_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "part": "tray",
+      "xy_mm": [
+        -21,
+        44.4
+      ],
+      "screw_face_z_mm": 0.05,
+      "ring_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "part": "tray",
+      "xy_mm": [
+        22,
+        -44.4
+      ],
+      "screw_face_z_mm": 0.05,
+      "ring_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    }
+  ]
+}
