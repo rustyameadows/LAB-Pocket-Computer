@@ -6,7 +6,8 @@
 (symbol "Part_J905_1_1"
 (pin passive line (at -20.32 1.27 0) (length 2.54) (name "Protected +" (effects (font (size 0.85 0.85)))) (number "1" (effects (font (size 0.8 0.8)))))
 (pin passive line (at -20.32 -1.27 0) (length 2.54) (name "Return" (effects (font (size 0.85 0.85)))) (number "2" (effects (font (size 0.8 0.8)))))
-(pin passive line (at 20.32 1.27 180) (length 2.54) (name "Hold-down" (effects (font (size 0.85 0.85)))) (number "MP" (effects (font (size 0.8 0.8)))))))
+(pin passive line (at 20.32 1.27 180) (length 2.54) (name "Hold-down 1" (effects (font (size 0.85 0.85)))) (number "MP1" (effects (font (size 0.8 0.8)))))
+(pin passive line (at 20.32 -1.27 180) (length 2.54) (name "Hold-down 2" (effects (font (size 0.85 0.85)))) (number "MP2" (effects (font (size 0.8 0.8)))))))
 (symbol "Shell40:Part_W905" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "W" (at 0 7.54 0) (effects (font (size 1.1 1.1))))
 (property "Value" "Sensor lead land" (at 0 4.54 0) (effects (font (size 1.1 1.1))))
@@ -32,11 +33,12 @@
 (symbol "Part_H902_1_1"
 (pin passive line (at -20.32 0 0) (length 2.54) (name "Mechanical" (effects (font (size 0.85 0.85)))) (number "1" (effects (font (size 0.8 0.8))))))))
 (text "Wired battery service bay" (at 16 17 0) (effects (font (size 3.3 3.3)) (justify left)) (uuid 3bc85829-ac11-5db7-9e06-592e2eeb72bf))
-(symbol (lib_id "Shell40:Part_J905") (at 66.04 45.72 0) (unit 1) (in_bom yes) (on_board yes) (uuid f5bfb855-ec9a-568c-8f88-8111c49ad8d5) (property "Reference" "J905" (at 66.04 36.91 0) (effects (font (size 1.1 1.1))))(property "Value" "S2B-PH-SM4-TB(LF)(SN)" (at 66.04 39.11 0) (effects (font (size 1.1 1.1))))(property "Footprint" "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal" (at 66.04 45.72 0) (effects (font (size 1.1 1.1)) (hide yes)))(property "Datasheet" "${KIPRJMOD}/../references/JST-PH-series-r1.pdf" (at 66.04 45.72 0) (effects (font (size 1.1 1.1)) (hide yes)))(property "MPN" "S2B-PH-SM4-TB(LF)(SN)" (at 66.04 45.72 0) (effects (font (size 1.1 1.1)) (hide yes))) (instances (project "LAB-40-locked-r1" (path "/b147579f-4c35-5a31-b531-cca78c50f708/d8569bb1-45ee-5f19-8ed7-3e3d5bd6d67a" (reference "J905") (unit 1)))))
+(symbol (lib_id "Shell40:Part_J905") (at 66.04 45.72 0) (unit 1) (in_bom yes) (on_board yes) (uuid f5bfb855-ec9a-568c-8f88-8111c49ad8d5) (property "Reference" "J905" (at 66.04 36.91 0) (effects (font (size 1.1 1.1))))(property "Value" "S2B-PH-SM4-TB(LF)(SN)" (at 66.04 39.11 0) (effects (font (size 1.1 1.1))))(property "Footprint" "LAB-Locked:JST-PH-S2B-rear-independent-hold-downs" (at 66.04 45.72 0) (effects (font (size 1.1 1.1)) (hide yes)))(property "Datasheet" "${KIPRJMOD}/../references/JST-PH-series-r1.pdf" (at 66.04 45.72 0) (effects (font (size 1.1 1.1)) (hide yes)))(property "MPN" "S2B-PH-SM4-TB(LF)(SN)" (at 66.04 45.72 0) (effects (font (size 1.1 1.1)) (hide yes))) (instances (project "LAB-40-locked-r1" (path "/b147579f-4c35-5a31-b531-cca78c50f708/d8569bb1-45ee-5f19-8ed7-3e3d5bd6d67a" (reference "J905") (unit 1)))))
 (wire (pts (xy 45.72 44.45) (xy 40.64 44.45)) (stroke (width 0) (type default)) (uuid 63ba72d1-3689-5017-a371-8dcb944ac10d))
 (global_label "PACK_POS" (shape bidirectional) (at 40.64 44.45 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid 00fd1d81-0f80-5a99-bc00-ef6d61daf4c8))
 (wire (pts (xy 45.72 46.99) (xy 40.64 46.99)) (stroke (width 0) (type default)) (uuid ef72e8c4-eed0-5c27-bc6d-6d05601f9ef1))
 (global_label "GND" (shape bidirectional) (at 40.64 46.99 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid 9ab9f8e2-0eac-5fba-b95c-ba657460a896))
+(no_connect (at 86.36 46.99) (uuid edf5b833-526d-4a48-81f2-f963e08d0175))
 (no_connect (at 86.36 44.45) (uuid c285eb3b-0dd1-528c-b2b0-ac0ee66153e0))
 (symbol (lib_id "Shell40:Part_W905") (at 195.58 44.45 0) (unit 1) (in_bom yes) (on_board yes) (uuid 2f920b90-3dab-5fa1-9e7c-477933c45371) (property "Reference" "W905" (at 195.58 36.91 0) (effects (font (size 1.1 1.1))))(property "Value" "Sensor lead land" (at 195.58 39.11 0) (effects (font (size 1.1 1.1))))(property "Footprint" "LAB-Battery:Sensor-land" (at 195.58 44.45 0) (effects (font (size 1.1 1.1)) (hide yes)))(property "Datasheet" "${KIPRJMOD}/../references/Semitec-JT-v2.pdf" (at 195.58 44.45 0) (effects (font (size 1.1 1.1)) (hide yes)))(property "MPN" "Sensor lead land" (at 195.58 44.45 0) (effects (font (size 1.1 1.1)) (hide yes))) (instances (project "LAB-40-locked-r1" (path "/b147579f-4c35-5a31-b531-cca78c50f708/d8569bb1-45ee-5f19-8ed7-3e3d5bd6d67a" (reference "W905") (unit 1)))))
 (wire (pts (xy 175.26 44.45) (xy 170.18 44.45)) (stroke (width 0) (type default)) (uuid 85f904b2-8c61-500d-a79d-ef466aed9261))
