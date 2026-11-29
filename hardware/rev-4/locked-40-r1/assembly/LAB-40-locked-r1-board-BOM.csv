@@ -1,0 +1,105 @@
+Assembly,Manufacturer part number,Value,LCSC ID,Catalog ID source,Footprint,Quantity,References
+Board assembly,0402DC-2N0XJRW,2n / 35mOhm,,,L_0402_1005Metric,1,L401
+Board assembly,0603WAF6342T5E,63.4k,C23093,Footprint,R_0603_1608Metric,1,R601
+Board assembly,2450AT18A0100001E,2450AT18A0100001E,,,Johanson-2450AT18A0100001E,1,ANT401
+Board assembly,2N7002-7-F,2N7002,C85049,Footprint,SOT-23,1,Q501
+Board assembly,2N7002-7-F,2N7002-7-F,C85049,Exact MPN in archived R3A catalog audit,SOT-23,1,Q1
+Board assembly,97730256330R,97730256330R,,,Mounting_Wuerth_WA-SMSI-M1.6_H2.5mm_ThreadDepth1.5mm_NoNPTH_97730256330,2,"H901, H902"
+Board assembly,9774020633R,9774020633R,,,Wurth-9774020633R-NPTH-clearance,3,"H41, H42, H43"
+Board assembly,ABM8-272-T3,ABM8-272-T3,C20625731,Exact MPN in archived R3A catalog audit,Crystal_SMD_3225-4Pin_3.2x2.5mm,1,Y2
+Board assembly,ABM8-40.000MHZ-10-1-U-T,"40MHz, CL 10pF",C1986574,Exact MPN in archived R3A catalog audit,Crystal_SMD_3225-4Pin_3.2x2.5mm,1,Y1
+Board assembly,AFC01-S24FCC-00,Seeed 114993115 AF flex,C262276,Footprint,JUSHUO_AFC01-S24FCC-00,1,J501
+Board assembly,AOTA-B201610S3R3-101-T,3.3uH,C42411119,Exact MPN in archived R3A catalog audit,Abracon-AOTA-B201610-R3,1,L4
+Board assembly,APS6404L-3SQR-SN,APS6404L-3SQR-SN,C5333729,Exact MPN in archived R3A catalog audit,SOIC-8_3.9x4.9mm_P1.27mm,1,U22
+Hand-fit after reflow,AS01808AO-SC18-WP-R,PUI 8R / 1 W,,,PUI-AS01808AO-spring-v7,2,"LS1, LS2"
+Board assembly,"BAS316,115",BAS316,C109218,Exact MPN in archived R3A catalog audit,D_SOD-323,20,"D1, D10, D11, D12, D13, D14, D15, D16, D18, D19, D2, D20, D21, D3, D4, D5, D6, D7, D8, D9"
+Board assembly,BLM18PG121SN1D,120R at 100 MHz,C14709,Footprint,L_0603_1608Metric,2,"FB501, FB502"
+Board assembly,BMI270,BMI270,C2836813,Exact MPN in archived R3A catalog audit,Bosch_LGA-14_3x2.5mm_P0.5mm,1,U6
+Board assembly,BQ24074RGTR,BQ24074RGTR,C54313,Exact MPN in archived R3A catalog audit,VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm,1,U11
+Board assembly,C0402C104K8RACTU,100n,C2649529,Exact MPN in archived R3A catalog audit,C_0402_1005Metric,43,"C111, C114, C115, C116, C117, C118, C119, C120, C121, C122, C123, C124, C125, C126, C127, C149, C150, C151, C152, C153, C159, C160, C161, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C40"
+Board assembly,C0402C475M9PACTU,4.7u,,,C_0402_1005Metric,3,"C108, C109, C110"
+Board assembly,C0603C103K5RACTU,10n,C116378,Exact MPN in archived R3A catalog audit,C_0603_1608Metric,2,"C405, C407"
+Board assembly,C0603C104K5RACTU,100n,C127833,Exact MPN in archived R3A catalog audit,C_0603_1608Metric,31,"C1, C10, C11, C14, C17, C401, C402, C403, C404, C41, C410, C412, C413, C415, C417, C418, C42, C421, C425, C43, C46, C47, C5, C6, C7, C702, C704, C8, C801, C803, C9"
+Board assembly,C0603C104K5RACTU,100n,C127833,Footprint,C_0603_1608Metric,10,"C502, C503, C505, C507, C508, C509, C510, C511, C516, C517"
+Board assembly,C0603C105K8PACTU,1u,C696361,Exact MPN in archived R3A catalog audit,C_0603_1608Metric,16,"C145, C156, C157, C158, C18, C406, C408, C411, C414, C416, C420, C424, C44, C45, C802, C804"
+Board assembly,C0603C105K8PACTU,1u,C696361,Footprint,C_0603_1608Metric,2,"C501, C504"
+Board assembly,C0603C150J5GACTU,15p,,,C_0603_1608Metric,4,"C112, C113, C422, C423"
+Board assembly,C0603C474K3RACTU,470n,C22418879,Exact MPN in archived R3A catalog audit,C_0603_1608Metric,1,C13
+Board assembly,C0805C106K4PACTU,10u,C2167271,Exact MPN in archived R3A catalog audit,C_0805_2012Metric,22,"C162, C163, C164, C409, C419, C48, C49, C50, C51, C52, C53, C54, C55, C56, C57, C58, C59, C60, C61, C62, C63, C701"
+Board assembly,C0805C475K8PACTU,4.7u,C2167171,Exact MPN in archived R3A catalog audit,C_0805_2012Metric,6,"C146, C154, C155, C19, C20, C703"
+Board assembly,C1210C107M9PACTU,100u,,,C_1210_3225Metric,2,"C147, C148"
+Board assembly,CRCW02010000Z0ED,0 / RF tune,,,R_0201_0603Metric,1,R416
+Board assembly,CRCW06030000Z0EA,0,C844915,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,7,"R410, R411, R412, R413, R414, R415, R701"
+Board assembly,CRCW0603100KFKEA,100k,C844916,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,6,"R30, R33, R44, R47, R72, R73"
+Board assembly,CRCW0603100RFKEA,100R,C844917,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,5,"R14, R15, R16, R17, R20"
+Board assembly,CRCW060310K0FKEA,10k,C844918,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,19,"R1, R2, R22, R23, R24, R29, R3, R35, R37, R38, R39, R4, R401, R402, R403, R404, R406, R62, R71"
+Board assembly,CRCW060310K0FKEA,10k,C844918,Footprint,R_0603_1608Metric,5,"R501, R502, R505, R507, R510"
+Board assembly,CRCW0603169KFKEA,169k,,,R_0603_1608Metric,1,R32
+Board assembly,CRCW06031K00FKEA,1k,C844920,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,3,"R26, R63, R702"
+Board assembly,CRCW06031K50FKEA,1.5k,C844921,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,1,R27
+Board assembly,CRCW06031M00FKEA,1M,C844922,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,2,"R31, R70"
+Board assembly,CRCW06031M80FKEA,1.8M,C3151701,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,2,"R40, R41"
+Board assembly,CRCW060322R0FKEA,22R,C71618,Footprint,R_0603_1608Metric,2,"R508, R509"
+Board assembly,CRCW06032K20FKEA,2.2k,C844925,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,2,"R68, R74"
+Board assembly,CRCW060333R0FKEA,33R,C844927,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,1,R61
+Board assembly,CRCW060347K0FKEA,47k,C844929,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,11,"R10, R11, R12, R13, R25, R34, R6, R69, R7, R8, R9"
+Board assembly,CRCW0603499RFKEA,499,,,R_0603_1608Metric,1,R405
+Board assembly,CRCW06034K70FKEA,4.7k,C844931,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,4,"R18, R19, R45, R703"
+Board assembly,CRCW06034K70FKEA,4.7k,C844931,Footprint,R_0603_1608Metric,3,"R503, R504, R506"
+Board assembly,CRCW060368K0FKEA,68k,C844803,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,1,R36
+Board assembly,CRCW0603732KFKEA,732k,C2079739,Exact MPN in archived R3A catalog audit,R_0603_1608Metric,1,R46
+Board assembly,DM3AT-SF-PEJM5,DM3AT • EXT,C114218,Exact MPN in archived R3A catalog audit,microSD_HC_Hirose_DM3AT-SF-PEJM5,1,J4
+Board assembly,DM3AT-SF-PEJM5,DM3AT • INT,C114218,Exact MPN in archived R3A catalog audit,microSD_HC_Hirose_DM3AT-SF-PEJM5,1,J3
+Board assembly,ESP32-S31NRV16,ESP32-S31NRV16,,,S31-QFN80,1,U1
+Board assembly,GRM0335C1H1R5BA01D,1.5p,,,C_0201_0603Metric,2,"C426, C427"
+Board assembly,GRM155R60J475ME47D,4.7u,C82453,Footprint,C_0402_1005Metric,5,"C506, C512, C513, C514, C515"
+Board assembly,GRM188R61E105KA12D,1 uF / 25 V,C77046,Footprint,C_0603_1608Metric,3,"C601, C602, C606"
+Board assembly,GRM188R71C334KA01D,330 nF / 16 V,C361106,Footprint,C_0603_1608Metric,1,C604
+Board assembly,GRM188R71H104KA93D,100 nF / 50 V,C77055,Footprint,C_0603_1608Metric,1,C605
+Board assembly,GRM31CR71H225KA88L,2.2 uF / 50 V,C77095,Footprint,C_1206_3216Metric,1,C603
+Board assembly,IM70D122V01XTMA1,IM70D122V01,C6061785,Exact MPN in archived R3A catalog audit,IM70D122,4,"MK1, MK2, MK3, MK4"
+Board assembly,JS102011SAQN,System power,C221660,Exact MPN in archived R3A catalog audit,CK-JS102011SAQN-legend-clearance,1,SW21
+Board assembly,L96-M33,L96-M33,C5197298,Footprint,Quectel_L96,1,U701
+Board assembly,LPS4018-472MRC,4.7 uH,C4153163,Footprint,L_Coilcraft_LPS4018,1,L601
+Board assembly,LQP03TN24NJ02D,24n,,,L_0201_0603Metric,1,L402
+Board assembly,LQP03TN2N7B02D,2.7n,,,L_0201_0603Metric,1,L403
+Board assembly,LRC0402CS2N7GV001T,2.7n,,,L_0402_1005Metric,1,L404
+Board assembly,LRC0402CS3N9GV001T,3.9n,,,L_0402_1005Metric,1,L405
+Board assembly,MAX17048G+T10,MAX17048G+T10,C2682616,Exact MPN in archived R3A catalog audit,TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm,1,U13
+Board assembly,MBR0540T1G,MBR0540 / Schottky,C21353,Footprint,D_SOD-123,1,D601
+Board assembly,NAU88C22YG,NAU88C22YG,C914209,Exact MPN in archived R3A catalog audit,VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm,1,U31
+Board assembly,PAM8406DR,PAM8406DR,C86270,Exact MPN in archived R3A catalog audit,PAM8406-SO16-DS43342,1,U32
+Board assembly,PCA9555PWR,PCA9555PWR,C2864778,Exact MPN in archived R3A catalog audit,TSSOP-24_4.4x7.8mm_P0.65mm,2,"U4, U401"
+Board assembly,QSCF500Q1R0B1GV001T,1p,,,C_0402_1005Metric,1,C428
+Board assembly,RC0603FR-0710KL,10k,C98220,Footprint,R_0603_1608Metric,2,"R603, R604"
+Board assembly,RC0603FR-0710RL,10R,C109318,Footprint,R_0603_1608Metric,1,R602
+Board assembly,RC0603FR-0733RL,33R,C108661,Footprint,R_0603_1608Metric,1,R605
+Board assembly,RP2350B,RP2350B,C42415655,Exact MPN in archived R3A catalog audit,QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm,1,U2
+Board assembly,RT0603BRD0710K2L,10.2k,,,R_0603_1608Metric,1,R42
+Board assembly,RT0603BRD0730K9L,30.9k,,,R_0603_1608Metric,1,R43
+Board assembly,S2B-PH-SM4-TB(LF)(SN),S2B-PH-SM4-TB(LF)(SN),,,JST-PH-S2B-rear-independent-hold-downs,1,J905
+Board assembly,SJ-43515TS-SMT-TR,SJ-43515TS-SMT,C5353507,Exact MPN in archived R3A catalog audit,SJ-43515TS,1,J5
+Board assembly,SK6805-EC10-000,SK6805-EC10-000,C22394946,Exact MPN in archived R3A catalog audit,SK6805-EC10-v5,20,"LED13, LED14, LED15, LED16, LED17, LED18, LED19, LED20, LED21, LED22, LED23, LED24, LED25, LED26, LED27, LED28, LED29, LED30, LED31, LED32"
+Board assembly,SM10B-SRSS-TB(LF)(SN),SM10B-SRSS-TB(LF)(SN),C160409,Footprint,JST_SH_SM10B-SRSS-TB_1x10-1MP_P1.00mm_Horizontal,2,"J801, J802"
+Board assembly,SN74AHCT1G125DBVR,SN74AHCT1G125DBVR,C7484,Exact MPN in archived R3A catalog audit,SOT-23-5,1,U8
+Board assembly,SN74AXC8T245PWR,SN74AXC8T245PWR,C882718,Footprint,TSSOP-24_4.4x7.8mm_P0.65mm,2,"U503, U504"
+Board assembly,SN74LVC1G04DBVR,SN74LVC1G04DBVR,C7827,Exact MPN in archived R3A catalog audit,SOT-23-5,1,U15
+Board assembly,TCA9406DCUR,TCA9406DCUR,C840107,Footprint,VSSOP-8_2.3x2mm_P0.5mm,1,U505
+Board assembly,TL3301NF160QG,TL3301,,,TL3301-key-v5,20,"SW1, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW18, SW19, SW2, SW20, SW3, SW4, SW5, SW6, SW7, SW8, SW9"
+Board assembly,TLV75518PDBVR,TLV75518PDBVR,C2877863,Footprint,SOT-23-5,1,U501
+Board assembly,TLV75533PDBVR,TLV75533PDBVR,C404027,Exact MPN in archived R3A catalog audit,SOT-23-5,1,U16
+Board assembly,TLV75728PDBVR,TLV75728PDBVR,C2863639,Footprint,SOT-23-5,1,U502
+Board assembly,TPD2EUSB30DRTR,TPD2EUSB30DRTR,C97502,Exact MPN in archived R3A catalog audit,Texas_DRT-3,1,D22
+Board assembly,TPS2553DBVR,TPS2553DBVR,C55266,Footprint,SOT-23-6,2,"U801, U802"
+Board assembly,TPS3700DDCR,TPS3700DDCR,C33002,Exact MPN in archived R3A catalog audit,TSOT-23-6,1,U12
+Board assembly,TPS3839G33DBZR,TPS3839G33DBZR,C485802,Exact MPN in archived R3A catalog audit,SOT-23,1,U17
+Board assembly,TPS61023DRLR,TPS61023DRLR,C919459,Exact MPN in archived R3A catalog audit,SOT-563,1,U19
+Board assembly,TPS61163AYFFR,TPS61163A / dual WLED,C544314,Footprint,TI_YFF0009_TPS61163A,1,U601
+Board assembly,TPS63070RNMR,TPS63070RNMR,C109322,Exact MPN in archived R3A catalog audit,TPS63070-RNM-R3,1,U18
+Board assembly,TUSB320LAIRWBR,TUSB320LAIRWBR,C132554,Exact MPN in archived R3A catalog audit,Texas_X2QFN-12_1.6x1.6mm_P0.4mm,1,U14
+Board assembly,USB4110-GF-A,USB4110-GF-A,C5143397,Exact MPN in archived R3A catalog audit,USB4110-v5,1,J1
+Board assembly,W25Q128JVSIQ,W25Q128JVSIQ,C97521,Exact MPN in archived R3A catalog audit,SOIC-8_5.3x5.3mm_P1.27mm,2,"U10, U9"
+Board assembly,WS2812B-V6,WS2812B-V6,C52917433,Exact MPN in archived R3A catalog audit,WS2812B-V6,12,"LED1, LED10, LED11, LED12, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9"
+Board assembly,XAL4020-102MEC,1.0uH,C4555951,Exact MPN in archived R3A catalog audit,L_Coilcraft_XAL4020-XXX,1,L2
+Board assembly,XAL4020-152MEC,1.5uH,C18547833,Exact MPN in archived R3A catalog audit,L_Coilcraft_XAL4020-XXX,1,L1
+Board assembly,XF2M-4015-1A,XF2M-4015-1A / RGB FPC,C225713,Footprint,Omron_XF2M-4015-1A_1x40-1MP_P0.5mm_Horizontal,1,J601

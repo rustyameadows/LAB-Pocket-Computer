@@ -1,8 +1,13 @@
 """Move only service parts and front circuits hidden by the display; preserve the locked host."""
 from pathlib import Path
-import json, math, pcbnew as k
+import argparse, json, math, pcbnew as k
 k.SwigPyIterator.next=k.SwigPyIterator.__next__
-root=Path(__file__).resolve().parents[1]; destination=next((root/'40').glob('*.kicad_pcb'))
+root=Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser(description="Recreate the historical placement seed in a new, empty directory.")
+parser.add_argument('scratch_directory',type=Path)
+scratch=parser.parse_args().scratch_directory
+scratch.mkdir(parents=True,exist_ok=False)
+destination=scratch/'LAB-40-placement-seed.kicad_pcb'
 source=next((root.parent/'battery-shell-r1/electrical/40').glob('*.kicad_pcb'))
 board=k.LoadBoard(str(source)); footprints={f.GetReference():f for f in board.GetFootprints()}
 def point(x,y):return k.VECTOR2I(k.FromMM(x),k.FromMM(y))
@@ -77,4 +82,4 @@ for layer,name in ((k.In1_Cu,'Front signal return'),(k.In6_Cu,'Rear signal retur
  for x,y in [(60,27),(142,27),(142,193),(60,193)]:z.Outline().Append(point(x,y))
  board.Add(z)
 k.ZONE_FILLER(board).Fill(board.Zones());k.SaveBoard(str(destination),board)
-(root/'validation/placement-changes-r1.json').write_text(json.dumps(moves,indent=2)+'\n')
+(scratch/'placement-changes-r1.json').write_text(json.dumps(moves,indent=2)+'\n')

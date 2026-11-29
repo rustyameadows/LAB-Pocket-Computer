@@ -1,7 +1,11 @@
 """Provide 0.22 mm copper-to-NPTH clearance at the three front locating posts."""
 from pathlib import Path
 import math,re
-root=Path(__file__).resolve().parents[1];lib=root/'LAB-Locked.pretty';lib.mkdir(exist_ok=True)
+root=Path(__file__).resolve().parents[1]
+board_path=next((root/'40').glob('*.kicad_pcb'))
+if 'LAB-Locked:Wurth-9774020633R-NPTH-clearance' in board_path.read_text():
+    raise SystemExit('The front lands have already been updated.')
+lib=root/'LAB-Locked.pretty';lib.mkdir(exist_ok=True)
 original='Mounting_Wuerth_WA-SMSI-M1.6_H2mm_9774020633';name='Wurth-9774020633R-NPTH-clearance'
 def land(s):
     # ID 2.54/OD 4.24. Keep 2.10 mm NPTH; original annular area is preserved within 1%.
