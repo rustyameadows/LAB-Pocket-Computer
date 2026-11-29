@@ -1,0 +1,7 @@
+R10 / LAB Pocket four-inch battery shells and rounded pill feet / millimetres
+
+Print one shell and two copies of LAB-40-starter-insert-r10.stl. Each insert has a flat underside and a domed crown. Use a fine layer height such as 0.12 mm, flat side down. The shell prints seam down as in R7. Print the feet separately for a contrasting color.
+
+Standard Hills or Dunes = R7 Jauch or Adafruit #328 base, M1.6 x 9 mm mounting screws.
+Slim Hills or Dunes = R7 protected BatterySpace #1244 base, M1.6 x 7 mm mounting screws.
+Dry-fit the screws in the 3.00 mm openings and check the insert fit before applying adhesive to the two ends. The design allows a thin 0.04 mm bond line. Keep adhesive out of the screw drive.
