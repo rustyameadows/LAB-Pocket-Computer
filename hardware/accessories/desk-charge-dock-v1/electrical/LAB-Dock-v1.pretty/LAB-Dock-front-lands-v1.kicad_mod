@@ -1,0 +1,11 @@
+(footprint "LAB-Dock-front-lands-v1"
+  (version 20241229)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Proposed front dock contact pair. Origin on bottom outline at PCB center. Pin 1 GND, pin 2 DOCK_5V. No solder paste.")
+  (tags "LAB dock contact lands")
+  (attr smd exclude_from_pos_files exclude_from_bom)
+  (pad "1" smd roundrect (at -24 -4.5) (size 4 5.5) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.075))
+  (pad "2" smd roundrect (at 24 -5) (size 4 4.5) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.075))
+  (embedded_fonts no)
+)
