@@ -1,0 +1,142 @@
+{
+  "host_origin": [
+    101.0,
+    192.0
+  ],
+  "contacts": [
+    {
+      "pin": 1,
+      "key": "SW17",
+      "net": "GND",
+      "x": -13.5,
+      "h": 5.0,
+      "width": 5.9,
+      "height": 4.5,
+      "r": 0.25,
+      "tip": 5.35,
+      "first_contact_lift_mm": 2.6,
+      "existing_outer_layer_hits": [
+        {
+          "net": "GND",
+          "type": "via",
+          "uuid": "bca7e394-64d5-4db1-9d6a-736d36f8608a"
+        },
+        {
+          "net": "GND",
+          "type": "via",
+          "uuid": "c25ec5bd-b355-4510-b26a-b779aa4a6ff9"
+        }
+      ]
+    },
+    {
+      "pin": 2,
+      "key": "SW18",
+      "net": "DOCK_DM",
+      "x": -2.55,
+      "h": 4.125,
+      "width": 4.25,
+      "height": 2.75,
+      "r": 0.25,
+      "tip": 4.45,
+      "first_contact_lift_mm": 1.7,
+      "existing_outer_layer_hits": [
+        {
+          "net": "GND",
+          "type": "via",
+          "uuid": "38d805b0-53fc-4983-b8a5-9dec79600ce0"
+        },
+        {
+          "net": "GND",
+          "type": "via",
+          "uuid": "6c38c34c-2ace-43be-8142-3c32bef44e59"
+        },
+        {
+          "net": "VBUS_OK_N",
+          "type": "trace",
+          "uuid": "062bd969-ef33-42a6-955c-bea21c65d0d8"
+        }
+      ]
+    },
+    {
+      "pin": 3,
+      "key": "SW18",
+      "net": "DOCK_DP",
+      "x": 2.55,
+      "h": 4.125,
+      "width": 4.25,
+      "height": 2.75,
+      "r": 0.25,
+      "tip": 4.45,
+      "first_contact_lift_mm": 1.7,
+      "existing_outer_layer_hits": [
+        {
+          "net": "VBUS_OK_N",
+          "type": "trace",
+          "uuid": "062bd969-ef33-42a6-955c-bea21c65d0d8"
+        },
+        {
+          "net": "VBUS_OK_N",
+          "type": "trace",
+          "uuid": "f7f4ddfe-0862-4bac-84ec-fd6315cb7125"
+        }
+      ]
+    },
+    {
+      "pin": 4,
+      "key": "SW19",
+      "net": "DOCK_5V",
+      "x": 13.5,
+      "h": 5.0,
+      "width": 5.9,
+      "height": 4.5,
+      "r": 0.25,
+      "tip": 3.55,
+      "first_contact_lift_mm": 0.8,
+      "existing_outer_layer_hits": [
+        {
+          "net": "GND",
+          "type": "via",
+          "uuid": "5ad89f83-f6b3-48ed-a18e-87f4f59603e9"
+        },
+        {
+          "net": "GND",
+          "type": "via",
+          "uuid": "77a8ab2d-be8c-4b3e-b1d3-bade74ca50da"
+        },
+        {
+          "net": "GND",
+          "type": "via",
+          "uuid": "8b3713f0-e48d-4d13-878a-b2ab716c75d9"
+        },
+        {
+          "net": "VBUS_OK_N",
+          "type": "trace",
+          "uuid": "f7f4ddfe-0862-4bac-84ec-fd6315cb7125"
+        },
+        {
+          "net": "CC_3V3",
+          "type": "trace",
+          "uuid": "510e7728-9fdc-4d16-9d19-ba85e2734173"
+        },
+        {
+          "net": "CC_3V3",
+          "type": "trace",
+          "uuid": "6adf7a12-61d9-4593-b90a-eada5a1f16d9"
+        },
+        {
+          "net": "CC_3V3",
+          "type": "via",
+          "uuid": "6b9630b7-7ec9-47da-bc60-d185fa398192"
+        },
+        {
+          "net": "CC2",
+          "type": "trace",
+          "uuid": "07d89e29-ad5c-43db-8bb0-b15307dfa460"
+        }
+      ]
+    }
+  ],
+  "margin_after_lateral_budget_mm": 0.1,
+  "data_copper_gap_mm": 0.85,
+  "sequence_interval_nominal_mm": 0.9
+}

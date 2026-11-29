@@ -1,0 +1,5 @@
+(footprint "Harwin-S1791-42R-upright-v4" (version 20241229) (generator pcbnew) (layer "F.Cu") (descr "Recommended 3.00 x 7.50 mm land. Mount with CLOSED BEND toward top edge / decreasing Y.") (attr smd)
+ (fp_rect (start -1.6 -3.85) (end 1.6 3.85) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+ (fp_line (start -1.35 -3.95) (end 1.35 -3.95) (stroke (width 0.15) (type default)) (layer "F.SilkS"))
+ (pad "1" smd rect (at 0 0) (size 3 7.5) (layers "F.Cu" "F.Paste" "F.Mask"))
+)

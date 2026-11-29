@@ -1,0 +1,19 @@
+{
+  "body_extent_mm": [
+    94.0,
+    72.0,
+    28.707
+  ],
+  "removed_volume_mm3": 225.19,
+  "body_solids": 1,
+  "four_separate_fingers": true,
+  "strip_and_fingers_clear_plastic_in_nominal_seated_and_free_models": true,
+  "no_added_plastic_relative_to_v3": true,
+  "backstop_height_mm": 7.8,
+  "clearance_to_pack_mm": 12.2,
+  "contact_aperture_width_mm": 3.45,
+  "center_plastic_web_mm": 1.65,
+  "spring_free_height_mm": 4,
+  "spring_nominal_working_height_mm": 3,
+  "strip_thickness_mm": 1
+}
