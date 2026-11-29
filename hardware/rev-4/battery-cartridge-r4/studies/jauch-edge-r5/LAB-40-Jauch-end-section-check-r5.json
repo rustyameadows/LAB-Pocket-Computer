@@ -1,0 +1,22 @@
+{
+  "max_outward_return_mm": {
+    "hills": {
+      "r4": 0.006,
+      "r5": 0.0
+    },
+    "dunes": {
+      "r4": 0.006,
+      "r5": 0.0
+    }
+  },
+  "x_section_count": 97,
+  "z_samples_per_section": 139,
+  "x_range_mm": [
+    -24,
+    24
+  ],
+  "z_range_mm": [
+    10.52,
+    13.28
+  ]
+}
