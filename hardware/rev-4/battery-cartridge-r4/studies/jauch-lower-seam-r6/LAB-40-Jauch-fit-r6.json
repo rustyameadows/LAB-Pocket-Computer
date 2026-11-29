@@ -1,0 +1,30 @@
+{
+  "hills": {
+    "max_seat_error_mm": 0.0,
+    "seat_height_above_base_mm": 1.600001,
+    "peak_mm": 15.463886,
+    "sampled_crown_difference_vs_r5_mm": 0.018283,
+    "min_sampled_wall_at_former_joint_mm": 1.645232,
+    "max_static_and_lift_overlap_mm3": 0.0,
+    "max_lift_overlap_with_pouch_mm3": 0.0,
+    "pouch_overlap_mm3": 0.0,
+    "max_screw_seating_error_mm": 0.000885,
+    "register_clearance_min_mm": 0.25,
+    "register_clearance_max_mm": 0.25,
+    "contact_window_difference_mm2": 0.0
+  },
+  "dunes": {
+    "max_seat_error_mm": 0.0,
+    "seat_height_above_base_mm": 1.600001,
+    "peak_mm": 15.599999,
+    "sampled_crown_difference_vs_r5_mm": 0.040623,
+    "min_sampled_wall_at_former_joint_mm": 1.575099,
+    "max_static_and_lift_overlap_mm3": 0.0,
+    "max_lift_overlap_with_pouch_mm3": 0.0,
+    "pouch_overlap_mm3": 0.0,
+    "max_screw_seating_error_mm": 0.000885,
+    "register_clearance_min_mm": 0.25,
+    "register_clearance_max_mm": 0.25,
+    "contact_window_difference_mm2": 0.0
+  }
+}

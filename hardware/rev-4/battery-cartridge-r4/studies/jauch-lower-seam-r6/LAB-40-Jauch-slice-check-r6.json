@@ -1,0 +1,45 @@
+{
+  "objects": [
+    "Dunes bottom plate R6",
+    "Dunes shell R6",
+    "Hills bottom plate R6",
+    "Hills shell R6"
+  ],
+  "layers": 132,
+  "material": "Generic PLA",
+  "nozzle_mm": 0.4,
+  "layer_mm": 0.16,
+  "bed": "Textured PEI Plate",
+  "predicted_seconds": 13338,
+  "filament_grams": 101.46,
+  "warnings": [],
+  "minimum_first_layer_box_separation_mm": 5.37,
+  "first_layer_bounds_mm": {
+    "Hills shell R6": [
+      48.49555,
+      130.21710000000002,
+      117.46164,
+      233.78307
+    ],
+    "Hills bottom plate R6": [
+      48.457570000000004,
+      21.157690000000002,
+      117.54241,
+      124.84241000000002
+    ],
+    "Dunes shell R6": [
+      133.51690000000002,
+      130.21698,
+      202.48299000000003,
+      233.78296000000003
+    ],
+    "Dunes bottom plate R6": [
+      133.45758,
+      21.157690000000002,
+      202.54242000000002,
+      124.84241000000002
+    ]
+  },
+  "shells_have_support_interface": true,
+  "gcode_checksum_verified": true
+}
