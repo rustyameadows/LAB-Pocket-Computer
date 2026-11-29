@@ -1,0 +1,85 @@
+{
+  "units": "mm",
+  "foot_size": [
+    28.0,
+    5.0,
+    2.85
+  ],
+  "lateral_clearance_per_side": 0.18,
+  "dry_screw_relief": 0.32,
+  "adhesive_well_depth": 0.16,
+  "screw_centers_y": [
+    44.2,
+    -45.4
+  ],
+  "variants": {
+    "standard-hills": {
+      "input_sha256": "1fc147983edf55fa48bbb673cc57349444950d4c1292c849e75722f8f6a5044b",
+      "shell_sha256": "359d11410ddc4a750f0f3b5e3310843d3630496ef7bb4c633bbbd578a53d8960",
+      "depth_with_feet": 14.1,
+      "crown_to_desk_nominal": 0.686,
+      "delta_outside_pockets_mm3": 1e-05,
+      "pocket_floor_min_sampled_wall": 1.03,
+      "pocket_mouth_to_original_short_edge_in_plan": 0.83,
+      "minimum_top_rim_width": 0.47,
+      "screw_head_cover_clearance": 0.32,
+      "max_insert_or_extraction_overlap_mm3": 2e-06,
+      "screw_seat_change_mm3": 0.0,
+      "through_screw_bores": [
+        true,
+        true
+      ]
+    },
+    "standard-dunes": {
+      "input_sha256": "97ca81c9e2a33f7286bef80fb6f10050078d42b3c7edba0564d4a3c54fac49de",
+      "shell_sha256": "941ccf8c9ea05ad693aabdc761ffb25bdfc5e79fcdd5fe733d6778b9d8325be7",
+      "depth_with_feet": 14.1,
+      "crown_to_desk_nominal": 0.55,
+      "delta_outside_pockets_mm3": 3e-06,
+      "pocket_floor_min_sampled_wall": 1.03,
+      "pocket_mouth_to_original_short_edge_in_plan": 0.83,
+      "minimum_top_rim_width": 0.47,
+      "screw_head_cover_clearance": 0.32,
+      "max_insert_or_extraction_overlap_mm3": 3e-06,
+      "screw_seat_change_mm3": 0.0,
+      "through_screw_bores": [
+        true,
+        true
+      ]
+    },
+    "slim-hills": {
+      "input_sha256": "2bf1323b2fc756808635627e1bbe91e74811ca3bcfea9b57ff3880664627dad6",
+      "shell_sha256": "541259adfadf078c128b8fedd42b9f20c086ac2eef1b821ced4b3812de2cafbb",
+      "depth_with_feet": 12.35,
+      "crown_to_desk_nominal": 0.686,
+      "delta_outside_pockets_mm3": 1e-05,
+      "pocket_floor_min_sampled_wall": 1.03,
+      "pocket_mouth_to_original_short_edge_in_plan": 0.83,
+      "minimum_top_rim_width": 0.47,
+      "screw_head_cover_clearance": 0.32,
+      "max_insert_or_extraction_overlap_mm3": 2e-06,
+      "screw_seat_change_mm3": 0.0,
+      "through_screw_bores": [
+        true,
+        true
+      ]
+    },
+    "slim-dunes": {
+      "input_sha256": "fc4f74e4a2a1de67dca779c5172165fde9d3fa29b6519585e1f0893efa8a0f38",
+      "shell_sha256": "e7b8e22716b7233b73091b1f34b053e940059f61846c6977aadbd85ffb868d0f",
+      "depth_with_feet": 12.35,
+      "crown_to_desk_nominal": 0.55,
+      "delta_outside_pockets_mm3": 3e-06,
+      "pocket_floor_min_sampled_wall": 1.03,
+      "pocket_mouth_to_original_short_edge_in_plan": 0.83,
+      "minimum_top_rim_width": 0.47,
+      "screw_head_cover_clearance": 0.32,
+      "max_insert_or_extraction_overlap_mm3": 3e-06,
+      "screw_seat_change_mm3": 0.0,
+      "through_screw_bores": [
+        true,
+        true
+      ]
+    }
+  }
+}
