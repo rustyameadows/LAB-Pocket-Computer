@@ -1,0 +1,71 @@
+(footprint "Wire-2.15x1.23"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1291a1a2-bb0e-4666-9a58-d4db73c4d2fe")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Wire-2.15x1.23"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ee660b59-088a-4071-8d66-566d7bf401a6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "31c88465-85fa-4ee5-a678-0b7d0a7c95d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "210966e0-5884-472c-847a-405e75d2c7cb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "Wire-2.15x1.23"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "acaf28d7-427c-4985-8bc9-3dab56d5ae39")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 2.15 1.23)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.08)
+		(thermal_bridge_angle 45)
+		(uuid "a52a2853-6bf3-4c08-8eb7-c2de16b261b2")
+	)
+	(embedded_fonts no)
+)

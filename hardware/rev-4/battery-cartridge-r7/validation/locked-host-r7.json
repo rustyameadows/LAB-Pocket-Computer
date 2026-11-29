@@ -1,0 +1,62 @@
+{
+  "J915": {
+    "net": "PACK_SDA",
+    "rear_footprint_box_hits": [
+      "J905"
+    ],
+    "existing_trace_or_via_box_hits": []
+  },
+  "J901": {
+    "net": "PACK_POS",
+    "rear_footprint_box_hits": [
+      "J905"
+    ],
+    "existing_trace_or_via_box_hits": []
+  },
+  "J916": {
+    "net": "PACK_SCL",
+    "rear_footprint_box_hits": [
+      "W906"
+    ],
+    "existing_trace_or_via_box_hits": [
+      "GND",
+      "PACK_TS"
+    ]
+  },
+  "J904": {
+    "net": "PACK_RATE",
+    "rear_footprint_box_hits": [
+      "W905"
+    ],
+    "existing_trace_or_via_box_hits": [
+      "PACK_TS"
+    ]
+  },
+  "J903": {
+    "net": "GND",
+    "rear_footprint_box_hits": [],
+    "existing_trace_or_via_box_hits": [
+      "Net-(D19-A)"
+    ]
+  },
+  "J902": {
+    "net": "PACK_TS",
+    "rear_footprint_box_hits": [],
+    "existing_trace_or_via_box_hits": []
+  },
+  "data_host_pins": {
+    "3": "unconnected-(U2-GPIO6-Pad3)",
+    "4": "unconnected-(U2-GPIO7-Pad4)"
+  },
+  "mount_centers_mm": {
+    "H901": [
+      101.0,
+      78.8
+    ],
+    "H902": [
+      101.0,
+      168.4
+    ]
+  },
+  "source_board": "LAB-40-locked-r1.kicad_pcb"
+}

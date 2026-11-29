@@ -1,0 +1,26 @@
+{
+  "jauch": {
+    "pouch_hardware_intersection_mm3": 0.0,
+    "base_hardware_intersection_mm3": 0.0,
+    "screw_nominal_engagement_mm": 1.2,
+    "blind_tip_margin_mm": 0.3,
+    "hills_hardware_intersection_mm3": 0.0,
+    "dunes_hardware_intersection_mm3": 0.0
+  },
+  "adafruit328": {
+    "pouch_hardware_intersection_mm3": 0.0,
+    "base_hardware_intersection_mm3": 0.0,
+    "screw_nominal_engagement_mm": 1.2,
+    "blind_tip_margin_mm": 0.3,
+    "hills_hardware_intersection_mm3": 0.0,
+    "dunes_hardware_intersection_mm3": 0.0
+  },
+  "batteryspace": {
+    "pouch_hardware_intersection_mm3": 0.0,
+    "base_hardware_intersection_mm3": 0.0,
+    "screw_nominal_engagement_mm": 0.95,
+    "blind_tip_margin_mm": 0.55,
+    "hills_hardware_intersection_mm3": 0.0,
+    "dunes_hardware_intersection_mm3": 0.0
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "pack": "K5",
+    "host": "J915",
+    "net": "PACK_SDA",
+    "pack_x": -8,
+    "pack_y": -39.7,
+    "host_x": 109,
+    "host_y": 162.7,
+    "land_z": 1.5
+  },
+  {
+    "pack": "K1",
+    "host": "J901",
+    "net": "PACK_POS",
+    "pack_x": -4.8,
+    "pack_y": -39.7,
+    "host_x": 105.8,
+    "host_y": 162.7,
+    "land_z": 1.5
+  },
+  {
+    "pack": "K2",
+    "host": "J902",
+    "net": "PACK_TS",
+    "pack_x": -1.6,
+    "pack_y": -39.7,
+    "host_x": 102.6,
+    "host_y": 162.7,
+    "land_z": 1.5
+  },
+  {
+    "pack": "K3",
+    "host": "J903",
+    "net": "GND",
+    "pack_x": 1.6,
+    "pack_y": -39.7,
+    "host_x": 99.4,
+    "host_y": 162.7,
+    "land_z": 1.5
+  },
+  {
+    "pack": "K4",
+    "host": "J904",
+    "net": "PACK_RATE",
+    "pack_x": 4.8,
+    "pack_y": -39.7,
+    "host_x": 96.2,
+    "host_y": 162.7,
+    "land_z": 1.5
+  },
+  {
+    "pack": "K6",
+    "host": "J916",
+    "net": "PACK_SCL",
+    "pack_x": 8,
+    "pack_y": -39.7,
+    "host_x": 93,
+    "host_y": 162.7,
+    "land_z": 1.5
+  }
+]

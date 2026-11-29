@@ -1,0 +1,215 @@
+{
+  "jauch": {
+    "path_length_mm": {
+      "positive": 25.39,
+      "return": 25.13,
+      "NTC signal": 35.71,
+      "NTC return": 35.25,
+      "rate strap": 4.48
+    },
+    "max_wire_crossing_mm3": 0.000411,
+    "intersections_mm3": {
+      "NTC": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "positive solder joint": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "return solder joint": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "positive": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "return": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "NTC signal": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "NTC return": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "rate strap": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      }
+    }
+  },
+  "adafruit328": {
+    "path_length_mm": {
+      "positive factory": 97.21,
+      "positive": 11.53,
+      "return factory": 96.17,
+      "return": 57.48,
+      "NTC signal": 44.62,
+      "NTC return": 37.96,
+      "rate strap": 4.48
+    },
+    "max_wire_crossing_mm3": 0.000986,
+    "intersections_mm3": {
+      "NTC": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "JST-PH mated": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "positive solder joint": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "return solder joint": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "positive factory": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "positive": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "return factory": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "return": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "NTC signal": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "NTC return": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "rate strap": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      }
+    }
+  },
+  "batteryspace": {
+    "path_length_mm": {
+      "positive factory": 30.67,
+      "positive": 39.54,
+      "return factory": 30.7,
+      "return": 95.94,
+      "NTC signal": 16.53,
+      "NTC return": 77.4
+    },
+    "max_wire_crossing_mm3": 0.000308,
+    "intersections_mm3": {
+      "NTC": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "PicoBlade mated": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "positive solder joint": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "return solder joint": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "positive factory": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "positive": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "return factory": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "return": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "NTC signal": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      },
+      "NTC return": {
+        "cell": 0.0,
+        "base": 0.0,
+        "hills": 0.0,
+        "dunes": 0.0
+      }
+    }
+  }
+}

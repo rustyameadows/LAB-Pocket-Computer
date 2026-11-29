@@ -1,0 +1,98 @@
+{
+  "jauch-hills": {
+    "maximum_overlap_mm3": {
+      "pouch_base": 0.0,
+      "pcb_base": 0.0,
+      "pcb_pouch": 0.0,
+      "pouch_shell": 0.0,
+      "shell_base": 1e-06
+    },
+    "max_opening_intersection_mm3": 1e-06,
+    "card_slide_intersection_mm3": 0.0,
+    "crown_sample_max_rigid_translation_error_mm": 0.0,
+    "depth_mm": 13.414,
+    "seat_floor_mm": 0.96,
+    "sensor_clearance_mm": 0.5,
+    "external_seam_mm": 1.6
+  },
+  "jauch-dunes": {
+    "maximum_overlap_mm3": {
+      "pouch_base": 0.0,
+      "pcb_base": 0.0,
+      "pcb_pouch": 0.0,
+      "pouch_shell": 0.0,
+      "shell_base": 1e-06
+    },
+    "max_opening_intersection_mm3": 1e-06,
+    "card_slide_intersection_mm3": 0.0,
+    "crown_sample_max_rigid_translation_error_mm": 0.0,
+    "depth_mm": 13.55,
+    "seat_floor_mm": 0.96,
+    "sensor_clearance_mm": 0.5,
+    "external_seam_mm": 1.6
+  },
+  "adafruit328-hills": {
+    "maximum_overlap_mm3": {
+      "pouch_base": 0.0,
+      "pcb_base": 0.0,
+      "pcb_pouch": 0.0,
+      "pouch_shell": 0.0,
+      "shell_base": 0.0
+    },
+    "max_opening_intersection_mm3": 0.0,
+    "card_slide_intersection_mm3": 0.0,
+    "crown_sample_max_rigid_translation_error_mm": 0.0,
+    "depth_mm": 13.414,
+    "seat_floor_mm": 0.96,
+    "sensor_clearance_mm": 0.3,
+    "external_seam_mm": 1.6
+  },
+  "adafruit328-dunes": {
+    "maximum_overlap_mm3": {
+      "pouch_base": 0.0,
+      "pcb_base": 0.0,
+      "pcb_pouch": 0.0,
+      "pouch_shell": 0.0,
+      "shell_base": 0.0
+    },
+    "max_opening_intersection_mm3": 0.0,
+    "card_slide_intersection_mm3": 0.0,
+    "crown_sample_max_rigid_translation_error_mm": 0.0,
+    "depth_mm": 13.55,
+    "seat_floor_mm": 0.96,
+    "sensor_clearance_mm": 0.3,
+    "external_seam_mm": 1.6
+  },
+  "batteryspace-hills": {
+    "maximum_overlap_mm3": {
+      "pouch_base": 0.0,
+      "pcb_base": 0.0,
+      "pcb_pouch": 0.0,
+      "pouch_shell": 0.0,
+      "shell_base": 1e-06
+    },
+    "max_opening_intersection_mm3": 1e-06,
+    "card_slide_intersection_mm3": 0.0,
+    "crown_sample_max_rigid_translation_error_mm": 0.0,
+    "depth_mm": 11.664,
+    "seat_floor_mm": 2.8,
+    "sensor_clearance_mm": 0.31,
+    "external_seam_mm": 1.6
+  },
+  "batteryspace-dunes": {
+    "maximum_overlap_mm3": {
+      "pouch_base": 0.0,
+      "pcb_base": 0.0,
+      "pcb_pouch": 0.0,
+      "pouch_shell": 0.0,
+      "shell_base": 2e-06
+    },
+    "max_opening_intersection_mm3": 1e-06,
+    "card_slide_intersection_mm3": 0.0,
+    "crown_sample_max_rigid_translation_error_mm": 0.0,
+    "depth_mm": 11.8,
+    "seat_floor_mm": 2.8,
+    "sensor_clearance_mm": 0.31,
+    "external_seam_mm": 1.6
+  }
+}
