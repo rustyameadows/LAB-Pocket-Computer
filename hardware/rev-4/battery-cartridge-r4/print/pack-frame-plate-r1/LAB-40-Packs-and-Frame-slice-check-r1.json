@@ -1,0 +1,52 @@
+{
+  "objects": [
+    "4 inch sculpted display frame",
+    "Dunes lid",
+    "Dunes tray",
+    "Simpler R2 lid",
+    "Simpler R2 tray"
+  ],
+  "layers": 157,
+  "material": "Generic PLA",
+  "nozzle_mm": 0.4,
+  "layer_mm": 0.16,
+  "bed": "Textured PEI Plate",
+  "predicted_seconds": 16101,
+  "filament_grams": 114.96,
+  "warnings": [],
+  "minimum_first_layer_box_separation_mm": 5.99,
+  "first_layer_bounds_mm": {
+    "Simpler R2 lid": [
+      4.548660000000001,
+      142.02095,
+      76.87309,
+      243.97911000000002
+    ],
+    "Simpler R2 tray": [
+      6.136190000000001,
+      31.15771,
+      75.22102000000001,
+      134.84243
+    ],
+    "Dunes lid": [
+      82.86797,
+      142.02096,
+      154.54765,
+      243.97930000000002
+    ],
+    "Dunes tray": [
+      84.15752,
+      31.157590000000003,
+      153.24235000000002,
+      134.84232
+    ],
+    "4 inch sculpted display frame": [
+      160.70315000000002,
+      84.95831000000001,
+      251.39722000000003,
+      184.00614000000002
+    ]
+  },
+  "lids_have_support_interface": true,
+  "gcode_checksum_verified": true
+}
