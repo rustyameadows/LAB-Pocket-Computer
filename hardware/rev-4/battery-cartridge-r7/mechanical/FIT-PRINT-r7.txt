@@ -1,0 +1,15 @@
+LAB Pocket four-inch / R7 cartridge / unpowered fit parts / millimetres
+
+Choose one base, one matching shell and the corresponding inert gauge.
+
+Jauch 246524:  jauch-base + standard-hills or standard-dunes + jauch gauge
+Adafruit #328: adafruit328-base + standard-hills or standard-dunes + adafruit328 gauge
+BatterySpace protected #1244: batteryspace-base + slim-hills or slim-dunes + batteryspace gauge
+
+Import as separate objects at 100%. Place the flat board-facing base on the bed.
+The shell has its flat seam down and textured crown up. Inspect support under the interior roof
+and over the captive nut slots; clear support before test-fitting the fasteners.
+Put the gauge on its broad face. Slicer drop-to-bed is appropriate for the assembly-coordinate files.
+The model includes a 0.20 mm cell-adhesive allowance. Check the thin base with the inert gauge first.
+A terminal PCB, real springs and actual screws are separate physical parts. The separate terminal
+board CAD envelope is a dimensional reference, not an electrical PCB.
