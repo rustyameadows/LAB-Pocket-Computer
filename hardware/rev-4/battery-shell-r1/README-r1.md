@@ -1,0 +1,45 @@
+# 4-inch Pocket · screw-on battery shell R1
+
+The protected cell stays on the insulated back of the main PCB. Both versions use the same silk-screen-free smooth cover face, screw positions and side-entry power socket. The flat back, shallow chamfer and two flush screw heads follow the original plain cartridge. The small interior guides are specific to each cell. The starting board is the 4-inch screen-post revision.
+
+![Closed and open battery installations](review/LAB-40-shell-comparison-r1.jpg)
+
+## Fit and hardware
+
+| Dimension | Jauch 246524 (LP735977JH) | Adafruit 328 (PKCELL LP785060) |
+|---|---:|---:|
+| Typical capacity | 4,820 mAh | 2,500 mAh |
+| Dummy width × length × thickness | 59.5 × 78.5 × 7.9 mm | 50.5 × 62.5 × 8.1 mm |
+| Manufacturer basis | 7.3 mm at delivery, 7.9 mm after cycling | 8.1 mm maximum on supplied pack drawing |
+| PCB to outer face | 11.30 mm | 11.30 mm |
+| Bare maximum cell to inside roof | 1.80 mm | 1.60 mm |
+| Cover identification from underside | Two short guides at the upper edge | Four guides along the sides |
+
+The common footprint is 63.4 × 98.0 mm. The outside face is 2.0 mm lower than the prior V4 plain cartridge. The original 2.70 mm PCB-to-cell offset drops to 0.40 mm, including the board insulation and adhesive. The roof is 1.20 mm thick across the broad face. The 0.50 mm film sensor and its attachment use some of the roof clearance locally. The Adafruit drawing omits an aged-cell thickness. Check with the arriving pack and the supplier before treating the remaining free height as an adequate allowance for swelling under hand pressure. [Jauch drawing and handling notes](references/Jauch-246524-2025-r1.pdf) · [PKCELL outline, page 8](references/Adafruit-328-PKCell-r1.pdf) · [Adafruit assembly and lead-exit revision](https://www.adafruit.com/product/328)
+
+Use two **M1.6 × 10 mm, 90° countersunk, approximately Ø3.0 mm head** screws into the rear Würth 97730256330R blind posts. Each screw bears on a molded cover boss above the post. The nominal seat gives 1.25 mm engagement and 0.25 mm bottom clearance with the head 0.05 mm below the outer face. Measure the actual screw, seat and post together and check engagement before applying torque. The previous Jauch M1.6 × 12 screws would bottom out. The old printed board reproduces the screw positions for a dry fit and has obsolete terminal features. The new KiCad host is the electrical reference. [Post drawing](references/Wurth-97730256330R-v2.pdf) · [Screw standard](references/Aspen-DIN965-v3.pdf) · [Example M1.6 × 10 mm hardware](https://accu-components.com/us/phillips-countersunk-screws/65869-SIK-M1-6-10-A2)
+
+## How the power connection works
+
+**Adafruit** ships its protected #328 with a genuine, keyed two-pin JST-PH battery plug. Keep the original plug and the factory strain relief. The factory cable is 100 ± 5 mm and leaves sideways. Dress it in the end bay as shown. The modeled red and black centerlines are 100.6 and 101.4 mm. Adjust the free loop for the actual cable length. Adafruit recommends charging at 1.20 A or less. The cell drawing rates continuous discharge at 1.50 A. [Adafruit](https://www.adafruit.com/product/328) · [Pack specification](references/Adafruit-328-PKCell-r1.pdf)
+
+**Jauch** specifies two 70 ± 3 mm AWG20 protected output wires, red positive and black negative. Jauch lists an internal NTC but shows only two external conductors. Request a factory-terminated pack or a battery harness assembler approved by Jauch to supply the matching pigtail. The proposed harness uses PHR-2, two SPH-002T-P0.5S contacts and AWG24 at the plug. The existing AWG20 wire exceeds the PH crimp range. The CAD allocates two individually insulated, staggered transitions, each up to Ø2.1 × 8 mm. Along the modeled red/black paths the transitions center 22.3/57.2 mm from the cell exit and the overall paths measure 99.6/82.9 mm. Provide these envelopes to the assembler to verify joint insulation, jacket size, minimum bend radius and pull strength before ordering. The factory protection circuit and foil tabs stay intact. This is a proposed custom harness, with no qualified vendor sample in hand. [Jauch drawing](references/Jauch-246524-2025-r1.pdf) · [JST terminals and wire ranges](references/JST-PH-series-r1.pdf)
+
+On this board J905 is **JST S2B-PH-SM4-TB(LF)(SN)**. KiCad pad 1 accepts the red/positive wire and routes to the BQ24074 BAT pins. Pad 2 takes black/ground. The two metal hold-downs support the SMT socket. The polarity check used the physical mating direction and Adafruit's published board copper. Confirm actual pack polarity at the keyed plug before first power. The thin-film 10 kΩ SEMITEC 103JT-025 lies flat on the cell with its own insulated leads to W905 (TS) and W906 (ground). Prepare and insulate these joints before attaching the sensor to the pouch. The temperature sensor and its leads stay with the board during cell replacement. [Adafruit copper reference](https://github.com/adafruit/Adafruit-Feather-RP2040-PCB/blob/main/Adafruit%20Feather%20RP2040.brd) · [JST dimensional drawing](references/JST-PH-series-r1.pdf) · [Thermistor drawing](references/Semitec-JT-v2.pdf)
+
+![Lifted shell and plug close-up](review/LAB-40-socket-and-service-r1.jpg)
+
+## Installation and service
+
+1. Try the matching inert dummy and cover on the two existing mounting points. Check the head seats, reaches thread and stops on each post. The screws must transfer hand pressure into the posts while the broad roof clears the pouch.
+2. Prepare the smooth component-free bed with dielectric film and trial the cell retention strips on the insulated board. The design reserves 0.40 mm for the stack below the pouch and uses limited-area adhesive to retain the broad face independently of the lid. Select the retention area and removal process with the cell supplier. Check the finished bed for sharp edges, debris and projections. [3M 5413 film](references/3M-5413.pdf) · [3M 9495LE adhesive](references/3M-9495LE.pdf)
+3. With USB disconnected and power off, secure the protected cell, attach the temperature sensor with a removable insulating patch on the broad face, and dress the leads in the lower bay. Insert the power plug horizontally. The cable loop and the post remain clear of one another in both CAD positions. Install the cover and both screws.
+4. For service, disconnect USB and switch off. Remove the two screws and lift the empty cover. Hold the white plug body and withdraw it horizontally toward the left in the rear view. The battery stays electrically connected until unplugged. To replace the cell, also release the sensor patch and the cell retention strips with a supplier-approved method that avoids levering against the foil.
+
+## Electrical and mechanical checks
+
+- R26 = 1.00 kΩ sets the existing 4.2 V BQ24074 to around 0.89 A fast charge for either cell. At the upper programming-factor limit and 1% resistor tolerance the calculated maximum is 0.985 A. The input supply, system load and thermal regulation may reduce this. The Adafruit cell sets the shared 1.50 A sustained discharge ceiling for the entire device including LEDs. Power-budget and measure the worst display, radio, audio and LED loads. [Charger](references/BQ24074.pdf) · [Resistor](references/CRCW0603.pdf)
+- The existing TPS3700 window comparator monitors the same sensor and gates charger enable. Rechecking its two dividers against the 103JT R/T table gives cold inhibit at 11.77–16.27 °C and hot inhibit at 36.98–41.94 °C across the modeled component corners. This fits both cells' specified charging windows. Verify actual inhibit for hot, cold, open and short probe conditions with a battery simulator, plus sensor attachment and thermal lag, before charging a real pouch. [Calculated limits](validation/charge-window-r1.txt) · [Window comparator](electrical/datasheets/TPS3700.pdf)
+- KiCad schematic-to-copper and physical polarity checks pass for the battery branch. The inherited full-board state is 499 open connections and three front-carrier hole/land clearance errors. This board is a design reference pending full routing and hardware bring-up. [Interface checks](validation/interface-check-r1.json) · [PCB](electrical/40/LAB-40-battery-shell-r1.kicad_pcb) · [Schematic](electrical/40/LAB-40-battery-shell-r1.kicad_sch)
+- CAD checks cover the two cell envelopes, wire paths, sensor, power socket, Jauch transition insulation, screw shafts and 7 mm horizontal plug extraction past the cell and posts. The connector model is a dimensional envelope. Check pull access, cable dress, shell deflection, fit, adhesion and retention on physical parts. [Fit checks](validation/fit-r1.json)
+- The Bambu Studio project contains two covers, outer face down, and two solid cell dummies. The dummies represent complete maximum pack envelopes, with cables omitted. The four parts sliced on one P1S plate with a 0.4 mm nozzle, 0.16 mm layers and generic PLA. The slicer estimates 1 h 41 min and 55.8 g. [Editable plate](print/LAB-40-shells-and-cell-dummies-P1S-r1.3mf) · [Individual STL files](print) · [Slice report](validation/P1S-r1.json)
