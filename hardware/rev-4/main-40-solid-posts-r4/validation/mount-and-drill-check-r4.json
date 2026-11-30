@@ -1,0 +1,93 @@
+{
+  "components": 394,
+  "position_changes_vs_r3": 0,
+  "changed_pad_nets": 0,
+  "posts": {
+    "H41": {
+      "pcb_xy_mm": [
+        84.5,
+        36.5
+      ],
+      "side": "front",
+      "copper_land_diameter_mm": 4,
+      "paste_windows": 4,
+      "drills": 0
+    },
+    "H43": {
+      "pcb_xy_mm": [
+        69.5,
+        98.0
+      ],
+      "side": "front",
+      "copper_land_diameter_mm": 4,
+      "paste_windows": 4,
+      "drills": 0
+    },
+    "H42": {
+      "pcb_xy_mm": [
+        134.6,
+        36.5
+      ],
+      "side": "front",
+      "copper_land_diameter_mm": 4,
+      "paste_windows": 4,
+      "drills": 0
+    },
+    "H902": {
+      "pcb_xy_mm": [
+        101.0,
+        168.4
+      ],
+      "side": "rear",
+      "copper_land_diameter_mm": 4,
+      "paste_windows": 4,
+      "drills": 0
+    },
+    "H901": {
+      "pcb_xy_mm": [
+        101.0,
+        78.8
+      ],
+      "side": "rear",
+      "copper_land_diameter_mm": 4,
+      "paste_windows": 4,
+      "drills": 0
+    }
+  },
+  "excellon_removed_xy_dia_mm": [
+    [
+      69.5,
+      98.0,
+      3.0
+    ],
+    [
+      84.5,
+      36.5,
+      3.0
+    ],
+    [
+      101.0,
+      78.8,
+      3.0
+    ],
+    [
+      101.0,
+      168.4,
+      3.0
+    ],
+    [
+      134.6,
+      36.5,
+      3.0
+    ]
+  ],
+  "old_drill_hits": 17,
+  "new_drill_hits": 12,
+  "geometric_DRC": 0,
+  "schematic_parity_errors": 0,
+  "ERC": 0,
+  "sheets": 29,
+  "copper_layers": 8,
+  "tracks_and_vias": 0,
+  "native_open_connections": 1069
+}

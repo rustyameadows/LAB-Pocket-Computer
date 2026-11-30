@@ -1,0 +1,20 @@
+{
+  "componentCode": "C20598615",
+  "componentModelEn": "97730256330R",
+  "componentBrandEn": "Wurth Elektronik",
+  "stockCount": 0,
+  "componentPrices": [
+    {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0399
+    },
+    {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0206
+    }
+  ],
+  "checked_local_date": "2026-11-30",
+  "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList"
+}
