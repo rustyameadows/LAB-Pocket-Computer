@@ -1,0 +1,119 @@
+{
+  "carrier": {
+    "post_overlap": 0.0,
+    "screw_overlap": 0.0,
+    "frame_overlap": {
+      "flat": 0.0,
+      "wave": 0.0
+    },
+    "glass_to_screw_nominal_mm": 0.31,
+    "engagement_mm": 2.16,
+    "under_display_envelope_intersection_mm3": {
+      "J3": 0.0,
+      "J501": 0.0,
+      "J601": 0.0,
+      "ribbon neck": 0.0,
+      "terminal flare": 0.0
+    }
+  },
+  "bases": {
+    "jauch": {
+      "max_diameter_post_overlap": 0.0,
+      "terminal_overlap": 0.0,
+      "cell_overlap": 0.0
+    },
+    "adafruit328": {
+      "max_diameter_post_overlap": 0.0,
+      "terminal_overlap": 0.0,
+      "cell_overlap": 0.0
+    },
+    "batteryspace": {
+      "max_diameter_post_overlap": 0.0,
+      "terminal_overlap": 0.0,
+      "cell_overlap": 0.0
+    }
+  },
+  "lids": {
+    "standard-hills-lid-r3": {
+      "extent_change_mm": 0.0,
+      "screw_lid_overlap": 0.0,
+      "foot_lid_overlap": 0.0,
+      "screw_foot_overlap": 0.0,
+      "jauch_lid_to_base": 0.0,
+      "jauch_screw_to_cell": 0.0,
+      "jauch_screw_to_base": 0.0,
+      "adafruit328_lid_to_base": 0.0,
+      "adafruit328_screw_to_cell": 0.0,
+      "adafruit328_screw_to_base": 0.0,
+      "screw_length_mm": 10,
+      "thread_engagement_mm": 1.8,
+      "nominal_screw_tip_above_rear_PCB_mm": 0.2
+    },
+    "standard-dunes-lid-r3": {
+      "extent_change_mm": 0.0,
+      "screw_lid_overlap": 0.0,
+      "foot_lid_overlap": 0.0,
+      "screw_foot_overlap": 0.0,
+      "jauch_lid_to_base": 0.0,
+      "jauch_screw_to_cell": 0.0,
+      "jauch_screw_to_base": 0.0,
+      "adafruit328_lid_to_base": 0.0,
+      "adafruit328_screw_to_cell": 0.0,
+      "adafruit328_screw_to_base": 0.0,
+      "screw_length_mm": 10,
+      "thread_engagement_mm": 1.8,
+      "nominal_screw_tip_above_rear_PCB_mm": 0.2
+    },
+    "standard-triple-reed-lid-r3": {
+      "extent_change_mm": 0.0,
+      "screw_lid_overlap": 0.0,
+      "foot_lid_overlap": 0.0,
+      "screw_foot_overlap": 0.0,
+      "jauch_lid_to_base": 0.0,
+      "jauch_screw_to_cell": 0.0,
+      "jauch_screw_to_base": 0.0,
+      "adafruit328_lid_to_base": 0.0,
+      "adafruit328_screw_to_cell": 0.0,
+      "adafruit328_screw_to_base": 0.0,
+      "screw_length_mm": 10,
+      "thread_engagement_mm": 1.8,
+      "nominal_screw_tip_above_rear_PCB_mm": 0.2
+    },
+    "slim-hills-lid-r3": {
+      "extent_change_mm": 0.0,
+      "screw_lid_overlap": 0.0,
+      "foot_lid_overlap": 0.0,
+      "screw_foot_overlap": 0.0,
+      "batteryspace_lid_to_base": 0.0,
+      "batteryspace_screw_to_cell": 0.0,
+      "batteryspace_screw_to_base": 0.0,
+      "screw_length_mm": 8,
+      "thread_engagement_mm": 1.55,
+      "nominal_screw_tip_above_rear_PCB_mm": 0.45
+    },
+    "slim-dunes-lid-r3": {
+      "extent_change_mm": 0.0,
+      "screw_lid_overlap": 0.0,
+      "foot_lid_overlap": 0.0,
+      "screw_foot_overlap": 0.0,
+      "batteryspace_lid_to_base": 0.0,
+      "batteryspace_screw_to_cell": 0.0,
+      "batteryspace_screw_to_base": 0.0,
+      "screw_length_mm": 8,
+      "thread_engagement_mm": 1.55,
+      "nominal_screw_tip_above_rear_PCB_mm": 0.45
+    },
+    "slim-triple-reed-lid-r3": {
+      "extent_change_mm": 0.0,
+      "screw_lid_overlap": 0.0,
+      "foot_lid_overlap": 0.0,
+      "screw_foot_overlap": 0.0,
+      "batteryspace_lid_to_base": 0.0,
+      "batteryspace_screw_to_cell": 0.0,
+      "batteryspace_screw_to_base": 0.0,
+      "screw_length_mm": 8,
+      "thread_engagement_mm": 1.55,
+      "nominal_screw_tip_above_rear_PCB_mm": 0.45
+    }
+  }
+}

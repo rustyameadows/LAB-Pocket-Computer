@@ -1,5 +1,9 @@
 # LAB Pocket Computer
 
+## Current four-inch main board
+
+The active board is the ESP32-S31 four-inch R3 with the top-edge power switch, side expansion ports, six battery contacts and five Sinhoo M2 posts. The host is at placement stage. [Open in KiCad](hardware/rev-4/main-40-m2-r3/layout/LAB-40-M2-r3.kicad_pro) · [Mechanical fit and board status](hardware/rev-4/main-40-m2-r3/README-r3.md)
+
 [Rev 3A audio revision and volume build budget](hardware/rev-3a/LAB-Pocket-R3A-handoff-r1.md) includes the routed stereo audio update, factory exports and 500- and 1,000-device cost comparisons.
 
 [Rev 3 manufacturing handoff and build costs](hardware/rev-3/LAB-Pocket-R3-manufacturing-handoff-r2.md) covers the corrected switch BOM, factory sourcing holds, prototype budget, KiCad project and upload files.
