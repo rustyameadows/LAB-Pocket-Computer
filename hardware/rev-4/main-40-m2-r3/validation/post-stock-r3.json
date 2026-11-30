@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "currency": "USD",
+  "url": "https://jlcpcb.com/partdetail/Sinhoo-SMTWE2020MTJ/C2928177",
+  "componentCode": "C2928177",
+  "componentModelEn": "SMTWE2020MTJ",
+  "stockCount": 2040,
+  "componentPrices": [
+    {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0586
+    },
+    {
+      "startNumber": 50,
+      "endNumber": 1999,
+      "productPrice": 0.0545
+    },
+    {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0524
+    },
+    {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.0504
+    }
+  ]
+}

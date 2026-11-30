@@ -1,0 +1,178 @@
+{
+  "parent": "top-switch-sd-r2",
+  "kicad": "10.0.6",
+  "layer_count": 8,
+  "track_and_via_count": 0,
+  "ratsnest_all": 1069,
+  "drc_reported_opens": 499,
+  "parity": 0,
+  "erc": 0,
+  "rule_errors": [
+    {
+      "description": "NPTH inside courtyard",
+      "items": [
+        {
+          "description": "NPTH pad of H901",
+          "pos": {
+            "x": 101.0,
+            "y": 78.8
+          },
+          "uuid": "64532a0a-f95e-41b3-bf6a-9e5a025c50b2"
+        },
+        {
+          "description": "Footprint J501",
+          "pos": {
+            "x": 101.0,
+            "y": 82.672611
+          },
+          "uuid": "67874a26-9920-4d98-949f-2796b410cd04"
+        }
+      ],
+      "severity": "error",
+      "type": "npth_inside_courtyard"
+    }
+  ],
+  "footprints": 394,
+  "position_changes_vs_r2": {
+    "C418": [
+      [
+        87.759999,
+        39.16,
+        90.0,
+        false
+      ],
+      [
+        88.3,
+        39.16,
+        90.0,
+        false
+      ]
+    ],
+    "H42": [
+      [
+        134.0,
+        36.5,
+        0.0,
+        false
+      ],
+      [
+        134.6,
+        36.5,
+        0.0,
+        false
+      ]
+    ],
+    "C404": [
+      [
+        88.5,
+        36.56,
+        180.0,
+        false
+      ],
+      [
+        89.0,
+        34.885,
+        180.0,
+        false
+      ]
+    ],
+    "R15": [
+      [
+        137.0,
+        36.235,
+        0.0,
+        true
+      ],
+      [
+        138.0,
+        36.735,
+        0.0,
+        true
+      ]
+    ]
+  },
+  "verified_cartridge_contacts": [
+    {
+      "pack": "K5",
+      "host": "J915",
+      "net": "PACK_SDA",
+      "pack_x": -8,
+      "pack_y": -39.7,
+      "host_x": 109,
+      "host_y": 162.7,
+      "land_z": 1.5
+    },
+    {
+      "pack": "K1",
+      "host": "J901",
+      "net": "PACK_POS",
+      "pack_x": -4.8,
+      "pack_y": -39.7,
+      "host_x": 105.8,
+      "host_y": 162.7,
+      "land_z": 1.5
+    },
+    {
+      "pack": "K2",
+      "host": "J902",
+      "net": "PACK_TS",
+      "pack_x": -1.6,
+      "pack_y": -39.7,
+      "host_x": 102.6,
+      "host_y": 162.7,
+      "land_z": 1.5
+    },
+    {
+      "pack": "K3",
+      "host": "J903",
+      "net": "GND",
+      "pack_x": 1.6,
+      "pack_y": -39.7,
+      "host_x": 99.4,
+      "host_y": 162.7,
+      "land_z": 1.5
+    },
+    {
+      "pack": "K4",
+      "host": "J904",
+      "net": "PACK_RATE",
+      "pack_x": 4.8,
+      "pack_y": -39.7,
+      "host_x": 96.2,
+      "host_y": 162.7,
+      "land_z": 1.5
+    },
+    {
+      "pack": "K6",
+      "host": "J916",
+      "net": "PACK_SCL",
+      "pack_x": 8,
+      "pack_y": -39.7,
+      "host_x": 93,
+      "host_y": 162.7,
+      "land_z": 1.5
+    }
+  ],
+  "verified_posts": {
+    "H41": [
+      84.5,
+      36.5
+    ],
+    "H42": [
+      134.6,
+      36.5
+    ],
+    "H43": [
+      69.5,
+      98.0
+    ],
+    "H901": [
+      101.0,
+      78.8
+    ],
+    "H902": [
+      101.0,
+      168.4
+    ]
+  }
+}
