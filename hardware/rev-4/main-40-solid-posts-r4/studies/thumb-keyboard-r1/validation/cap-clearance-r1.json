@@ -1,0 +1,50 @@
+{
+  "pitch_xy": [
+    12.386,
+    13.5
+  ],
+  "smooth_cap_mesh": "LAB-40-button-smooth-r4.stl",
+  "pairs": {
+    "side_rest": {
+      "gap_mm": 0.226,
+      "overlap_mm3": 0
+    },
+    "side_one_down": {
+      "gap_mm": 0.226,
+      "overlap_mm3": 0
+    },
+    "side_both_down_inward_0.0deg": {
+      "gap_mm": 0.026,
+      "overlap_mm3": 0
+    },
+    "side_both_down_inward_1.3deg": {
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.012873
+    },
+    "row_rest": {
+      "gap_mm": 2.1779,
+      "overlap_mm3": 0
+    },
+    "row_one_down": {
+      "gap_mm": 2.1779,
+      "overlap_mm3": 0
+    },
+    "row_both_down_inward_0.0deg": {
+      "gap_mm": 1.9779,
+      "overlap_mm3": 0
+    },
+    "row_both_down_inward_1.3deg": {
+      "gap_mm": 1.9189,
+      "overlap_mm3": 0
+    },
+    "trial_11.60_flange_side_rest": {
+      "gap_mm": 0.786,
+      "overlap_mm3": 0
+    },
+    "trial_11.60_flange_side_both_down_inward_1.3deg": {
+      "gap_mm": 0.5268,
+      "overlap_mm3": 0
+    }
+  },
+  "scope": "Discrete imposed poses of neighboring existing R4 caps; this study does not model tighter guides, manufacturing process, or physical key feel."
+}
