@@ -1,0 +1,90 @@
+{
+  "mount_centers_mm": [
+    [
+      0,
+      44.2
+    ],
+    [
+      0,
+      -45.4
+    ]
+  ],
+  "tray_screw_centers_mm": [
+    [
+      -21,
+      44.4
+    ],
+    [
+      22,
+      -44.4
+    ]
+  ],
+  "captured_nut_socket_AF_mm": 4.36,
+  "slot_height_mm": 1.92,
+  "hardware_gauge": {
+    "screw_total_length_mm": [
+      7.85,
+      8.15
+    ],
+    "head_diameter_mm": [
+      3.7,
+      4.6
+    ],
+    "head_angle_deg": 90,
+    "nut_AF_mm": 4.0,
+    "nut_height_mm": 1.6
+  },
+  "CAD_intersections_mm3": {
+    "tray_on_host": 0.0,
+    "lid_on_host": 0.0,
+    "closed_lid_on_tray": 0.0,
+    "cell_to_lid": 0.0,
+    "cell_to_tray": 0.0,
+    "pill_on_lid_44.2": 0.0,
+    "pill_on_lid_-45.4": 0.0,
+    "mount_44.2_nut_entry": 0.0,
+    "mount_44.2_3.7_7.85": 0.0,
+    "mount_44.2_3.7_8.15": 0.0,
+    "mount_44.2_4.6_7.85": 0.0,
+    "mount_44.2_4.6_8.15": 0.0,
+    "mount_-45.4_nut_entry": 0.0,
+    "mount_-45.4_3.7_7.85": 0.0,
+    "mount_-45.4_3.7_8.15": 0.0,
+    "mount_-45.4_4.6_7.85": 0.0,
+    "mount_-45.4_4.6_8.15": 0.0,
+    "closure_44.4_nut_entry": 0.0,
+    "closure_44.4_3.7_7.85": 0.0,
+    "closure_44.4_3.7_8.15": 0.0,
+    "closure_44.4_4.6_7.85": 0.0,
+    "closure_44.4_4.6_8.15": 0.0,
+    "closure_-44.4_nut_entry": 0.0,
+    "closure_-44.4_3.7_7.85": 0.0,
+    "closure_-44.4_3.7_8.15": 0.0,
+    "closure_-44.4_4.6_7.85": 0.0,
+    "closure_-44.4_4.6_8.15": 0.0,
+    "pack_approach_0.1": 0.0,
+    "pack_approach_0.5": 0.0,
+    "pack_approach_1.0": 0.0,
+    "pack_approach_2.0": 0.0,
+    "pack_approach_4.0": 0.0,
+    "pack_approach_6.0": 0.0,
+    "pack_approach_14.0": 0.0
+  },
+  "max_overlap_mm3": 0.0,
+  "head_face_to_board_min_mm": 0.2,
+  "nominal_post_top_clearance_mm": 0.18,
+  "slice": {
+    "names": [
+      "2500 mAh dummy",
+      "Dunes lid",
+      "Lower pill foot",
+      "Rear - M2 mounting posts",
+      "Standard pack tray",
+      "Upper pill foot"
+    ],
+    "seconds": 9300,
+    "grams": 70.52,
+    "supports": "Dunes lid only",
+    "warnings": ""
+  }
+}
