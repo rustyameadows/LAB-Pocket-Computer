@@ -1,0 +1,32 @@
+{
+  "printable_ascii": 95,
+  "ordered_pairs": 9025,
+  "examples": {
+    "hello world": {
+      "characters": 11,
+      "key_downs": 11,
+      "mode_taps": 0
+    },
+    "Pocket 40": {
+      "characters": 9,
+      "key_downs": 12,
+      "mode_taps": 2
+    },
+    "92277": {
+      "characters": 5,
+      "key_downs": 7,
+      "mode_taps": 2
+    },
+    "lab-pocket.io": {
+      "characters": 13,
+      "key_downs": 17,
+      "mode_taps": 4
+    },
+    "led[2] = 0xFF;": {
+      "characters": 14,
+      "key_downs": 19,
+      "mode_taps": 4
+    }
+  },
+  "method": "Host simulation of debounced key events. Counts include Fn, coalesce runs of held Shift and return to ABC. No switch bounce, scan timing, user speed or hardware test."
+}
