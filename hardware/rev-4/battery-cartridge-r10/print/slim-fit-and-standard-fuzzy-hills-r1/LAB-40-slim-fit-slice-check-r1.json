@@ -1,0 +1,89 @@
+{
+  "objects": [
+    "BatterySpace 1244 dummy",
+    "BatterySpace slim base R7",
+    "Slim Dunes R10",
+    "Slim Hills R10",
+    "Standard Hills R10 - fuzzy edge"
+  ],
+  "layers": 131,
+  "material": "Generic PLA",
+  "nozzle_mm": 0.4,
+  "layer_mm": 0.16,
+  "bed": "Textured PEI Plate",
+  "predicted_seconds": 15522,
+  "filament_grams": 112.28,
+  "warnings": [],
+  "minimum_first_layer_box_separation_mm": 8.37,
+  "first_layer_bounds_mm": {
+    "Slim Hills R10": [
+      16.49556,
+      142.21710000000002,
+      85.46165,
+      245.78307
+    ],
+    "Slim Dunes R10": [
+      94.51689,
+      142.21698,
+      163.48298000000003,
+      245.78296000000003
+    ],
+    "BatterySpace 1244 dummy": [
+      177.65758000000002,
+      91.65788,
+      234.34242000000003,
+      184.34241
+    ],
+    "BatterySpace slim base R7": [
+      94.45757,
+      30.157690000000002,
+      163.54241000000002,
+      133.84241
+    ],
+    "Standard Hills R10 - fuzzy edge": [
+      16.49556,
+      30.217100000000002,
+      85.46165,
+      133.78307
+    ]
+  },
+  "lids_have_support_interface": true,
+  "gcode_checksum_verified": true,
+  "fit_check": {
+    "standard_base_closure_xy_mm": [
+      [
+        -21,
+        44.4
+      ],
+      [
+        22,
+        -44.4
+      ]
+    ],
+    "slim_base_closure_xy_mm": [
+      [
+        -28.35,
+        37.5
+      ],
+      [
+        28.35,
+        -33.0
+      ]
+    ],
+    "dummy_whd_mm": [
+      51.0,
+      87.0,
+      4.5
+    ],
+    "slim_base_dummy_overlap_mm3": 0.0,
+    "hills": {
+      "slim_base_intersection_mm3": 0.0,
+      "dummy_intersection_mm3": 0.0
+    },
+    "dunes": {
+      "slim_base_intersection_mm3": 0.0,
+      "dummy_intersection_mm3": 0.0
+    }
+  },
+  "painted_facets_on_standard_hills_only": 68403
+}
