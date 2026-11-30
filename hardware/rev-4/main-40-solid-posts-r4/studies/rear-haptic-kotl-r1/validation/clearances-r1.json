@@ -1,0 +1,62 @@
+{
+  "kicad_center_xy_mm": [
+    128,
+    178.1
+  ],
+  "rear_view_from_left_edge_mm": 13,
+  "from_bottom_edge_mm": 13.9,
+  "outline": [
+    -31.05,
+    9.85,
+    0.0,
+    -15.5,
+    17.95,
+    2.55
+  ],
+  "footprint_courtyard_or_extent_clearance_mm": {
+    "LED7": 2.64,
+    "R37": 2.812,
+    "R41": 6.995,
+    "R40": 7.495,
+    "C44": 7.995
+  },
+  "antenna_footprint_clearance_mm": 48.531,
+  "cad_gaps": {
+    "V4 dock body": {
+      "seated_gap_mm": 2.05,
+      "straight_insertion_gap_with_0.4mm_sideplay_mm": 2.05
+    },
+    "V3 dock body": {
+      "seated_gap_mm": 2.05,
+      "straight_insertion_gap_with_0.4mm_sideplay_mm": 2.05
+    },
+    "V4 seated leaves": {
+      "seated_gap_mm": 3.619,
+      "straight_insertion_gap_with_0.4mm_sideplay_mm": 3.558
+    },
+    "V4 free leaves": {
+      "seated_gap_mm": 3.519,
+      "straight_insertion_gap_with_0.4mm_sideplay_mm": 3.456
+    },
+    "V4 contact PCB": {
+      "seated_gap_mm": 4.6,
+      "straight_insertion_gap_with_0.4mm_sideplay_mm": 4.6
+    },
+    "jauch-contact-base": {
+      "seated_gap_mm": 2.05
+    },
+    "standard-dunes-lid": {
+      "seated_gap_mm": 2.05
+    },
+    "adafruit328-contact-base": {
+      "seated_gap_mm": 2.05
+    },
+    "batteryspace-contact-base": {
+      "seated_gap_mm": 2.05
+    },
+    "slim-dunes-lid": {
+      "seated_gap_mm": 2.05
+    }
+  },
+  "scope": "Motor envelope only. Nominal insertion along the board axis plus 0.4 mm lateral float in either direction. Body, both lead paths and lands are bounded together. No routing, tilt, print error, or electrical validation."
+}

@@ -1,0 +1,12 @@
+{
+  "motor": "KOTL C0820B006F / JLC C2894728",
+  "rear_center_x_from_board_midline_mm": -27.0,
+  "center_above_bottom_mm": 13.9,
+  "can_diameter_mm": 8.0,
+  "can_thickness_mm": 2.1,
+  "under_adhesive_mm": 0.15,
+  "outer_dark_pad_mm": 0.2,
+  "termination_centers_rear_x_h_mm": [[-16.55,14.79],[-16.55,13.01]],
+  "pad_size_x_h_mm": [1.80,1.05],
+  "envelope_rear_x_h_depth_mm": [-31.05,9.85,0.0,-15.5,17.95,2.55]
+}
