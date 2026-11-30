@@ -1,0 +1,62 @@
+{
+  "frame_reference": "18-triple-polaroid-r3, side/top section",
+  "pitch_mm": 2.0,
+  "centerline_peak_to_valley_mm": 1.26,
+  "crests": 31,
+  "interior_grooves": 30,
+  "sizes": {
+    "standard": {
+      "shell_file": "LAB-40-standard-triple-reed-shell-r11.stl",
+      "base_to_highest_rib_mm": 12.51,
+      "measured_crests_at_midspan": 31,
+      "pockets": [
+        {
+          "y_mm": 44.2,
+          "adhesive_land_mm2": 6.47,
+          "foot_local_rise_mm": 0.6
+        },
+        {
+          "y_mm": -45.4,
+          "adhesive_land_mm2": 6.47,
+          "foot_local_rise_mm": 0.6
+        }
+      ],
+      "bases": {
+        "jauch": {
+          "existing_base_sha256": "ff28f05a039834bd35e87faa0ba1cd18e80f777e6205e5a592b3ea8101e27e60",
+          "max_sampled_install_intersection_mm3": 0.0,
+          "sensor_clearance_mm": 0.5
+        },
+        "adafruit328": {
+          "existing_base_sha256": "da3c4047167cf9a0ce270d036b3b83c6922023609e1e695f8e982135b8c46120",
+          "max_sampled_install_intersection_mm3": 0.0,
+          "sensor_clearance_mm": 0.3
+        }
+      }
+    },
+    "slim": {
+      "shell_file": "LAB-40-slim-triple-reed-shell-r11.stl",
+      "base_to_highest_rib_mm": 10.76,
+      "measured_crests_at_midspan": 31,
+      "pockets": [
+        {
+          "y_mm": 44.2,
+          "adhesive_land_mm2": 6.47,
+          "foot_local_rise_mm": 0.6
+        },
+        {
+          "y_mm": -45.4,
+          "adhesive_land_mm2": 6.47,
+          "foot_local_rise_mm": 0.6
+        }
+      ],
+      "bases": {
+        "batteryspace": {
+          "existing_base_sha256": "ea2dc75713e2e9118ed539c4f84c8786743cfa163bc3d8d611fec39ff51cd6e2",
+          "max_sampled_install_intersection_mm3": 0.0,
+          "sensor_clearance_mm": 0.31
+        }
+      }
+    }
+  }
+}
