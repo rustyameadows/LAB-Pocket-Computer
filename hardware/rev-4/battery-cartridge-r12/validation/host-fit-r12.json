@@ -1,0 +1,12 @@
+{
+  "reference_scene": "R4 populated cartridge host (same scene as the mounted render)",
+  "visible_host_meshes": 826,
+  "sizes": {
+    "standard": {
+      "intersecting_host_objects": []
+    },
+    "slim": {
+      "intersecting_host_objects": []
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "standard": {
+    "upper end": {
+      "measured_wall_rib_relief_mm": 0.9,
+      "wall_offset_at_z_1_99_mm": -0.0
+    },
+    "lower end": {
+      "measured_wall_rib_relief_mm": 0.9,
+      "wall_offset_at_z_1_99_mm": -0.0
+    },
+    "right long side": {
+      "measured_wall_rib_relief_mm": 0.772,
+      "wall_offset_at_z_1_99_mm": -0.0
+    },
+    "left long side": {
+      "measured_wall_rib_relief_mm": 0.772,
+      "wall_offset_at_z_1_99_mm": -0.0
+    },
+    "maximum_installed_xy_mm": [
+      65.2,
+      99.8
+    ]
+  },
+  "slim": {
+    "upper end": {
+      "measured_wall_rib_relief_mm": 0.9,
+      "wall_offset_at_z_1_99_mm": -0.0
+    },
+    "lower end": {
+      "measured_wall_rib_relief_mm": 0.9,
+      "wall_offset_at_z_1_99_mm": -0.0
+    },
+    "right long side": {
+      "measured_wall_rib_relief_mm": 0.804,
+      "wall_offset_at_z_1_99_mm": -0.0
+    },
+    "left long side": {
+      "measured_wall_rib_relief_mm": 0.804,
+      "wall_offset_at_z_1_99_mm": -0.0
+    },
+    "maximum_installed_xy_mm": [
+      65.2,
+      99.8
+    ]
+  }
+}
