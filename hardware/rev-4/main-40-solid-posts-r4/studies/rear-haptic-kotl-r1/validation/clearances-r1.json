@@ -58,5 +58,13 @@
       "seated_gap_mm": 2.05
     }
   },
+  "mirrored_right_option_board_only_mm": {
+    "R916": 0.31,
+    "R915": 0.62,
+    "LED6": 2.64,
+    "R901": 2.87,
+    "C19": 3.275,
+    "ANT401": 3.384
+  },
   "scope": "Motor envelope only. Nominal insertion along the board axis plus 0.4 mm lateral float in either direction. Body, both lead paths and lands are bounded together. No routing, tilt, print error, or electrical validation."
 }
