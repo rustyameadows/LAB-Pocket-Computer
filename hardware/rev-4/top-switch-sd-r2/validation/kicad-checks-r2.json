@@ -1,0 +1,21 @@
+{
+  "kicad_version": "10.0.6",
+  "schematic_sheets": 29,
+  "erc_violations": 0,
+  "pcb_rule_violations": 0,
+  "schematic_pcb_parity_issues": 0,
+  "pcb_unconnected_items": 499,
+  "footprint_count": 387,
+  "deleted_footprints": [
+    "C701",
+    "C702",
+    "C703",
+    "C704",
+    "R701",
+    "R702",
+    "R703",
+    "U701"
+  ],
+  "key_indicators": 20,
+  "rear_leds": 12
+}

@@ -1,0 +1,59 @@
+{
+  "pack_max_intersection_mm3": {
+    "adafruit328-base-r7.stl": 0.0,
+    "jauch-base-r7.stl": 0.0,
+    "batteryspace-base-r7.stl": 0.0,
+    "LAB-40-standard-hills-recess-r10.stl": 0.0,
+    "LAB-40-standard-dunes-recess-r10.stl": 0.0,
+    "LAB-40-slim-dunes-recess-r10.stl": 0.0,
+    "LAB-40-slim-hills-recess-r10.stl": 0.0
+  },
+  "carrier_max_intersection_mm3": {
+    "carrier": 0.0,
+    "steel-posts": 0.0,
+    "flush-screws": 0.0
+  },
+  "dock_rear_insertion_sweep_mm3": {
+    "R26": 0.0,
+    "LED7": 0.0,
+    "C42": 0.0,
+    "U11": 0.0,
+    "R37": 0.0,
+    "U14": 0.0,
+    "U16": 0.0,
+    "C428": 0.0,
+    "R36": 0.0,
+    "C19": 0.0,
+    "C20": 0.0,
+    "R41": 0.0,
+    "LED6": 0.0,
+    "C18": 0.0,
+    "U13": 0.0,
+    "C46": 0.0,
+    "D22": 0.0,
+    "ANT401": 0.0,
+    "R27": 0.0,
+    "L405": 0.0,
+    "C45": 0.0,
+    "L404": 0.0,
+    "R40": 0.0,
+    "C44": 0.0,
+    "J1": 0.0
+  },
+  "J4_copper_to_H42_hole_mm": 0.58,
+  "J4_copper_to_maximum_camera_neck_mm": 0.55,
+  "J5_copper_to_carrier_hole_mm": 0.726,
+  "SD_seated_projection_mm": 8.25,
+  "speaker_spacing_mm": 38.0,
+  "slot_mm": [
+    14.5,
+    4,
+    0.8
+  ],
+  "slot_rear_center_mm": [
+    43.75,
+    13
+  ],
+  "camera_installed_axis_x_mm": 40,
+  "nominal_flex_path_mm": 63.449998980384684
+}
