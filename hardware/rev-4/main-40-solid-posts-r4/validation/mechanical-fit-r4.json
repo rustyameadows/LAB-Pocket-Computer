@@ -1,0 +1,40 @@
+{
+  "front_screw_finished_length_mm": 1.6,
+  "front_blind_engagement_mm": 1.1,
+  "front_tip_margin_mm": 0.4,
+  "front_screw_to_glass_mm": 0.15,
+  "front_panel_back_above_PCB_mm": 3.15,
+  "front_hardware_intersections_mm3": {
+    "carrier_to_posts": 0.0,
+    "carrier_to_screws": 1e-05,
+    "screws_to_closed_posts": 0,
+    "carrier_to_flat_frame": 0,
+    "carrier_to_wave_frame": 0,
+    "carrier_to_J3": 0,
+    "carrier_to_J501": 0,
+    "carrier_to_J601": 0,
+    "carrier_to_camera_ribbon": 0,
+    "carrier_to_camera_flare": 0
+  },
+  "rear": {
+    "jauch": {
+      "post_to_base_overlap_mm3": 0
+    },
+    "adafruit328": {
+      "post_to_base_overlap_mm3": 0
+    },
+    "batteryspace": {
+      "post_to_base_overlap_mm3": 0
+    },
+    "standard": {
+      "mounting_screw_length_mm": 9,
+      "nominal_thread_engagement_mm": 1.2,
+      "nominal_blind_tip_margin_mm": 0.3
+    },
+    "slim": {
+      "mounting_screw_length_mm": 7,
+      "nominal_thread_engagement_mm": 0.95,
+      "nominal_blind_tip_margin_mm": 0.55
+    }
+  }
+}

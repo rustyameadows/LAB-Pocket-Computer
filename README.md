@@ -2,7 +2,7 @@
 
 ## Current four-inch main board
 
-The active board is the ESP32-S31 four-inch R3 with the top-edge power switch, side expansion ports, six battery contacts and five Sinhoo M2 posts. The host is at placement stage. [Open in KiCad](hardware/rev-4/main-40-m2-r3/layout/LAB-40-M2-r3.kicad_pro) · [Mechanical fit and board status](hardware/rev-4/main-40-m2-r3/README-r3.md)
+The active 4-inch board is **R4 with five closed-bottom Würth M1.6 posts**. Three hold the screen carrier and two hold the contact battery pack. The eight-layer host is at placement stage. [Open the active KiCad project](hardware/rev-4/MAIN-4in/layout/LAB-40-solid-posts-r4.kicad_pro) · [Mounts, parts and fit checks](hardware/rev-4/MAIN-4in/README-r4.md) · [Front and rear views](hardware/rev-4/MAIN-4in/review/LAB-40-solid-posts-board-r4.jpg)
 
 [Rev 3A audio revision and volume build budget](hardware/rev-3a/LAB-Pocket-R3A-handoff-r1.md) includes the routed stereo audio update, factory exports and 500- and 1,000-device cost comparisons.
 
