@@ -1,0 +1,145 @@
+{
+  "units": "mm",
+  "active_screen_edges_from_left": [
+    4.035000000000001,
+    75.965
+  ],
+  "glass_lower_edge_from_top": 81.565,
+  "board_height": 163.765,
+  "keypad_center_from_top": 122.665,
+  "fixed_v4_dock_lands": [
+    {
+      "net": "GND",
+      "x": -13.5,
+      "h": 5.0,
+      "width": 5.9,
+      "height": 4.5
+    },
+    {
+      "net": "DOCK_DM",
+      "x": -2.55,
+      "h": 4.125,
+      "width": 4.25,
+      "height": 2.75
+    },
+    {
+      "net": "DOCK_DP",
+      "x": 2.55,
+      "h": 4.125,
+      "width": 4.25,
+      "height": 2.75
+    },
+    {
+      "net": "DOCK_5V",
+      "x": 13.5,
+      "h": 5.0,
+      "width": 5.9,
+      "height": 4.5
+    }
+  ],
+  "minimum_switch_copper_clearance_through_all_positions": {
+    "current5x4": {
+      "count": 20,
+      "padding_above_below": [
+        10.6,
+        10.6
+      ],
+      "minimum_switch_to_dock_copper_box_mm": 2.75,
+      "first_last_switch_center_x": [
+        13.0,
+        67.0
+      ],
+      "row_centers_from_pcb_top": [
+        97.165,
+        114.165,
+        131.165,
+        148.165
+      ]
+    },
+    "compact5x4": {
+      "count": 20,
+      "padding_above_below": [
+        14.8,
+        14.8
+      ],
+      "minimum_switch_to_dock_copper_box_mm": 6.95,
+      "first_last_switch_center_x": [
+        13.0,
+        67.0
+      ],
+      "row_centers_from_pcb_top": [
+        101.365,
+        115.565,
+        129.765,
+        143.965
+      ]
+    },
+    "aligned6x4": {
+      "count": 24,
+      "padding_above_below": [
+        14.8,
+        14.8
+      ],
+      "minimum_switch_to_dock_copper_box_mm": 6.95,
+      "first_last_switch_center_x": [
+        9.035,
+        70.965
+      ],
+      "row_centers_from_pcb_top": [
+        101.365,
+        115.565,
+        129.765,
+        143.965
+      ]
+    },
+    "centered5x5": {
+      "count": 25,
+      "padding_above_below": [
+        9.1,
+        9.1
+      ],
+      "minimum_switch_to_dock_copper_box_mm": 1.25,
+      "first_last_switch_center_x": [
+        13.0,
+        67.0
+      ],
+      "row_centers_from_pcb_top": [
+        95.665,
+        109.165,
+        122.665,
+        136.165,
+        149.665
+      ]
+    },
+    "centered6x5": {
+      "count": 30,
+      "padding_above_below": [
+        9.1,
+        9.1
+      ],
+      "minimum_switch_to_dock_copper_box_mm": 1.25,
+      "first_last_switch_center_x": [
+        9.035,
+        70.965
+      ],
+      "row_centers_from_pcb_top": [
+        95.665,
+        109.165,
+        122.665,
+        136.165,
+        149.665
+      ]
+    }
+  },
+  "button_diameter": 10.0,
+  "six_cap_flange_gap": 0.226,
+  "centered_six_by_five_dpad": {
+    "up": 8,
+    "left": 13,
+    "right": 15,
+    "down": 20,
+    "relieved_center": 14
+  },
+  "centered_six_by_five_rejected_14.2_row_pitch_copper_box_clearance": 0.0,
+  "check_scope": "Planar bounds of switch lands, stationary V4 dock contact lands and front component courtyards. Proposed faces are untested."
+}
