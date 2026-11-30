@@ -1,0 +1,123 @@
+{
+  "geometry": {
+    "board_outline_mm": [
+      80,
+      163.765,
+      1.6
+    ],
+    "glass_mm": [
+      74.83,
+      78.98,
+      1.46
+    ],
+    "assembled_panel_face_above_front_pcb_mm": 4.61,
+    "rear_post_spacing_mm": 89.6,
+    "key_legends": 20,
+    "contact_count": 6,
+    "seam": "Two flat glue faces at PCB midplane",
+    "meshes": {
+      "front": {
+        "bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            163.765,
+            5.41
+          ]
+        ],
+        "facets": 61904,
+        "connected_watertight_solids": 1
+      },
+      "rear": {
+        "bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            165.745,
+            6.35
+          ]
+        ],
+        "facets": 40816,
+        "connected_watertight_solids": 1
+      }
+    }
+  },
+  "mounted_pack_fit": {
+    "front_keys_seam_to_top_mm": {
+      "1": 5.089,
+      "2": 5.089,
+      "3": 5.089,
+      "4": 5.089,
+      "5": 5.089,
+      "6": 5.089,
+      "7": 5.089,
+      "8": 5.089,
+      "9": 5.089,
+      "10": 5.089,
+      "11": 5.089,
+      "12": 5.089,
+      "13": 5.089,
+      "14": 5.089,
+      "15": 5.089,
+      "16": 5.089,
+      "17": 5.089,
+      "18": 5.089,
+      "19": 5.089,
+      "20": 5.089
+    },
+    "panel_face_from_seam_mm": 5.41,
+    "rear_camera_tip_from_seam_mm": 6.35,
+    "rear_post_depth_mm": 1.5,
+    "rear_print_to_current_base_intersection_mm3": {
+      "jauch": 0,
+      "adafruit328": 0,
+      "batteryspace": 0
+    }
+  },
+  "plate": {
+    "printer": "Bambu Lab P1S 0.4 nozzle",
+    "filament": "Generic PLA",
+    "layer_height_mm": 0.16,
+    "support": false,
+    "objects": [
+      {
+        "bbox": {
+          "depth": 163.76499938964844,
+          "height": 5.409999847412109,
+          "width": 80.0,
+          "x": 40.0,
+          "y": 45.0,
+          "z": -3.7060545743372586e-09
+        },
+        "id": 5,
+        "name": "Front - screen and keypad",
+        "triangle_count": 61904
+      },
+      {
+        "bbox": {
+          "depth": 165.7449951171875,
+          "height": 6.349999904632568,
+          "width": 80.0,
+          "x": 135.0,
+          "y": 45.0,
+          "z": -2.3162840534496354e-09
+        },
+        "id": 9,
+        "name": "Rear - camera and mounts",
+        "triangle_count": 40816
+      }
+    ],
+    "slicer_warnings": "",
+    "slice_layers": 39,
+    "slicer_seconds": 6341,
+    "filament_grams": 47.0
+  }
+}
