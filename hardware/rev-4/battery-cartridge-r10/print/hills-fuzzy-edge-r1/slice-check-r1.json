@@ -1,0 +1,63 @@
+{
+  "source_model": "LAB-40-standard-hills-recess-r10.stl",
+  "target": "Bambu Lab P1S / 0.4 mm / Textured PEI / Generic PLA",
+  "objects": 1,
+  "layer_height_mm": 0.16,
+  "predicted_time_seconds": 5033,
+  "filament_g": 31.84,
+  "removable_bed_supports": true,
+  "paint": {
+    "facets": 229644,
+    "painted": 68403,
+    "area_by_side_mm2": {
+      "left": 972.2,
+      "right": 975.6,
+      "bottom": 525.7,
+      "top": 516.1
+    },
+    "lowest_painted_z_above_bed_mm": 0.6403,
+    "texture_mm": 0.12,
+    "point_distance_mm": 0.45,
+    "source_volume_mm3": 17948.513,
+    "project_volume_mm3": 17948.513
+  },
+  "toolpath_comparison": {
+    "bottom_edge": {
+      "fuzzy_moves": 2349,
+      "control_moves": 0,
+      "identical": 0
+    },
+    "top_edge": {
+      "fuzzy_moves": 2319,
+      "control_moves": 0,
+      "identical": 0
+    },
+    "left_edge": {
+      "fuzzy_moves": 3078,
+      "control_moves": 1346,
+      "identical": 0
+    },
+    "right_edge": {
+      "fuzzy_moves": 3085,
+      "control_moves": 1319,
+      "identical": 0
+    },
+    "seam": {
+      "fuzzy_moves": 38,
+      "control_moves": 40,
+      "identical": 28
+    },
+    "pockets": {
+      "fuzzy_moves": 33,
+      "control_moves": 33,
+      "identical": 21,
+      "matched_within_6_microns": 0.8182
+    },
+    "sculpted_face": {
+      "fuzzy_moves": 2485,
+      "control_moves": 2485,
+      "identical": 1613,
+      "matched_within_6_microns": 1.0
+    }
+  }
+}
