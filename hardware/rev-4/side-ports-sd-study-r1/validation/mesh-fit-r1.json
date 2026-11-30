@@ -1,0 +1,92 @@
+{
+  "intersection_mm3": {
+    "adafruit328-base-r7.stl": {
+      "port A conservative box": 0.0,
+      "port B conservative box": 0.0,
+      "left plug approach": 0.0,
+      "right plug approach": 0.0,
+      "LS2 courtyard": 0.0
+    },
+    "jauch-base-r7.stl": {
+      "port A conservative box": 0.0,
+      "port B conservative box": 0.0,
+      "left plug approach": 0.0,
+      "right plug approach": 0.0,
+      "LS2 courtyard": 0.0
+    },
+    "batteryspace-base-r7.stl": {
+      "port A conservative box": 0.0,
+      "port B conservative box": 0.0,
+      "left plug approach": 0.0,
+      "right plug approach": 0.0,
+      "LS2 courtyard": 0.0
+    },
+    "LAB-40-standard-hills-recess-r10.stl": {
+      "port A conservative box": 0.0,
+      "port B conservative box": 0.0,
+      "left plug approach": 0.0,
+      "right plug approach": 0.0,
+      "LS2 courtyard": 0.0
+    },
+    "LAB-40-standard-dunes-recess-r10.stl": {
+      "port A conservative box": 0.0,
+      "port B conservative box": 0.0,
+      "left plug approach": 0.0,
+      "right plug approach": 0.0,
+      "LS2 courtyard": 0.0
+    },
+    "LAB-40-slim-dunes-recess-r10.stl": {
+      "port A conservative box": 0.0,
+      "port B conservative box": 0.0,
+      "left plug approach": 0.0,
+      "right plug approach": 0.0,
+      "LS2 courtyard": 0.0
+    },
+    "LAB-40-slim-hills-recess-r10.stl": {
+      "port A conservative box": 0.0,
+      "port B conservative box": 0.0,
+      "left plug approach": 0.0,
+      "right plug approach": 0.0,
+      "LS2 courtyard": 0.0
+    },
+    "screen carrier": {
+      "seated microSD assembly": 0.0
+    },
+    "screen steel-posts": {
+      "seated microSD assembly": 0.0
+    },
+    "screen flush-screws": {
+      "seated microSD assembly": 0.0
+    }
+  },
+  "lateral_gap_mm": {
+    "adafruit328-base-r7.stl": {
+      "port A lateral gap mm": 1.675,
+      "port B lateral gap mm": 1.675
+    },
+    "jauch-base-r7.stl": {
+      "port A lateral gap mm": 1.675,
+      "port B lateral gap mm": 1.675
+    },
+    "batteryspace-base-r7.stl": {
+      "port A lateral gap mm": 1.675,
+      "port B lateral gap mm": 1.675
+    },
+    "LAB-40-standard-hills-recess-r10.stl": {
+      "port A lateral gap mm": 1.308,
+      "port B lateral gap mm": 1.457
+    },
+    "LAB-40-standard-dunes-recess-r10.stl": {
+      "port A lateral gap mm": 1.313,
+      "port B lateral gap mm": 1.358
+    },
+    "LAB-40-slim-dunes-recess-r10.stl": {
+      "port A lateral gap mm": 1.313,
+      "port B lateral gap mm": 1.358
+    },
+    "LAB-40-slim-hills-recess-r10.stl": {
+      "port A lateral gap mm": 1.308,
+      "port B lateral gap mm": 1.457
+    }
+  }
+}

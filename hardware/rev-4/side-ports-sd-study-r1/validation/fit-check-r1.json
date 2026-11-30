@@ -1,0 +1,20 @@
+{
+  "same_face_courtyard_overlaps_for_changed_refs": 0,
+  "seen_camera_keepout_intersections_for_changed_rear_refs": 0,
+  "checked_native_footprints": 395,
+  "changed_footprints_checked": 67,
+  "electrical_pad_mapping_verified": true,
+  "net_connectivity_routed": false,
+  "external_card_projection_mm": 6.35,
+  "internal_seated_card_inside_glass_outline_mm": 1.715,
+  "internal_socket_to_panel_nominal_mm": 1.73,
+  "internal_card_to_nominal_panel_with_1.77mm_card_envelope_mm": 1.38,
+  "H42_NPTH_to_nearest_J4_copper_land_mm": 0.45,
+  "J4_copper_land_to_GNSS_antenna_keepout_mm": 3.55,
+  "courtyard_edge_gap_mm": {
+    "J4 / U701": 0.08,
+    "J4 / LED12": 0.11,
+    "LS1 / J5": 0.505,
+    "LS2 / U701": 0.33
+  }
+}

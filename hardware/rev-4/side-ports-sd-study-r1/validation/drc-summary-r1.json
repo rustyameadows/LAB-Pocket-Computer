@@ -1,0 +1,30 @@
+{
+  "source": "LAB-40-side-SD-placement-r1.kicad_pcb",
+  "kicad_version": "10.0.6",
+  "unconnected_items": 499,
+  "geometric_errors": [
+    {
+      "description": "NPTH inside courtyard",
+      "items": [
+        {
+          "description": "NPTH pad of H42",
+          "pos": {
+            "x": 134.0,
+            "y": 36.5
+          },
+          "uuid": "869d5cd3-3a2c-4834-89c8-38c1b6c0f0e2"
+        },
+        {
+          "description": "Footprint J4",
+          "pos": {
+            "x": 122.6,
+            "y": 32.884999
+          },
+          "uuid": "fb47c11c-048c-475e-b5fc-51b051293d44"
+        }
+      ],
+      "severity": "error",
+      "type": "npth_inside_courtyard"
+    }
+  ]
+}
