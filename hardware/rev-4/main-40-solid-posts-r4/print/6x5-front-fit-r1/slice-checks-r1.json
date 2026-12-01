@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+    "filament_settings_id": [
+      "Generic PLA"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "brim_type": "no_brim",
+    "brim_width": "0",
+    "enable_support": "0"
+  },
+  "layers": 34,
+  "slicer_estimate_seconds": 4324,
+  "material_g": 30.26,
+  "objects": [
+    {
+      "bbox": {
+        "depth": 163.76499938964844,
+        "height": 5.409999847412109,
+        "width": 80.0,
+        "x": 88.0,
+        "y": 46.11751174926758,
+        "z": -3.7060545743372586e-09
+      },
+      "id": 5,
+      "name": "Screen and 30 tactile switches",
+      "triangle_count": 149064
+    }
+  ],
+  "warnings": ""
+}
