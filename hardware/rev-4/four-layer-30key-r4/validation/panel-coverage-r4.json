@@ -1,0 +1,24 @@
+{
+  "panel_outline_mm": [
+    63.585,
+    30.82,
+    138.415,
+    109.8
+  ],
+  "check": "Front-side non-key, non-LED, non-mount, non-fiducial and non-testpoint references with F.Fab outlines. Top-down body visibility only.",
+  "checked": 220,
+  "outside": {},
+  "minimum_margin_mm": 0.45,
+  "prior_lower_margins_mm": {
+    "Y2": -2.1,
+    "R63": -1.4,
+    "C112": -1.45,
+    "C113": -2.15
+  },
+  "current_lower_margins_mm": {
+    "Y2": 1.0,
+    "R63": 1.95,
+    "C112": 1.75,
+    "C113": 1.65
+  }
+}

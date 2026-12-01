@@ -1,0 +1,255 @@
+{
+  "method": "Minimum-total-distance unique assignment on each matching rail across fifteen 100 nF capacitors. Distances join pad centers in plan; supply islands can include planes and are not measures of loop inductance.",
+  "previous_8L": {
+    "median_pin_to_cap_mm": 6.045,
+    "max_pin_to_cap_mm": 15.702,
+    "rows": [
+      {
+        "pin": 5,
+        "rail": "3V3",
+        "cap": "C111",
+        "pad_centers_mm": 15.702,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 15,
+        "rail": "3V3",
+        "cap": "C117",
+        "pad_centers_mm": 14.142,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 24,
+        "rail": "3V3",
+        "cap": "C115",
+        "pad_centers_mm": 9.137,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 29,
+        "rail": "3V3",
+        "cap": "C116",
+        "pad_centers_mm": 9.636,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 41,
+        "rail": "3V3",
+        "cap": "C118",
+        "pad_centers_mm": 1.52,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 50,
+        "rail": "3V3",
+        "cap": "C120",
+        "pad_centers_mm": 2.512,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 59,
+        "rail": "3V3",
+        "cap": "C119",
+        "pad_centers_mm": 4.373,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 60,
+        "rail": "3V3",
+        "cap": "C122",
+        "pad_centers_mm": 5.96,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 64,
+        "rail": "3V3",
+        "cap": "C123",
+        "pad_centers_mm": 4.348,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 68,
+        "rail": "3V3",
+        "cap": "C114",
+        "pad_centers_mm": 6.045,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 69,
+        "rail": "3V3",
+        "cap": "C124",
+        "pad_centers_mm": 4.229,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 76,
+        "rail": "3V3",
+        "cap": "C121",
+        "pad_centers_mm": 1.575,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 10,
+        "rail": "RP_CORE",
+        "cap": "C125",
+        "pad_centers_mm": 10.771,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 32,
+        "rail": "RP_CORE",
+        "cap": "C127",
+        "pad_centers_mm": 8.779,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      },
+      {
+        "pin": 51,
+        "rail": "RP_CORE",
+        "cap": "C126",
+        "pad_centers_mm": 6.679,
+        "same_copper_island": false,
+        "nearest_connected_ground_via_mm": null
+      }
+    ]
+  },
+  "four_layer": {
+    "median_pin_to_cap_mm": 1.814,
+    "max_pin_to_cap_mm": 6.0,
+    "rows": [
+      {
+        "pin": 5,
+        "rail": "3V3",
+        "cap": "C111",
+        "pad_centers_mm": 1.5,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 15,
+        "rail": "3V3",
+        "cap": "C114",
+        "pad_centers_mm": 1.5,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 24,
+        "rail": "3V3",
+        "cap": "C116",
+        "pad_centers_mm": 3.372,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 29,
+        "rail": "3V3",
+        "cap": "C115",
+        "pad_centers_mm": 4.279,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 41,
+        "rail": "3V3",
+        "cap": "C117",
+        "pad_centers_mm": 1.5,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 50,
+        "rail": "3V3",
+        "cap": "C118",
+        "pad_centers_mm": 1.5,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 59,
+        "rail": "3V3",
+        "cap": "C120",
+        "pad_centers_mm": 1.876,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 60,
+        "rail": "3V3",
+        "cap": "C119",
+        "pad_centers_mm": 1.547,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 64,
+        "rail": "3V3",
+        "cap": "C121",
+        "pad_centers_mm": 1.814,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 68,
+        "rail": "3V3",
+        "cap": "C124",
+        "pad_centers_mm": 4.729,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 69,
+        "rail": "3V3",
+        "cap": "C122",
+        "pad_centers_mm": 1.876,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 76,
+        "rail": "3V3",
+        "cap": "C123",
+        "pad_centers_mm": 1.549,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 10,
+        "rail": "RP_CORE",
+        "cap": "C125",
+        "pad_centers_mm": 1.5,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 32,
+        "rail": "RP_CORE",
+        "cap": "C126",
+        "pad_centers_mm": 6.0,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      },
+      {
+        "pin": 51,
+        "rail": "RP_CORE",
+        "cap": "C127",
+        "pad_centers_mm": 2.136,
+        "same_copper_island": true,
+        "nearest_connected_ground_via_mm": 0.0
+      }
+    ]
+  }
+}
