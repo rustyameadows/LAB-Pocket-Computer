@@ -1,0 +1,206 @@
+{
+  "existing_pin_changes": {
+    "C18.1": [
+      "VBUS",
+      "CHARGE_IN"
+    ],
+    "C41.1": [
+      "VBUS",
+      "CHARGE_IN"
+    ],
+    "D22.1": [
+      "USB_D_P",
+      "NATIVE_DP"
+    ],
+    "D22.2": [
+      "USB_D_N",
+      "NATIVE_DM"
+    ],
+    "J1.A6": [
+      "USB_D_P",
+      "NATIVE_DP"
+    ],
+    "J1.A7": [
+      "USB_D_N",
+      "NATIVE_DM"
+    ],
+    "J1.B6": [
+      "USB_D_P",
+      "NATIVE_DP"
+    ],
+    "J1.B7": [
+      "USB_D_N",
+      "NATIVE_DM"
+    ],
+    "R34.1": [
+      "VBUS",
+      "CHARGE_IN"
+    ],
+    "U11.13": [
+      "VBUS",
+      "CHARGE_IN"
+    ],
+    "U11.5": [
+      "USB_HIGH_CURRENT",
+      "CHG_EN2"
+    ],
+    "U11.6": [
+      "GND",
+      "CHG_EN1"
+    ],
+    "U12.5": [
+      "VBUS",
+      "CHARGE_IN"
+    ],
+    "U2.20": [
+      "unconnected-(U2-GPIO20-Pad20)",
+      "RP_SUSPEND"
+    ],
+    "U2.21": [
+      "unconnected-(U2-GPIO21-Pad21)",
+      "RP_NATIVE_N"
+    ],
+    "U2.22": [
+      "unconnected-(U2-GPIO22-Pad22)",
+      "RP_DOCK_N"
+    ]
+  },
+  "preserved_existing_parts": 396,
+  "added_pocket_parts_including_contacts": 26,
+  "four_conductors_checked_through_both_boards": true,
+  "dock_input_current_limits_mA_typical_at_switch_output": [
+    63.76,
+    434.59
+  ],
+  "truth_table_steady_state": [
+    {
+      "native": false,
+      "dock": false,
+      "active_source_high_advertisement": false,
+      "suspend_request": false,
+      "selected": "none",
+      "charger_mode": "unpowered"
+    },
+    {
+      "native": false,
+      "dock": false,
+      "active_source_high_advertisement": false,
+      "suspend_request": true,
+      "selected": "none",
+      "charger_mode": "unpowered"
+    },
+    {
+      "native": false,
+      "dock": false,
+      "active_source_high_advertisement": true,
+      "suspend_request": false,
+      "selected": "none",
+      "charger_mode": "unpowered"
+    },
+    {
+      "native": false,
+      "dock": false,
+      "active_source_high_advertisement": true,
+      "suspend_request": true,
+      "selected": "none",
+      "charger_mode": "unpowered"
+    },
+    {
+      "native": false,
+      "dock": true,
+      "active_source_high_advertisement": false,
+      "suspend_request": false,
+      "selected": "dock",
+      "charger_mode": "USB500 with voltage DPM"
+    },
+    {
+      "native": false,
+      "dock": true,
+      "active_source_high_advertisement": false,
+      "suspend_request": true,
+      "selected": "dock",
+      "charger_mode": "input suspend"
+    },
+    {
+      "native": false,
+      "dock": true,
+      "active_source_high_advertisement": true,
+      "suspend_request": false,
+      "selected": "dock",
+      "charger_mode": "USB500 with voltage DPM"
+    },
+    {
+      "native": false,
+      "dock": true,
+      "active_source_high_advertisement": true,
+      "suspend_request": true,
+      "selected": "dock",
+      "charger_mode": "input suspend"
+    },
+    {
+      "native": true,
+      "dock": false,
+      "active_source_high_advertisement": false,
+      "suspend_request": false,
+      "selected": "native",
+      "charger_mode": "USB100"
+    },
+    {
+      "native": true,
+      "dock": false,
+      "active_source_high_advertisement": false,
+      "suspend_request": true,
+      "selected": "native",
+      "charger_mode": "USB100"
+    },
+    {
+      "native": true,
+      "dock": false,
+      "active_source_high_advertisement": true,
+      "suspend_request": false,
+      "selected": "native",
+      "charger_mode": "ILIM"
+    },
+    {
+      "native": true,
+      "dock": false,
+      "active_source_high_advertisement": true,
+      "suspend_request": true,
+      "selected": "native",
+      "charger_mode": "ILIM"
+    },
+    {
+      "native": true,
+      "dock": true,
+      "active_source_high_advertisement": false,
+      "suspend_request": false,
+      "selected": "native",
+      "charger_mode": "USB100"
+    },
+    {
+      "native": true,
+      "dock": true,
+      "active_source_high_advertisement": false,
+      "suspend_request": true,
+      "selected": "native",
+      "charger_mode": "USB100"
+    },
+    {
+      "native": true,
+      "dock": true,
+      "active_source_high_advertisement": true,
+      "suspend_request": false,
+      "selected": "native",
+      "charger_mode": "ILIM"
+    },
+    {
+      "native": true,
+      "dock": true,
+      "active_source_high_advertisement": true,
+      "suspend_request": true,
+      "selected": "native",
+      "charger_mode": "ILIM"
+    }
+  ],
+  "validation_method": "KiCad netlists, routed pad nets, and datasheet truth tables. No hardware measurements."
+}

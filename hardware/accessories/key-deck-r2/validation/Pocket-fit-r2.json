@@ -1,0 +1,14 @@
+{
+  "outline": "identical including slot and original aperture",
+  "USB": "same footprint pad shapes, positions, bore sizes, face and rotation",
+  "USB_origin_mm": [
+    101,
+    188.325
+  ],
+  "USB_rotation_deg": 180,
+  "matched_switches": 20,
+  "matched_indicators": 20,
+  "matched_rear_RGB_positions": 6,
+  "matched_carrier_apertures": 3,
+  "copper_layers": 2
+}

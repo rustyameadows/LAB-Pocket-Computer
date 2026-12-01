@@ -1,0 +1,11 @@
+{
+  "signal_centerlines_mm": {
+    "DOCK_DM": 14.56364573775317,
+    "DOCK_DP": 14.56364573775317
+  },
+  "pair_gap_coupled_region_mm": 0.22,
+  "trace_width_mm": 0.2,
+  "inner_reference": "L2 GND",
+  "impedance_target_ohm": 90,
+  "stackup_and_channel_pending_fabricator_and_measurement": true
+}

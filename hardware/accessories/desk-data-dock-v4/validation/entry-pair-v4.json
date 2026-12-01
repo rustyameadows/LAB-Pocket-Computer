@@ -1,0 +1,17 @@
+{
+  "main_pair_mm": {
+    "DOCK_DP": 7.803452377915606,
+    "DOCK_DM": 7.803452377915606
+  },
+  "outline_mm": [
+    28,
+    16
+  ],
+  "pcb_thickness_mm": 1,
+  "bay_mm": [
+    29,
+    17
+  ],
+  "target_differential_impedance_ohm": 90,
+  "measured": false
+}
