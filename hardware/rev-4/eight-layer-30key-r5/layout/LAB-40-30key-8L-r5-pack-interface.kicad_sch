@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 12720f60-78d0-5920-8c8c-b542ef89ccea) (paper "A3") (title_block (title "Six-contact battery cartridge") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid 12720f60-78d0-5920-8c8c-b542ef89ccea) (paper "A3") (title_block (title "Six-contact battery cartridge") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "PocketPack:Part_J901" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "J" (at 0 7.54 0) (effects (font (size 1.1 1.1))))
 (property "Value" "S7121-42R" (at 0 4.54 0) (effects (font (size 1.1 1.1))))

@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 4b94950b-7c4e-51ea-afab-823687fa826c) (paper "A3") (title_block (title "4.0-inch 720 x 720 RGB display") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid 4b94950b-7c4e-51ea-afab-823687fa826c) (paper "A3") (title_block (title "4.0-inch 720 x 720 RGB display") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_J601" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "J" (at 0 32.94 0) (effects (font (size 1.1 1.1))))
 (property "Value" "XF2M-4015-1A / RGB FPC" (at 0 29.94 0) (effects (font (size 1.1 1.1))))

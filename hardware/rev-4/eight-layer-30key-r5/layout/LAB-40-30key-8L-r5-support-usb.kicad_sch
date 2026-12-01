@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 8cff5615-46ce-5d3b-a168-34e0cd28f3a4) (paper "A3") (title_block (title "Type-C current detection") (date "2026-11-27") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols (symbol "LAB:TUSB320LAIRWBR" (pin_names (offset 0.6)) (in_bom yes) (on_board yes)
+(kicad_sch (version 20260101) (generator eeschema) (uuid 8cff5615-46ce-5d3b-a168-34e0cd28f3a4) (paper "A3") (title_block (title "Type-C current detection") (date "2026-11-27") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols (symbol "LAB:TUSB320LAIRWBR" (pin_names (offset 0.6)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 11.89 0) (effects (font (size 1 1)) ))
 (property "Value" "TUSB320LAIRWBR" (at 0 10.39 0) (effects (font (size 1 1)) ))
 (symbol "TUSB320LAIRWBR_0_1" (rectangle (start -10.16 8.89) (end 10.16 -8.89) (stroke (width 0.254) (type default)) (fill (type background))))

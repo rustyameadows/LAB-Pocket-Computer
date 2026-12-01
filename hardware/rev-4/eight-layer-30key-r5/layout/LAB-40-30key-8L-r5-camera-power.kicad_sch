@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 89c68527-b617-5d8d-84a4-45cd8dda6963) (paper "A3") (title_block (title "Camera supply sequencing and SCCB") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid 89c68527-b617-5d8d-84a4-45cd8dda6963) (paper "A3") (title_block (title "Camera supply sequencing and SCCB") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_U501" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 10.08 0) (effects (font (size 1.1 1.1))))
 (property "Value" "TLV75518PDBVR" (at 0 7.08 0) (effects (font (size 1.1 1.1))))

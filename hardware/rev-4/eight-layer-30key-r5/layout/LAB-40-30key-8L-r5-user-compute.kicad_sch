@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 5f9bf1f2-db6f-587f-8b31-a695879e39c6) (paper "A3") (title_block (title "RP2350B user processor") (date "2026-11-26") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols (symbol "MCU_RaspberryPi:RP2350B"
+(kicad_sch (version 20260101) (generator eeschema) (uuid 5f9bf1f2-db6f-587f-8b31-a695879e39c6) (paper "A3") (title_block (title "RP2350B user processor") (date "2026-11-26") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols (symbol "MCU_RaspberryPi:RP2350B"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2158,11 +2158,14 @@
 (wire (pts (xy 119.38 115.57) (xy 123.19 115.57)) (stroke (width 0) (type default)) (uuid ffafa077-da3b-58dc-aa86-8ce9688da80d))
 (global_label "EXP_GP15" (shape bidirectional) (at 123.19 115.57 0) (effects (font (size 0.9 0.9)) (justify left)) (uuid 5b4de36d-2b13-587d-8607-ebc99ab5f8ae))
 
-(no_connect (at 119.38 128.27) (uuid b7198975-0506-5b14-b734-93e4656437c2))
+(wire (pts (xy 119.38 128.27) (xy 123.19 128.27)) (stroke (width 0) (type default)) (uuid f82cdc75-075c-5ee6-a5bc-8c5a096b9437))
+(global_label "RP_SUSPEND" (shape bidirectional) (at 123.19 128.27 0) (effects (font (size .9 .9)) (justify left)) (uuid ef640dac-8519-55e5-9af4-9b1ddd886e8c))
 
-(no_connect (at 119.38 130.81) (uuid a95a546d-baa0-5a28-8470-720207c883e4))
+(wire (pts (xy 119.38 130.81) (xy 123.19 130.81)) (stroke (width 0) (type default)) (uuid be49e44d-23ce-500b-9a98-3c6603850465))
+(global_label "RP_NATIVE_N" (shape bidirectional) (at 123.19 130.81 0) (effects (font (size .9 .9)) (justify left)) (uuid 7a03c5c4-766e-5cbb-afd4-14cb91babdf5))
 
-(no_connect (at 119.38 133.35) (uuid e57a64f5-a500-51f7-a1ff-46ebbd3e4fea))
+(wire (pts (xy 119.38 133.35) (xy 123.19 133.35)) (stroke (width 0) (type default)) (uuid 17dfcd31-e20b-5624-a655-a0a0a4cfe752))
+(global_label "RP_DOCK_N" (shape bidirectional) (at 123.19 133.35 0) (effects (font (size .9 .9)) (justify left)) (uuid 42c88a44-ee10-543c-be4a-b9984856606b))
 
 (no_connect (at 119.38 135.89) (uuid d4e415db-02ed-58f3-8535-3c8e6f46ffd4))
 

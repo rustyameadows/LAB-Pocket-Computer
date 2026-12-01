@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid b6515d4d-84fe-5eab-b318-b2fbfdc2c862) (paper "A3") (title_block (title "Display, camera and system controls") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid b6515d4d-84fe-5eab-b318-b2fbfdc2c862) (paper "A3") (title_block (title "Display, camera and system controls") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_U401" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 21.51 0) (effects (font (size 1.1 1.1))))
 (property "Value" "PCA9555PWR" (at 0 18.51 0) (effects (font (size 1.1 1.1))))

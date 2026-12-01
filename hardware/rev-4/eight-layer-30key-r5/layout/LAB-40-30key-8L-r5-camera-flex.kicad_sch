@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 25da8fb0-34dc-5e46-85cf-831588ba090a) (paper "A3") (title_block (title "OV5640 autofocus flex and local bypass") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid 25da8fb0-34dc-5e46-85cf-831588ba090a) (paper "A3") (title_block (title "OV5640 autofocus flex and local bypass") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_J501" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "J" (at 0 22.78 0) (effects (font (size 1.1 1.1))))
 (property "Value" "Seeed 114993115 AF flex" (at 0 19.78 0) (effects (font (size 1.1 1.1))))

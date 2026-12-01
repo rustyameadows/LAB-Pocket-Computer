@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid acf5c9e4-cc36-5b04-8f16-a416a12430d1) (paper "A3") (title_block (title "Supply entry points") (date "2026-11-27") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols (symbol "power:PWR_FLAG"
+(kicad_sch (version 20260101) (generator eeschema) (uuid acf5c9e4-cc36-5b04-8f16-a416a12430d1) (paper "A3") (title_block (title "Supply entry points") (date "2026-11-27") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols (symbol "power:PWR_FLAG"
 		(power global)
 		(pin_numbers
 			(hide yes)

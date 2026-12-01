@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid e34bdb10-8c88-5382-8675-8d78896a49ba) (paper "A3") (title_block (title "Dual breadboard expansion ports") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid e34bdb10-8c88-5382-8675-8d78896a49ba) (paper "A3") (title_block (title "Dual breadboard expansion ports") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_J801" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "J" (at 0 13.89 0) (effects (font (size 1.1 1.1))))
 (property "Value" "SM10B-SRSS-TB(LF)(SN)" (at 0 10.89 0) (effects (font (size 1.1 1.1))))

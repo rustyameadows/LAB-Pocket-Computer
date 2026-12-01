@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 77d2f4f6-ffe9-53ae-9fec-45a6d6ea3691) (paper "A3") (title_block (title "2.4 GHz radio and onboard antenna") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid 77d2f4f6-ffe9-53ae-9fec-45a6d6ea3691) (paper "A3") (title_block (title "2.4 GHz radio and onboard antenna") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_C426" (pin_names (offset 0.7) (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes)
 (property "Reference" "C" (at 0 6.27 0) (effects (font (size 1.1 1.1))))
 (property "Value" "1.5p" (at 0 3.27 0) (effects (font (size 1.1 1.1))))

@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 6b093c66-8f24-580c-8e07-d475c12fc7d8) (paper "A3") (title_block (title "RP2350B supplies and memory") (date "2026-11-27") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols (symbol "Device:L_Small"
+(kicad_sch (version 20260101) (generator eeschema) (uuid 6b093c66-8f24-580c-8e07-d475c12fc7d8) (paper "A3") (title_block (title "RP2350B supplies and memory") (date "2026-11-27") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols (symbol "Device:L_Small"
 		(pin_numbers
 			(hide yes)
 		)

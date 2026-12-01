@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid a08eb32a-b74a-52ba-ab5b-331f096c6111) (paper "A3") (title_block (title "Audio connectors and IMU") (date "2026-11-26") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols (symbol "LAB:IM70D122V01" (pin_names (offset 0.6)) (in_bom yes) (on_board yes)
+(kicad_sch (version 20260101) (generator eeschema) (uuid a08eb32a-b74a-52ba-ab5b-331f096c6111) (paper "A3") (title_block (title "Audio connectors and IMU") (date "2026-11-26") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols (symbol "LAB:IM70D122V01" (pin_names (offset 0.6)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 8.08 0) (effects (font (size 1 1)) ))
 (property "Value" "IM70D122V01" (at 0 6.58 0) (effects (font (size 1 1)) ))
 (symbol "IM70D122V01_0_1" (rectangle (start -12.7 5.08) (end 12.7 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))

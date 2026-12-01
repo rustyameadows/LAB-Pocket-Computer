@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 4b274227-5ca5-5617-99ad-213e305fd600) (paper "A3") (title_block (title "Dual microSD") (date "2026-11-26") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid 4b274227-5ca5-5617-99ad-213e305fd600) (paper "A3") (title_block (title "Dual microSD") (date "2026-11-26") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "PocketStorageR2:SD102" (pin_names (offset 0.635)) (exclude_from_sim no) (in_bom yes) (on_board yes)
 (property "Reference" "J" (at 0 17.78 0) (effects (font (size 1.27 1.27))))
 (property "Value" "SD102" (at 0 15.24 0) (effects (font (size 1.27 1.27))))

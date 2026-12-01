@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid b80a03e7-812e-5d63-8e32-b1bb74bc48ba) (paper "A3") (title_block (title "Battery and USB connector") (date "2026-11-26") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols (symbol "Connector:USB_C_Receptacle_USB2.0_16P"
+(kicad_sch (version 20260101) (generator eeschema) (uuid b80a03e7-812e-5d63-8e32-b1bb74bc48ba) (paper "A3") (title_block (title "Battery and USB connector") (date "2026-11-26") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols (symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 		(pin_names
 			(offset 1.016)
 		)
@@ -1633,16 +1633,16 @@
 
 
 (wire (pts (xy 77.47 85.09) (xy 81.28 85.09)) (stroke (width 0) (type default)) (uuid 87e831ac-ce43-572d-8d6d-a73214d5d45b))
-(global_label "USB_D_P" (shape bidirectional) (at 81.28 85.09 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 930bfccf-2258-5e8b-bc34-de25c548079a))
+(global_label "NATIVE_DP" (shape bidirectional) (at 81.28 85.09 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 930bfccf-2258-5e8b-bc34-de25c548079a))
 
 (wire (pts (xy 77.47 80.01) (xy 81.28 80.01)) (stroke (width 0) (type default)) (uuid b1031cf3-61d1-59fe-8371-8b21b9ede834))
-(global_label "USB_D_N" (shape bidirectional) (at 81.28 80.01 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 9af1c019-06a1-5dbf-a26a-0973e41df883))
+(global_label "NATIVE_DM" (shape bidirectional) (at 81.28 80.01 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 9af1c019-06a1-5dbf-a26a-0973e41df883))
 
 (wire (pts (xy 77.47 87.63) (xy 81.28 87.63)) (stroke (width 0) (type default)) (uuid 0aaf4556-acdd-5f8c-9a69-7f48c41c4f54))
-(global_label "USB_D_P" (shape bidirectional) (at 81.28 87.63 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 786c6c67-edc9-5648-909a-9ca899ec07b0))
+(global_label "NATIVE_DP" (shape bidirectional) (at 81.28 87.63 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 786c6c67-edc9-5648-909a-9ca899ec07b0))
 
 (wire (pts (xy 77.47 82.55) (xy 81.28 82.55)) (stroke (width 0) (type default)) (uuid cfd7b8d7-6fde-559b-9180-b06a310a70dc))
-(global_label "USB_D_N" (shape bidirectional) (at 81.28 82.55 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 7b9b8851-d01c-5097-8c3a-dc3d11941e20))
+(global_label "NATIVE_DM" (shape bidirectional) (at 81.28 82.55 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 7b9b8851-d01c-5097-8c3a-dc3d11941e20))
 (symbol (lib_id "Device:R_Small") (at 116.84 59.69 0) (unit 1) (in_bom yes) (on_board yes) (uuid 56cbf8b1-6dfe-5ca2-acdb-bc691f8b7309) (property "Reference" "R24" (at 125.84 58.09 0) (effects (font (size 1 1)) ))(property "Value" "10k" (at 125.84 59.89 0) (effects (font (size 1 1)) ))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 116.84 59.69 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "${KIPRJMOD}/../datasheets/CRCW0603.pdf" (at 116.84 59.69 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "CRCW060310K0FKEA" (at 116.84 59.69 0) (effects (font (size 1 1)) (hide yes)))(instances (project "LAB-40-30key-8L-r5" (path "/b147579f-4c35-5a31-b531-cca78c50f708/b17074c9-ac95-58cd-b09c-db13ef1b0c86" (reference "R24") (unit 1)))))
 
 (wire (pts (xy 116.84 57.15) (xy 116.84 53.34)) (stroke (width 0) (type default)) (uuid 3d6ed3c5-df9a-5a91-8599-ac0ab8e75616))
@@ -1663,7 +1663,7 @@
 (wire (pts (xy 237.49 82.55) (xy 241.3 82.55)) (stroke (width 0) (type default)) (uuid feee9bbd-4005-5ec8-bd89-8553f5e41a81))
 (global_label "PACK_POS" (shape bidirectional) (at 241.3 82.55 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 0f8b6651-a871-5bf6-b66b-105c7063a4a8))
 (wire (pts (xy 212.09 85.09) (xy 208.28 85.09)) (stroke (width 0) (type default)) (uuid 093229d4-ce7b-561a-8ac4-ef24f79097ff))
-(global_label "GND" (shape bidirectional) (at 208.28 85.09 180) (effects (font (size 0.9 0.9)) (justify right) ) (uuid 54483c4a-fcde-5a7d-867e-36489c65ea4f))
+(global_label "CHG_EN1" (shape bidirectional) (at 208.28 85.09 180) (effects (font (size 0.9 0.9)) (justify right) ) (uuid 54483c4a-fcde-5a7d-867e-36489c65ea4f))
 (wire (pts (xy 224.79 100.33) (xy 224.79 104.14)) (stroke (width 0) (type default)) (uuid a0e5b2d2-65fc-56f5-acb7-aa6480bbfef6))
 (global_label "GND" (shape bidirectional) (at 224.79 104.14 270) (effects (font (size 0.9 0.9)) (justify right) ) (uuid a41fc9a3-c356-5726-8d5e-1d350b9b8d68))
 (wire (pts (xy 237.49 74.93) (xy 241.3 74.93)) (stroke (width 0) (type default)) (uuid 6cdfdfd4-8aa9-5438-ab3d-e413d3644752))
@@ -1671,7 +1671,7 @@
 (wire (pts (xy 212.09 92.71) (xy 208.28 92.71)) (stroke (width 0) (type default)) (uuid 5035f2f7-e557-577a-b379-2df7fb590c53))
 (global_label "ILIM_SET" (shape bidirectional) (at 208.28 92.71 180) (effects (font (size 0.9 0.9)) (justify right) ) (uuid c7e6c366-7429-5e37-9e52-a5951e472f38))
 (wire (pts (xy 224.79 69.85) (xy 224.79 66.04)) (stroke (width 0) (type default)) (uuid 3b35c343-e582-5be3-aa0e-f05a5a7ef9ed))
-(global_label "VBUS" (shape bidirectional) (at 224.79 66.04 90) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 9666766d-1271-5f23-a226-731ba20da2b8))
+(global_label "CHARGE_IN" (shape bidirectional) (at 224.79 66.04 90) (effects (font (size 0.9 0.9)) (justify left) ) (uuid 9666766d-1271-5f23-a226-731ba20da2b8))
 (no_connect (at 212.09 74.93) (uuid b021241b-7121-5566-b7ba-9b85957d4599))
 (wire (pts (xy 212.09 95.25) (xy 208.28 95.25)) (stroke (width 0) (type default)) (uuid 468ec5fa-b0e5-5d8a-ba23-e31ba8e7ddb1))
 (global_label "CHG_ISET" (shape bidirectional) (at 208.28 95.25 180) (effects (font (size 0.9 0.9)) (justify right) ) (uuid e6aa39af-7fdf-5aa2-8dde-05fb74521a01))
@@ -1680,7 +1680,7 @@
 (global_label "CHG_CE_N" (shape bidirectional) (at 208.28 80.01 180) (effects (font (size 0.9 0.9)) (justify right) ) (uuid 534e99d6-7f75-55d4-b99d-13a70c0f7a13))
 
 (wire (pts (xy 212.09 87.63) (xy 208.28 87.63)) (stroke (width 0) (type default)) (uuid 0315f441-6106-521f-82de-096af9bcaf81))
-(global_label "USB_HIGH_CURRENT" (shape bidirectional) (at 208.28 87.63 180) (effects (font (size 0.9 0.9)) (justify right) ) (uuid 352d3413-5611-547b-a7dc-72ae6eee7d39))
+(global_label "CHG_EN2" (shape bidirectional) (at 208.28 87.63 180) (effects (font (size 0.9 0.9)) (justify right) ) (uuid 352d3413-5611-547b-a7dc-72ae6eee7d39))
 
 (wire (pts (xy 237.49 92.71) (xy 241.3 92.71)) (stroke (width 0) (type default)) (uuid e3eca3b5-53d2-5ec6-9325-ca98f9926568))
 (global_label "VBUS_OK_N" (shape bidirectional) (at 241.3 92.71 0) (effects (font (size 0.9 0.9)) (justify left) ) (uuid dc05f317-2f88-53b2-b978-5b1845828f2c))
@@ -1692,7 +1692,7 @@
 (global_label "CHARGE_TIMER" (shape bidirectional) (at 208.28 82.55 180) (effects (font (size 0.9 0.9)) (justify right) ) (uuid 89e7b184-f957-5bce-ad1e-b6451fa2467a))
 (symbol (lib_id "Device:C_Small") (at 114.3 158.75 0) (unit 1) (in_bom yes) (on_board yes) (uuid 1d372b07-8eea-57c5-b0f2-cf546461fcf9) (property "Reference" "C18" (at 123.3 157.4 0) (effects (font (size 1 1)) ))(property "Value" "1u" (at 123.3 159.2 0) (effects (font (size 1 1)) ))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 114.3 158.75 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "${KIPRJMOD}/../datasheets/C0603C105K8PACTU.pdf" (at 114.3 158.75 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "C0603C105K8PACTU" (at 114.3 158.75 0) (effects (font (size 1 1)) (hide yes)))(instances (project "LAB-40-30key-8L-r5" (path "/b147579f-4c35-5a31-b531-cca78c50f708/b17074c9-ac95-58cd-b09c-db13ef1b0c86" (reference "C18") (unit 1)))))
 (wire (pts (xy 114.3 156.21) (xy 114.3 152.4)) (stroke (width 0) (type default)) (uuid a277a86c-863c-50aa-8ec4-9a3f6f8b1eb7))
-(global_label "VBUS" (shape bidirectional) (at 114.3 152.4 90) (effects (font (size 0.9 0.9)) (justify left) ) (uuid bafd964a-871a-50a1-8597-de7dbe568de0))
+(global_label "CHARGE_IN" (shape bidirectional) (at 114.3 152.4 90) (effects (font (size 0.9 0.9)) (justify left) ) (uuid bafd964a-871a-50a1-8597-de7dbe568de0))
 (wire (pts (xy 114.3 161.29) (xy 114.3 165.1)) (stroke (width 0) (type default)) (uuid b28b60b1-b526-5a5a-af23-754a63382ec5))
 (global_label "GND" (shape bidirectional) (at 114.3 165.1 270) (effects (font (size 0.9 0.9)) (justify right) ) (uuid d63f5d26-f47d-570f-b5ae-e3b40652d72b))
 (symbol (lib_id "Device:C_Small") (at 173.99 158.75 0) (unit 1) (in_bom yes) (on_board yes) (uuid decabd76-1290-5fa7-b877-80f822775432) (property "Reference" "C19" (at 182.99 157.4 0) (effects (font (size 1 1)) ))(property "Value" "4.7u" (at 182.99 159.2 0) (effects (font (size 1 1)) ))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 173.99 158.75 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "${KIPRJMOD}/../datasheets/C0805C475K8PACTU.pdf" (at 173.99 158.75 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "C0805C475K8PACTU" (at 173.99 158.75 0) (effects (font (size 1 1)) (hide yes)))(instances (project "LAB-40-30key-8L-r5" (path "/b147579f-4c35-5a31-b531-cca78c50f708/b17074c9-ac95-58cd-b09c-db13ef1b0c86" (reference "C19") (unit 1)))))

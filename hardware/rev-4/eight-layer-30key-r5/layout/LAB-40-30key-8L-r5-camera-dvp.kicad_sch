@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid d8daa015-5b4c-54ec-9a0d-52cdd9e897f9) (paper "A3") (title_block (title "Camera pixel bus and clock translation") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid d8daa015-5b4c-54ec-9a0d-52cdd9e897f9) (paper "A3") (title_block (title "Camera pixel bus and clock translation") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_U503" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 21.51 0) (effects (font (size 1.1 1.1))))
 (property "Value" "SN74AXC8T245PWR" (at 0 18.51 0) (effects (font (size 1.1 1.1))))

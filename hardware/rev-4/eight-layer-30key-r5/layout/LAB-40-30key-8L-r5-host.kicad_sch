@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid b90001e4-91fe-5a58-8de0-41418406dec6) (paper "A3") (title_block (title "ESP32-S31 processor and peripheral buses") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid b90001e4-91fe-5a58-8de0-41418406dec6) (paper "A3") (title_block (title "ESP32-S31 processor and peripheral buses") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_U1" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 58.34 0) (effects (font (size 1.1 1.1))))
 (property "Value" "ESP32-S31NRV16" (at 0 55.34 0) (effects (font (size 1.1 1.1))))

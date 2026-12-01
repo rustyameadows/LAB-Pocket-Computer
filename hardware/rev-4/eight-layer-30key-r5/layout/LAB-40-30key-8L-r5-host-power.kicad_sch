@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 44284788-1f5d-56c0-82f7-24a719b356eb) (paper "A3") (title_block (title "Processor power and reference bypass") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid 44284788-1f5d-56c0-82f7-24a719b356eb) (paper "A3") (title_block (title "Processor power and reference bypass") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_C401" (pin_names (offset 0.7) (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes)
 (property "Reference" "C" (at 0 6.27 0) (effects (font (size 1.1 1.1))))
 (property "Value" "100n" (at 0 3.27 0) (effects (font (size 1.1 1.1))))

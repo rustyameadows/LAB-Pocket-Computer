@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 2dc75faf-e62b-511c-99ab-569b8d63bf49) (paper "A3") (title_block (title "Dual-string display backlight") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols
+(kicad_sch (version 20260101) (generator eeschema) (uuid 2dc75faf-e62b-511c-99ab-569b8d63bf49) (paper "A3") (title_block (title "Dual-string display backlight") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols
 (symbol "S31_40:Part_U601" (pin_names (offset 0.7)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 12.62 0) (effects (font (size 1.1 1.1))))
 (property "Value" "TPS61163A / dual WLED" (at 0 9.62 0) (effects (font (size 1.1 1.1))))

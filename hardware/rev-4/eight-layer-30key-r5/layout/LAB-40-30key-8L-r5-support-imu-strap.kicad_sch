@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid caacc723-1fda-5a41-a39e-c51ff82f7b05) (paper "A3") (title_block (title "IMU address") (date "2026-11-27") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols (symbol "Device:R_Small"
+(kicad_sch (version 20260101) (generator eeschema) (uuid caacc723-1fda-5a41-a39e-c51ff82f7b05) (paper "A3") (title_block (title "IMU address") (date "2026-11-27") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols (symbol "Device:R_Small"
 		(pin_numbers
 			(hide yes)
 		)

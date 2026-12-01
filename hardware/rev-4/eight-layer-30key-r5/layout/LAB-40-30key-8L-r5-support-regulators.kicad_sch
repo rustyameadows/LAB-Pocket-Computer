@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid 519a6864-111a-5262-b07d-bc10cf91db70) (paper "A3") (title_block (title "System voltage regulator") (date "2026-11-27") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols (symbol "LAB:TPS3839G33DBZR" (pin_names (offset 0.6)) (in_bom yes) (on_board yes)
+(kicad_sch (version 20260101) (generator eeschema) (uuid 519a6864-111a-5262-b07d-bc10cf91db70) (paper "A3") (title_block (title "System voltage regulator") (date "2026-11-27") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols (symbol "LAB:TPS3839G33DBZR" (pin_names (offset 0.6)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 6.81 0) (effects (font (size 1 1)) ))
 (property "Value" "TPS3839G33DBZR" (at 0 5.31 0) (effects (font (size 1 1)) ))
 (symbol "TPS3839G33DBZR_0_1" (rectangle (start -10.16 3.81) (end 10.16 -3.81) (stroke (width 0.254) (type default)) (fill (type background))))

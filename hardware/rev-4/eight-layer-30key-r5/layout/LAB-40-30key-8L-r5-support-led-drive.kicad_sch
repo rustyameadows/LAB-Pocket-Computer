@@ -1,4 +1,4 @@
-(kicad_sch (version 20260101) (generator eeschema) (uuid ec9fe48e-260d-53ea-a0bb-b432f7f7eecb) (paper "A3") (title_block (title "Pixel boost supply") (date "2026-11-27") (rev "4-inch R4 / four-layer 30-key trial") (company "LAB Pocket Computer")) (lib_symbols (symbol "LAB:TPS61023DRLR" (pin_names (offset 0.6)) (in_bom yes) (on_board yes)
+(kicad_sch (version 20260101) (generator eeschema) (uuid ec9fe48e-260d-53ea-a0bb-b432f7f7eecb) (paper "A3") (title_block (title "Pixel boost supply") (date "2026-11-27") (rev "4-inch R5 / eight-layer 30-key board") (company "LAB Pocket Computer")) (lib_symbols (symbol "LAB:TPS61023DRLR" (pin_names (offset 0.6)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 8.08 0) (effects (font (size 1 1)) ))
 (property "Value" "TPS61023DRLR" (at 0 6.58 0) (effects (font (size 1 1)) ))
 (symbol "TPS61023DRLR_0_1" (rectangle (start -10.16 5.08) (end 10.16 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
