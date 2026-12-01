@@ -1,0 +1,25 @@
+{
+  "printer": "Bambu Lab P1S 0.4 nozzle",
+  "filament": [
+    "Generic PLA"
+  ],
+  "layer_mm": "0.16",
+  "time_minutes": 126.7,
+  "filament_g": 36.98,
+  "supported_part": "Dunes shell R14",
+  "base_support_extrusions": 0,
+  "brim_extrusions": 0,
+  "lid_short_edge_angle_deg": 65,
+  "warnings": "",
+  "slicer_reported_mesh_repairs": 0,
+  "lid_first_layer_xy_span_mm": [
+    58.2,
+    0.41
+  ],
+  "support_interface_centerline_to_functional_features_mm": {
+    "(12, 47.35) snap ridge": 1.911,
+    "(-12, -47.35) snap ridge": 1.233,
+    "44.2 pill and bore": 15.102,
+    "-45.4 pill and bore": 1.244
+  }
+}
