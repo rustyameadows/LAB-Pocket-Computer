@@ -6,13 +6,14 @@
 
 | Work | Current files on main |
 | --- | --- |
+| **Current electrical release** | [R5 order files, build notes and stock shortfalls](hardware/rev-4/eight-layer-30key-r5/README-r5.md) · [Routed board](hardware/rev-4/eight-layer-30key-r5/layout/LAB-40-30key-8L-r5.kicad_pcb) |
 | 6 × 5 physical keypad | [Front preview](hardware/rev-4/main-40-solid-posts-r4/print/6x5-front-fit-r1/LAB-40-6x5-front-preview-r1.jpg) · [30 switch centers in mm](hardware/rev-4/main-40-solid-posts-r4/print/6x5-front-fit-r1/geometry-r1.json) · [Screen-on front STL](hardware/rev-4/main-40-solid-posts-r4/print/6x5-front-fit-r1/LAB-40-6x5-screen-front-fit-r1.stl) · [P1S plate](hardware/rev-4/main-40-solid-posts-r4/print/6x5-front-fit-r1/LAB-40-6x5-front-P1S-r1.3mf) |
 | 30-key input mapping | [Alphanumeric layout and typing study](hardware/rev-4/main-40-solid-posts-r4/studies/thumb-keyboard-r1/review/LAB-40-6x5-thumb-keyboard-r1.pdf) |
 | R14 Dunes battery pack | [Snap assembly and section](hardware/rev-4/battery-cartridge-r14/Assembly-r14.md) · [Editable P1S plate](hardware/rev-4/battery-cartridge-r14/print/LAB-40-Dunes-snap-P1S-r14.3mf) |
 | Eight-layer placement and fit baseline | [R4 KiCad project](hardware/rev-4/main-40-solid-posts-r4/layout/LAB-40-solid-posts-r4.kicad_pro) · [Board layout](hardware/rev-4/main-40-solid-posts-r4/layout/LAB-40-solid-posts-r4.kicad_pcb) · [Board mounts and fit checks](hardware/rev-4/main-40-solid-posts-r4/README-r4.md) |
 | Development hardware | [USB data dock](hardware/accessories/desk-data-dock-v4/README.md) · [Key deck](hardware/accessories/key-deck-r2/README-r2.md) · [XIAO breakout proposal](hardware/accessories/key-deck-r2/LAB-Keypad-XIAO-breakout-proposal-r1.md) |
 
-**Electrical handoff.** The [four-layer R4 routing trial](hardware/rev-4/four-layer-30key-r4/README-r4.md) implements the 30-key front in KiCad. All 30 switch circuits have verified copper paths. The trial has 168 open connections across the board and is on hold for fabrication. The previous eight-layer placement remains the reference for the carrier, pack and dock.
+**Electrical handoff.** R5 routes the complete 30-key Pocket on eight layers, including native USB-C, the four-contact charging/data dock and one rear haptic motor. ERC, DRC, unconnected items and PCB/schematic parity all report zero. Bare-board fabrication files are ready. The [JLC stock check](hardware/rev-4/eight-layer-30key-r5/assembly/sourcing-r5.md) identifies ten exact parts with insufficient public stock for one assembled board.
 
 A pocket-sized creative computer for making, playing and living with tiny programs.
 

@@ -1,0 +1,266 @@
+{
+  "KiCad": "10.0.6",
+  "PCB_SHA256": "7c6c19f1dde7d3861319f5fbda6aa3283bd1419a7e8aa852abb9a9f8c0138cc3",
+  "Gerber_archive_SHA256": "189f8defc35046e8205798c174209453197cdee47ed28c5ce8c0d48ad3c041d6",
+  "size_mm": [
+    80.0,
+    163.765
+  ],
+  "layers": 8,
+  "footprints": 465,
+  "schematic_nets": 411,
+  "segments": 12562,
+  "plated_through_vias": 2319,
+  "minimum_track_mm": 0.127,
+  "minimum_via_land_mm": 0.3,
+  "minimum_via_drill_mm": 0.15,
+  "physical_key_centers_checked": 30,
+  "indicator_and_perimeter_LEDs": 42,
+  "dock_contacts_center_relative_to_bottom_midpoint_mm": {
+    "1": [
+      "GND",
+      -13.5,
+      5.0
+    ],
+    "2": [
+      "DOCK_DM",
+      -2.55,
+      4.125
+    ],
+    "3": [
+      "DOCK_DP",
+      2.55,
+      4.125
+    ],
+    "4": [
+      "DOCK_5V",
+      13.5,
+      5.0
+    ]
+  },
+  "machine_placements": 449,
+  "machine_bom_rows": 103,
+  "placements_by_side": {
+    "bottom": 139,
+    "top": 310
+  },
+  "hand_fit_board_components": [
+    "LS1",
+    "LS2",
+    "M961"
+  ],
+  "local_manufacturer_PDFs": 83,
+  "shortages_for_one_board": [
+    "2450AT18A0100001E",
+    "97730256330R",
+    "APS6404L-3SQR-SN",
+    "C0402C475M9PACTU",
+    "C0603C150J5GACTU",
+    "C1210C107M9PACTU",
+    "CRCW0603169KFKEA",
+    "CRCW06031K43FKTA",
+    "ESP32-S31NRV16",
+    "LRC0402CS3N9GV001T"
+  ],
+  "return_sampling_maximum_step_mm": 0.1,
+  "ground_reference_centerline_samples": [
+    {
+      "net": "DOCK_DM",
+      "layer": "In2.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 21.718,
+      "outside_ground_fill_mm": 0.71
+    },
+    {
+      "net": "DOCK_DM",
+      "layer": "In2.Cu",
+      "reference": "In3.Cu",
+      "total_mm": 21.718,
+      "outside_ground_fill_mm": 1.505
+    },
+    {
+      "net": "DOCK_DM",
+      "layer": "In5.Cu",
+      "reference": "In6.Cu",
+      "total_mm": 15.754,
+      "outside_ground_fill_mm": 0.711
+    },
+    {
+      "net": "DOCK_DP",
+      "layer": "In2.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 23.676,
+      "outside_ground_fill_mm": 0.686
+    },
+    {
+      "net": "DOCK_DP",
+      "layer": "In2.Cu",
+      "reference": "In3.Cu",
+      "total_mm": 23.676,
+      "outside_ground_fill_mm": 1.425
+    },
+    {
+      "net": "DOCK_DP",
+      "layer": "In5.Cu",
+      "reference": "In6.Cu",
+      "total_mm": 13.794,
+      "outside_ground_fill_mm": 0.633
+    },
+    {
+      "net": "NATIVE_DM",
+      "layer": "B.Cu",
+      "reference": "In6.Cu",
+      "total_mm": 2.237,
+      "outside_ground_fill_mm": 1.018
+    },
+    {
+      "net": "NATIVE_DM",
+      "layer": "F.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 3.125,
+      "outside_ground_fill_mm": 1.182
+    },
+    {
+      "net": "NATIVE_DM",
+      "layer": "In2.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 13.271,
+      "outside_ground_fill_mm": 0.706
+    },
+    {
+      "net": "NATIVE_DM",
+      "layer": "In2.Cu",
+      "reference": "In3.Cu",
+      "total_mm": 13.271,
+      "outside_ground_fill_mm": 3.7
+    },
+    {
+      "net": "NATIVE_DP",
+      "layer": "B.Cu",
+      "reference": "In6.Cu",
+      "total_mm": 1.24,
+      "outside_ground_fill_mm": 1.054
+    },
+    {
+      "net": "NATIVE_DP",
+      "layer": "F.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 4.159,
+      "outside_ground_fill_mm": 1.575
+    },
+    {
+      "net": "NATIVE_DP",
+      "layer": "In2.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 13.021,
+      "outside_ground_fill_mm": 0.84
+    },
+    {
+      "net": "NATIVE_DP",
+      "layer": "In2.Cu",
+      "reference": "In3.Cu",
+      "total_mm": 13.021,
+      "outside_ground_fill_mm": 4.959
+    },
+    {
+      "net": "RF_FEED_50R",
+      "layer": "B.Cu",
+      "reference": "In6.Cu",
+      "total_mm": 0.549,
+      "outside_ground_fill_mm": 0.413
+    },
+    {
+      "net": "RF_FEED_50R",
+      "layer": "F.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 1.879,
+      "outside_ground_fill_mm": 0.894
+    },
+    {
+      "net": "RF_FEED_50R",
+      "layer": "In2.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 144.101,
+      "outside_ground_fill_mm": 0.86
+    },
+    {
+      "net": "RF_FEED_50R",
+      "layer": "In2.Cu",
+      "reference": "In3.Cu",
+      "total_mm": 144.101,
+      "outside_ground_fill_mm": 0.86
+    },
+    {
+      "net": "USB_D_N",
+      "layer": "B.Cu",
+      "reference": "In6.Cu",
+      "total_mm": 0.219,
+      "outside_ground_fill_mm": 0.219
+    },
+    {
+      "net": "USB_D_N",
+      "layer": "F.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 0.888,
+      "outside_ground_fill_mm": 0.289
+    },
+    {
+      "net": "USB_D_N",
+      "layer": "In5.Cu",
+      "reference": "In6.Cu",
+      "total_mm": 149.497,
+      "outside_ground_fill_mm": 0.704
+    },
+    {
+      "net": "USB_D_P",
+      "layer": "F.Cu",
+      "reference": "In1.Cu",
+      "total_mm": 0.711,
+      "outside_ground_fill_mm": 0.371
+    },
+    {
+      "net": "USB_D_P",
+      "layer": "In5.Cu",
+      "reference": "In6.Cu",
+      "total_mm": 149.877,
+      "outside_ground_fill_mm": 0.631
+    }
+  ],
+  "gerber_functions": [
+    "Copper,L8,Bot",
+    "Soldermask,Bot",
+    "Paste,Bot",
+    "Legend,Bot",
+    "Profile,NP",
+    "Copper,L1,Top",
+    "Soldermask,Top",
+    "Paste,Top",
+    "Legend,Top",
+    "Copper,L2,Inr",
+    "Copper,L3,Inr",
+    "Copper,L4,Inr",
+    "Copper,L5,Inr",
+    "Copper,L6,Inr",
+    "Copper,L7,Inr"
+  ],
+  "archive_members": [
+    "LAB-40-30key-8L-r5-B_Cu.gbr",
+    "LAB-40-30key-8L-r5-B_Mask.gbr",
+    "LAB-40-30key-8L-r5-B_Paste.gbr",
+    "LAB-40-30key-8L-r5-B_Silkscreen.gbr",
+    "LAB-40-30key-8L-r5-Edge_Cuts.gbr",
+    "LAB-40-30key-8L-r5-F_Cu.gbr",
+    "LAB-40-30key-8L-r5-F_Mask.gbr",
+    "LAB-40-30key-8L-r5-F_Paste.gbr",
+    "LAB-40-30key-8L-r5-F_Silkscreen.gbr",
+    "LAB-40-30key-8L-r5-In1_Cu.gbr",
+    "LAB-40-30key-8L-r5-In2_Cu.gbr",
+    "LAB-40-30key-8L-r5-In3_Cu.gbr",
+    "LAB-40-30key-8L-r5-In4_Cu.gbr",
+    "LAB-40-30key-8L-r5-In5_Cu.gbr",
+    "LAB-40-30key-8L-r5-In6_Cu.gbr",
+    "LAB-40-30key-8L-r5-NPTH.drl",
+    "LAB-40-30key-8L-r5-PTH.drl",
+    "LAB-40-30key-8L-r5-job.gbrjob"
+  ]
+}

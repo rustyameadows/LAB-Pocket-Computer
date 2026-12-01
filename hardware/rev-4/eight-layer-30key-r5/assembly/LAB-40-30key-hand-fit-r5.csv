@@ -1,0 +1,4 @@
+Designator,Manufacturer part number,Footprint,LCSC Part #,Datasheet
+LS1,AS01808AO-SC18-WP-R,PUI-AS01808AO-spring-v7,C3311089,${KIPRJMOD}/../datasheets/AS01808AO-SC18-WP-R.pdf
+LS2,AS01808AO-SC18-WP-R,PUI-AS01808AO-spring-v7,C3311089,${KIPRJMOD}/../datasheets/AS01808AO-SC18-WP-R.pdf
+M961,C0820B006F,KOTL-C0820B006F-rear-r5,C2894728,${KIPRJMOD}/../references-new/KOTL-C0820B006F-manufacturer-r1.pdf

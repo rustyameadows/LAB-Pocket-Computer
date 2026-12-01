@@ -1,0 +1,2 @@
+189f8defc35046e8205798c174209453197cdee47ed28c5ce8c0d48ad3c041d6  LAB-40-30key-dock-haptic-Gerbers-drill-r5.zip
+a1a33c1138c19003c9347ead46030ca64198a31c896eb04fba6c7100cab033ff  LAB-40-30key-dock-haptic-JLC-handoff-r5.zip
