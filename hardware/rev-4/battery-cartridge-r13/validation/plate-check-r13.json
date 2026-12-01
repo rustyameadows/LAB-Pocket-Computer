@@ -1,0 +1,25 @@
+{
+  "printer": "Bambu Lab P1S 0.4 nozzle",
+  "filament": [
+    "Generic PLA"
+  ],
+  "layer_mm": "0.16",
+  "time_minutes": 127.1,
+  "filament_g": 36.36,
+  "supported_part": "Dunes shell R13",
+  "base_support_extrusions": 0,
+  "brim_extrusions": 0,
+  "lid_short_edge_angle_deg": 65,
+  "warnings": "",
+  "slicer_reported_mesh_repairs": 0,
+  "lid_first_layer_xy_span_mm": [
+    58.2,
+    0.41
+  ],
+  "support_interface_centerline_to_fastener_envelopes_mm": {
+    "(-17, 48.3) end countersink": 2.874,
+    "(17, -48.3) end countersink": 1.324,
+    "44.2 pill and bore": 11.4,
+    "-45.4 pill and bore": 1.244
+  }
+}
