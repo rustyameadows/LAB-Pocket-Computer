@@ -1,0 +1,140 @@
+{
+  "S31 to mux": {
+    "positive": {
+      "mm": 152.1273,
+      "length_by_width_mm": {
+        "via": 1.539,
+        "0.17": 150.589
+      }
+    },
+    "negative": {
+      "mm": 152.1273,
+      "length_by_width_mm": {
+        "pad": 0.204,
+        "via": 1.539,
+        "via land": 0.152,
+        "0.17": 150.233
+      }
+    },
+    "skew_mm": 0.0
+  },
+  "Mux to native USB A": {
+    "positive": {
+      "mm": 20.5009,
+      "length_by_width_mm": {
+        "pad": 0.305,
+        "via": 3.077,
+        "0.17": 16.292,
+        "via land": 0.408,
+        "0.127": 0.419
+      }
+    },
+    "negative": {
+      "mm": 20.896,
+      "length_by_width_mm": {
+        "pad": 0.315,
+        "via": 3.077,
+        "0.17": 15.896,
+        "via land": 0.099,
+        "0.127": 1.508
+      }
+    },
+    "skew_mm": -0.3951
+  },
+  "Mux to native USB B": {
+    "positive": {
+      "mm": 20.5009,
+      "length_by_width_mm": {
+        "pad": 0.305,
+        "via": 3.077,
+        "0.17": 16.292,
+        "via land": 0.408,
+        "0.127": 0.419
+      }
+    },
+    "negative": {
+      "mm": 20.8677,
+      "length_by_width_mm": {
+        "pad": 0.315,
+        "via": 3.077,
+        "0.17": 15.868,
+        "via land": 0.099,
+        "0.127": 1.508
+      }
+    },
+    "skew_mm": -0.3668
+  },
+  "Mux to dock contact center": {
+    "positive": {
+      "mm": 42.9065,
+      "length_by_width_mm": {
+        "pad": 1.779,
+        "via": 3.657,
+        "0.17": 37.344,
+        "via land": 0.126
+      }
+    },
+    "negative": {
+      "mm": 42.9081,
+      "length_by_width_mm": {
+        "pad": 1.779,
+        "via": 3.657,
+        "0.17": 37.204,
+        "via land": 0.268
+      }
+    },
+    "skew_mm": -0.0016
+  },
+  "DOCK_5V": {
+    "mm": 29.4247,
+    "length_by_width_mm": {
+      "pad": 0.329,
+      "via": 1.539,
+      "0.35": 1.084,
+      "0.42": 1.017,
+      "0.5": 22.946,
+      "0.32": 0.966,
+      "0.44": 1.473,
+      "via land": 0.071
+    }
+  },
+  "VBUS": {
+    "mm": 35.5473,
+    "length_by_width_mm": {
+      "pad": 0.018,
+      "via": 3.821,
+      "0.28": 1.454,
+      "0.5": 19.241,
+      "0.38": 11.013
+    }
+  },
+  "CHARGE_IN": {
+    "mm": 10.9171,
+    "length_by_width_mm": {
+      "0.42": 1.25,
+      "via": 1.854,
+      "0.5": 2.27,
+      "0.44": 2.978,
+      "0.4": 0.993,
+      "0.3": 0.414,
+      "0.35": 1.14,
+      "pad": 0.018
+    }
+  },
+  "HAPTIC_P": {
+    "mm": 7.6762,
+    "length_by_width_mm": {
+      "0.127": 0.182,
+      "via": 1.854,
+      "0.17": 5.64
+    }
+  },
+  "HAPTIC_N": {
+    "mm": 7.6676,
+    "length_by_width_mm": {
+      "0.127": 0.182,
+      "via": 0.479,
+      "0.17": 7.006
+    }
+  }
+}

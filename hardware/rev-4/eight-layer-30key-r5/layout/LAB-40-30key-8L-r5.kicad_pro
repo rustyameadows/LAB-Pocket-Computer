@@ -379,6 +379,22 @@
       {
         "netclass": "USB HS",
         "pattern": "USB_D_*"
+      },
+      {
+        "netclass": "USB HS",
+        "pattern": "NATIVE_D?"
+      },
+      {
+        "netclass": "USB HS",
+        "pattern": "DOCK_D?"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "CHARGE_IN"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "DOCK_5V"
       }
     ]
   },
