@@ -1,20 +1,35 @@
 # LAB Pocket Computer
 
-## Current four-inch main board
+## Current 4-inch Pocket
 
-The active 4-inch board is **R4 with five closed-bottom Würth M1.6 posts**. Three hold the screen carrier and two hold the contact battery pack. The eight-layer host is at placement stage. [Open the active KiCad project](hardware/rev-4/MAIN-4in/layout/LAB-40-solid-posts-r4.kicad_pro) · [Mounts, parts and fit checks](hardware/rev-4/MAIN-4in/README-r4.md) · [Front and rear views](hardware/rev-4/MAIN-4in/review/LAB-40-solid-posts-board-r4.jpg)
+**The front we are building has 30 tactile keys, six columns by five rows, with the tight spacing and the 4-inch display.** Use the front-fit model and its switch coordinates for keypad placement, covers and physical mockups. The latest battery enclosure is the standard-depth Dunes R14 with a concealed snap at each short end.
 
-[Rev 3A audio revision and volume build budget](hardware/rev-3a/LAB-Pocket-R3A-handoff-r1.md) includes the routed stereo audio update, factory exports and 500- and 1,000-device cost comparisons.
+| Work | Current files on main |
+| --- | --- |
+| 6 × 5 physical keypad | [Front preview](hardware/rev-4/main-40-solid-posts-r4/print/6x5-front-fit-r1/LAB-40-6x5-front-preview-r1.jpg) · [30 switch centers in mm](hardware/rev-4/main-40-solid-posts-r4/print/6x5-front-fit-r1/geometry-r1.json) · [Screen-on front STL](hardware/rev-4/main-40-solid-posts-r4/print/6x5-front-fit-r1/LAB-40-6x5-screen-front-fit-r1.stl) · [P1S plate](hardware/rev-4/main-40-solid-posts-r4/print/6x5-front-fit-r1/LAB-40-6x5-front-P1S-r1.3mf) |
+| 30-key input mapping | [Alphanumeric layout and typing study](hardware/rev-4/main-40-solid-posts-r4/studies/thumb-keyboard-r1/review/LAB-40-6x5-thumb-keyboard-r1.pdf) |
+| R14 Dunes battery pack | [Snap assembly and section](hardware/rev-4/battery-cartridge-r14/Assembly-r14.md) · [Editable P1S plate](hardware/rev-4/battery-cartridge-r14/print/LAB-40-Dunes-snap-P1S-r14.3mf) |
+| 4-inch ESP32-S31 electrical design | [R4 KiCad project](hardware/rev-4/main-40-solid-posts-r4/layout/LAB-40-solid-posts-r4.kicad_pro) · [Board layout](hardware/rev-4/main-40-solid-posts-r4/layout/LAB-40-solid-posts-r4.kicad_pcb) · [Board mounts and fit checks](hardware/rev-4/main-40-solid-posts-r4/README-r4.md) |
+| Development hardware | [USB data dock](hardware/accessories/desk-data-dock-v4/README.md) · [Key deck](hardware/accessories/key-deck-r2/README-r2.md) · [XIAO breakout proposal](hardware/accessories/key-deck-r2/LAB-Keypad-XIAO-breakout-proposal-r1.md) |
 
-[Rev 3 manufacturing handoff and build costs](hardware/rev-3/LAB-Pocket-R3-manufacturing-handoff-r2.md) covers the corrected switch BOM, factory sourcing holds, prototype budget, KiCad project and upload files.
-
-[Rev 2 bonded-core design](hardware/rev-2/README.md) includes the narrower PCB, matched top-entry card slots, centered camera, exposed Jauch pack and an actual-size review drawing.
+**Electrical handoff.** The active eight-layer R4 KiCad layout still has 20 keypad switches in a 5 × 4 grid. Bringing the keypad circuit and PCB placement to 30 keys is pending. The 16-key layout belongs to the original Rev A.
 
 A pocket-sized creative computer for making, playing and living with tiny programs.
 
 LAB combines the tactile character of a Pocket Operator, the playful immediacy of a Game Boy, the programmability of a calculator and the openness of a microcontroller development board. It is a platform for small games, visual and musical instruments, personal utilities, experiments and ambient desk displays.
 
 Make an app on your computer, with or without a coding agent. Preview it in a virtual LAB, install it on the physical device, then play with it or leave it on your desk doing something delightful.
+
+## Earlier revisions and planning
+
+<details>
+<summary>Rev A through Rev 3A and original concept documents</summary>
+
+[Rev 3A audio revision and volume build budget](hardware/rev-3a/LAB-Pocket-R3A-handoff-r1.md) includes the routed stereo audio update, factory exports and 500- and 1,000-device cost comparisons.
+
+[Rev 3 manufacturing handoff and build costs](hardware/rev-3/LAB-Pocket-R3-manufacturing-handoff-r2.md) covers the corrected switch BOM, factory sourcing holds, prototype budget, KiCad project and upload files.
+
+[Rev 2 bonded-core design](hardware/rev-2/README.md) includes the narrower PCB, matched top-entry card slots, centered camera, exposed Jauch pack and an actual-size review drawing.
 
 ## Bare-board Rev A
 
@@ -37,7 +52,7 @@ The [first hardware revision](hardware/rev-a/README.md) includes an editable KiC
 
 The host manages the device and its peripherals. The user processor is a playground that developers can program through an SDK, native code or replacement firmware. Independent recovery is a key design goal.
 
-## Documentation
+## Original planning documents
 
 | Document | Purpose |
 | --- | --- |
@@ -49,10 +64,12 @@ The host manages the device and its peripherals. The user processor is a playgro
 | [Prototype roadmap](docs/prototype-roadmap.md) | Learning sequence, benchmarks and decision gates |
 | [Industrial design references](docs/design-references.md) | Original notebook sketch and generated open-board concept |
 
-## Project status
+## Original project status
 
 Concept and feasibility stage. The current hardware configuration is a working hypothesis, not a finalized design. The original preliminary cost model was $46.40 for a raw-board device at 1,000 units, including assembly, display and battery. The dual-card storage, touch rails, rear camera, revised battery/power system, revised audio and possible host/wireless changes are not yet fully priced; see the updated BOM. These are not supplier quotations.
 
 First milestone: connect development boards, a representative display, buttons and RGB LEDs. Demonstrate a color instrument, responsive 2D graphics, interprocessor communication and recovery from crashed user firmware. Measure performance and power before committing to custom PCBA.
 
 The Rev A schematics and layout are at design-review stage. Production firmware, full routing, supplier qualification and bench validation remain open. Licensing is undecided.
+
+</details>
